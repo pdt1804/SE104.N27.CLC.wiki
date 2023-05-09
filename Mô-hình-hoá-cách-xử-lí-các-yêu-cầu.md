@@ -39,16 +39,16 @@
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
 ## 1.1.3. Xoá loại sách
-### 1.1.2.1 Sơ đồ luồng dữ liệu:
+### 1.1.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/e128cddf-4b6a-4440-9d55-1edea59bd8b5)
-### 1.1.2.2 Mô tả luồng dữ liệu:
+### 1.1.3.2 Mô tả luồng dữ liệu:
 + D1: maLoaiSach
 + D2: Không có
 + D3: maLoaiSach
 + D4: Không có
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-### 1.1.2.3 Thuật toán
+### 1.1.3.3 Thuật toán
 + B1: Nhập maLoaiSach xoá từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table LoaiSach của tất cả các thanh ghi trong table
@@ -58,16 +58,16 @@
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
 ## 1.1.4. Lấy ra tất cả loại sách đã có
-### 1.1.2.1 Sơ đồ luồng dữ liệu:
+### 1.1.4.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/7b0150d1-0a36-489f-b4b0-adfebd1d1688)
-### 1.1.2.2 Mô tả luồng dữ liệu:
+### 1.1.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
 + D3: maLoaiSach, tenLoaiSach, moTaSach,.... (Các trường dữ liệu trong table) 
 + D4: Không có
 + D5: Không có
 + D6: Xuất ra tất cả các thanh ghi ở D3
-### 1.1.2.3 Thuật toán
+### 1.1.4.3 Thuật toán
 + B1: Thiết lập kết nối với cơ sở dữ liệu
 + B2: Lấy tất cả các dữ liệu trong table LoaiSach của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
