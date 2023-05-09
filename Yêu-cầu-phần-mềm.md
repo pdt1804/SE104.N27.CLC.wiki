@@ -3,18 +3,30 @@
 
 Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tính năng sau:
 
-+ Quản lý nhập/xuất sản phẩm: cho phép người dùng nhập kho các sản phẩm mới và xuất kho các sản phẩm đã có để bán hoặc vận chuyển.
+- App desktop
 
-+ Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, danh mục sản phẩm, số lượng, giá...
++ Quản lý loại sản phẩm: cho phép người dùng thêm xoá sửa loại sản phẩm vào kho
 
-+ Theo dõi số lượng sản phẩm: cho phép quản lý theo dõi số lượng sản phẩm hiện có trong kho, số lượng đã bán ra, tồn kho để có thể quản lý đơn hàng một cách chính xác.
++ Quản lý sản phẩm: cho phép người dùng thêm xoá sửa sản phẩm vào kho, nếu là sản phẩm mới sẽ tự tạo một đối tượng mới trong table, nếu là sản phẩm cũ đã có sẽ cộng thêm vào trường số lượng.
 
-+ Quản lý thông tin sản phẩm: đưa ra các thông tin cơ bản về sản phẩm bao gồm tên, mã sản phẩm, danh mục sản phẩm, giá, mô tả, hình ảnh sản phẩm để cho phép người dùng quản lý và sửa đổi thông tin sản phẩm.
++ Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, loại sản phẩm, số lượng, giá...
 
-+ Thống kê báo cáo: cung cấp các thông tin thống kê để giúp quản lý hiểu rõ hơn về tình trạng hoạt động của kho hàng như doanh số bán hàng, tồn kho, mức độ phân phối sản phẩm theo danh mục, khu vực...
++ Xem tất cả sản phẩm đang có trong kho: xem tên sản phẩm, số lượng còn lại, hình ảnh sản phẩm, giá bán từng sản phẩm, giá nhập vào từng sản phẩm, tổng số lượng đã bán.
 
-+ Quản lý khách hàng và đơn hàng: cho phép quản lý theo dõi thông tin khách hàng và đơn hàng đi kèm để hỗ trợ quản lý kinh doanh một cách hiệu quả hơn.
++ Quản lý thông tin sản phẩm: thông tin của đơn vị sản xuất sản phẩm (tên công ty, mã sản phẩm, tên sản phẩm, ngày hết hạn, địa chỉ công ty)
 
-+ Tính năng bảo mật và đăng nhập: bảo mật thông tin của người dùng và hạn chế quyền truy cập của những người không được phép vào hệ thống.
++ Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng bán hàng như doanh số bán hàng theo ngày, tuần, tháng, sản phẩm còn tồn kho, sản phẩm nào được bán nhiều nhất trong loại sản phẩm, LỢI NHUẬN của tháng (Số tiền bán được trong cả tháng - số tiền nhập sản phẩm trong tháng)
 
-+ Hỗ trợ tích hợp với các phần mềm: tích hợp với các phần mềm khác để giúp quản lý tổng thể cho doanh nghiệp.
+- Website
+
++ Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), quên mật khẩu. 
+
++ Quản lý khách hàng và đơn hàng: cho phép khách hàng quản lý thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đơn hàng đã đặt hàng trên website
+
++ Tính năng bảo mật và đăng nhập: tính năng nhớ mật khẩu (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất).
+
++ Xem tất cả sản phẩm đang được bán (sản phẩm trong kho): xem tên sản phẩm, giá bán từng sản phẩm, tổng số lượng đã bán, hình ảnh sản phẩm.
+
++ Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, danh mục sản phẩm, số lượng, giá..., hoặc tìm kiếm theo bộ lọc (lọc theo giá tiền, số lượng đã bán, loại sản phẩm)
+
++ Thêm các comment vào những sản phẩm.
