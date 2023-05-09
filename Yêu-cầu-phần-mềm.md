@@ -1,5 +1,5 @@
-**# - Thiết kế 1 website dành cho client để họ có thể mua hàng **
-**# - Thiết kế 1 app desktop để chủ shop có thể cập nhật được thông tin mua bán, doanh thu, sản phẩm trong kho của cửa hàng**
+# - Thiết kế 1 website dành cho client để họ có thể mua hàng 
+# - Thiết kế 1 app desktop để chủ shop có thể cập nhật được thông tin mua bán, doanh thu, sản phẩm trong kho của cửa hàng
 
 Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tính năng sau:
 
