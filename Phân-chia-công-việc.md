@@ -1,6 +1,6 @@
 Thiên:
 + Tổng quan
-+ Yêu cầu phần mềm
++ Milestones hoàn thành công việc
 
 Sơn:
 + Thiết kế hệ thống
@@ -11,5 +11,5 @@ Quân:
 
 Thông
 + Giới thiệu về Wiki
++ Yêu cầu phần mềm
 + Mô hình hoá cách xử lí các yêu cầu
-+ Milestones hoàn thành công việc
