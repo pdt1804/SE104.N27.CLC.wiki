@@ -3,7 +3,7 @@
 
 Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tính năng sau:
 
-- App desktop
+App desktop
 
 + Quản lý loại sản phẩm: cho phép người dùng thêm xoá sửa loại sản phẩm vào kho
 
@@ -17,7 +17,7 @@ Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tí
 
 + Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng bán hàng như doanh số bán hàng theo ngày, tuần, tháng, sản phẩm còn tồn kho, sản phẩm nào được bán nhiều nhất trong loại sản phẩm, LỢI NHUẬN của tháng (Số tiền bán được trong cả tháng - số tiền nhập sản phẩm trong tháng)
 
-- Website
+Website
 
 + Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), quên mật khẩu. 
 
