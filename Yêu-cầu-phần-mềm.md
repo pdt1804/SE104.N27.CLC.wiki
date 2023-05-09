@@ -1,49 +1,49 @@
-### - Thiết kế 1 website dành cho client để họ có thể mua hàng .
+### - Thiết kế 1 website dành cho client để họ có thể mượn sách.
 
-### - Thiết kế 1 app desktop để chủ shop và nhân viên có thể cập nhật được các yêu đơn hàng, doanh thu, xuất/nhập sản phẩm trong kho của cửa hàng.
+### - Thiết kế 1 app desktop để chủ shop và nhân viên có thể cập nhật được các yêu cầu mượn sách, doanh thu, xuất/nhập sách trong kho của cửa hàng.
 
-Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tính năng sau:
+Phần mềm quản lý thư viện cần có các tính năng sau:
 
 ### 1. App desktop
 
-+ Quản lý loại sản phẩm: cho phép người dùng thêm xoá sửa loại sản phẩm vào kho
++ Quản lý thể loại sách: cho phép người dùng thêm xoá sửa thể loại sách vào kho
 
-+ Quản lý sản phẩm: cho phép người dùng thêm xoá sửa sản phẩm vào kho, nếu là sản phẩm mới sẽ tự tạo một đối tượng mới trong table, nếu là sản phẩm cũ đã có sẽ cộng thêm vào trường số lượng.
++ Quản lý sách: cho phép người dùng thêm xoá sửa sách vào kho, nếu là sách mới sẽ tự tạo một đối tượng mới trong table, nếu là sách cũ đã có sẽ cộng thêm vào trường số lượng.
 
-+ Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, loại sản phẩm, số lượng, giá...
++ Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, thể loại sách, tên tác giả, giá cho thuê
 
-+ Xem tất cả sản phẩm đang có trong kho: xem tên sản phẩm, số lượng còn lại, hình ảnh sản phẩm, giá bán từng sản phẩm, giá nhập vào từng sản phẩm, tổng số lượng đã bán.
++ Xem tất cả sách đang có trong kho: xem tên sách, thể loại sách, số lượng còn lại, hình ảnh sách, giá cho thuê từng sách, tổng số lần được thuê.
 
-+ Quản lý thông tin sản phẩm: thông tin của đơn vị sản xuất sản phẩm (tên công ty, mã sản phẩm, tên sản phẩm, ngày hết hạn, địa chỉ công ty)
++ Quản lý thông tin sách: thông tin của đơn vị in và phát hành sách (tên công ty, mã sách, ngày phát hành sách, lần tái bản, địa chỉ công ty)
 
-+ Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng bán hàng như doanh số bán hàng theo ngày, tuần, tháng, sản phẩm còn tồn kho, sản phẩm nào được bán nhiều nhất trong loại sản phẩm, LỢI NHUẬN của tháng (Số tiền bán được trong cả tháng - số tiền nhập sản phẩm trong tháng)
++ Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng cho thuê sách như doanh số cho thuê theo ngày, tuần, tháng, sách còn tồn kho, sách nào được thuê nhiều nhất trong thể loại sách, doanh thu của tháng.
 
 ### 2. Website
 
-+ Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), quên mật khẩu. 
++ Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), các thông tin bắt buộc có để mượn sách là CCCD, địa chỉ và số điện thoại để tránh tình trạng trộm sách.
 
-+ Quản lý khách hàng và đơn hàng: cho phép khách hàng quản lý thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đơn hàng đã đặt hàng trên website
++ Quên mật khẩu: xác thực bằng chuỗi CCCD và số điện thoại ở lần gần nhất cập nhật. 
+
++ Quản lý khách hàng và đơn cho thuê: cho phép khách hàng quản lý thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
 
 + Tính năng bảo mật và đăng nhập: tính năng nhớ mật khẩu (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất).
 
-+ Xem tất cả sản phẩm đang được bán (sản phẩm trong kho): xem tên sản phẩm, giá bán từng sản phẩm, tổng số lượng đã bán, hình ảnh sản phẩm.
++ Xem tất cả sách đang được cho thuê (sách trong kho): xem tên sách, thể loại, giá thuê từng sách, tổng số lượng đã thuê, hình ảnh sách.
 
-+ Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, danh mục sản phẩm, số lượng, giá..., hoặc tìm kiếm theo bộ lọc (lọc theo giá tiền, số lượng đã bán, loại sản phẩm)
++ Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, tác giả hoặc tìm kiếm theo bộ lọc (thể loại sách, giá thuê, tổng số lần thuê)
 
-+ Thêm, sửa, xoá các comment vào những sản phẩm.
-
-+ Khi khách hàng muốn mua một sản phẩm, sẽ bấm thêm vào giỏ hàng và khi muốn mua hàng bấm vào nút mua ngay, thông tin các sản phẩm đang được lưu trong giỏ hàng sẽ hiện ra để người dùng xem lại và xác nhận sản phẩm và số lượng.
-
-+ Khi đã đặt sản phẩm, đơn hàng sẽ ở trạng thái đang chờ giao, lúc này khách hàng có quyền huỷ sản phẩm. Nếu huỷ, sản phẩm sẽ được chuyển qua trạng thái đã huỷ đơn, nếu shipper đã lấy hàng để giao, sẽ chuyển qua trạng thái đang vận chuyển và khách hàng không còn quyền huỷ đơn nữa, khi khách hàng nhận sản phẩm thành công khách hàng sẽ bấm đã nhận (phải bấm vào nút này khi nhận đơn hàng để tránh tình trạng rủi ro không mong muốn xảy ra), lúc này trạng thái sẽ chuyển qua đã hoàn thành
++ Thêm, sửa, xoá các comment vào từng sách.
 
 + Nếu có bất kỳ lỗi không mong muốn phát sinh, phải có một tính năng gửi thông báo đến chủ shop để xử lý vấn đề (Chăm sóc khách hàng)
 
 ### 3. Các yêu cầu khác
 
-+ Thanh toán bằng tiền mặt khi nhận hàng 
++ Phải kiểm tra thông tin của người thuê sách trước khi cho mượn (đã có tài khoản hay chưa, nếu có thì phải có đủ thông tin số điện thoại, CCCD, địa chỉ) để tránh tình trạng trộm sách
 
-+ Không tính tiền ship
++ Khách hàng lên thư viện để nhận sách sau khi đã thuê sách qua website hoặc lên trực tiếp
+
++ Thanh toán bằng tiền mặt khi nhận sách ở thư viện  
 
 + Giao diện phải được thiết kế dễ sử dụng để phù hợp với nhu cầu của người dùng
  
-+ Phải đảm bảo tính bảo mật cho khách hàng và tính đúng đắn cho sản phẩm
++ Phải đảm bảo tính bảo mật cho khách hàng và tính đúng đắn cho sách
