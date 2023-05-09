@@ -10,4 +10,6 @@ Khái quát về các trang wiki:
 
 - Thiết kế hệ thống: trình bày mô hình được sử dụng để tạo ra sản phẩm (MVC, MVVM, ...) trình bày ở từng tầng có tất cả những phần nào và thực hiện cho chức năng gì. Ví dụ: kiến trúc MVC Model: User, View: giao diện đăng nhập, Controller: để xử lí xác nhận tài khoản mật khẩu nhập vào có đúng hay không, nếu đúng thì đăng nhập vào màn hình chính, nếu sai sẽ thông báo lỗi.
 
-- Thiết kế cơ sở dữ liệu: trình bày diagram sơ đồ cơ sở dữ liệu, chức năng của từng table, từng trường dữ liệu chứa giá trị với mục đích gì, khoá chính và khoá ngoại, trigger nếu có. Nếu được thì minh hoạ luồng đi của chương trình trong phần chức năng table. Ví dụ: chức năng tạo user, khi đã nhập đủ thông tin cần thiết và ấn vào button đăng ký tài khoản, controller sẽ xử lý khởi tạo đối tượng của table và lưu trữ đối tượng đó trong table của database
+- Thiết kế cơ sở dữ liệu: trình bày diagram sơ đồ cơ sở dữ liệu, chức năng của từng table, từng trường dữ liệu chứa giá trị với mục đích gì, khoá chính và khoá ngoại, trigger nếu có. Nếu được thì minh hoạ luồng đi của chương trình trong phần chức năng table. Ví dụ: chức năng tạo user, khi đã nhập đủ thông tin cần thiết và ấn vào button đăng ký tài khoản, controller sẽ xử lý khởi tạo đối tượng của table và lưu trữ đối tượng đó trong table của database.
+
+- Milestones hoàn thành công việc: chứa mốc thời gian hoàn thành từng phần công việc (phân chia công việc) để hoàn thành từng tính năng của phần mềm.
