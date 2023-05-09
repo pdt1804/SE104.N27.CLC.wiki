@@ -1,9 +1,9 @@
-## - Thiết kế 1 website dành cho client để họ có thể mua hàng 
-## - Thiết kế 1 app desktop để chủ shop có thể cập nhật được thông tin mua bán, doanh thu, sản phẩm trong kho của cửa hàng
+### - Thiết kế 1 website dành cho client để họ có thể mua hàng 
+### - Thiết kế 1 app desktop để chủ shop và nhân viên có thể cập nhật được các yêu đơn hàng, doanh thu, xuất/nhập sản phẩm trong kho của cửa hàng
 
 Phần mềm quản lý sản phẩm trong kho và bán hàng cần có các tính năng sau:
 
-App desktop
+* App desktop
 
 + Quản lý loại sản phẩm: cho phép người dùng thêm xoá sửa loại sản phẩm vào kho
 
@@ -17,7 +17,7 @@ App desktop
 
 + Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng bán hàng như doanh số bán hàng theo ngày, tuần, tháng, sản phẩm còn tồn kho, sản phẩm nào được bán nhiều nhất trong loại sản phẩm, LỢI NHUẬN của tháng (Số tiền bán được trong cả tháng - số tiền nhập sản phẩm trong tháng)
 
-Website
+* Website
 
 + Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), quên mật khẩu. 
 
@@ -29,4 +29,20 @@ Website
 
 + Tìm kiếm sản phẩm: cung cấp tính năng tìm kiếm sản phẩm dựa trên các thông tin liên quan như tên sản phẩm, mã sản phẩm, danh mục sản phẩm, số lượng, giá..., hoặc tìm kiếm theo bộ lọc (lọc theo giá tiền, số lượng đã bán, loại sản phẩm)
 
-+ Thêm các comment vào những sản phẩm.
++ Thêm, sửa, xoá các comment vào những sản phẩm.
+
++ Khi khách hàng muốn mua một sản phẩm, sẽ bấm thêm vào giỏ hàng và khi muốn mua hàng bấm vào nút mua ngay, thông tin các sản phẩm đang được lưu trong giỏ hàng sẽ hiện ra để người dùng xem lại và xác nhận sản phẩm và số lượng.
+
++ Khi đã đặt sản phẩm, đơn hàng sẽ ở trạng thái đang chờ giao, lúc này khách hàng có quyền huỷ sản phẩm. Nếu huỷ, sản phẩm sẽ được chuyển qua trạng thái đã huỷ đơn, nếu shipper đã lấy hàng để giao, sẽ chuyển qua trạng thái đang vận chuyển và khách hàng không còn quyền huỷ đơn nữa, khi khách hàng nhận sản phẩm thành công khách hàng sẽ bấm đã nhận (phải bấm vào nút này khi nhận đơn hàng để tránh tình trạng rủi ro không mong muốn xảy ra), lúc này trạng thái sẽ chuyển qua đã hoàn thành
+
++ Nếu có bất kỳ lỗi không mong muốn phát sinh, phải có một tính năng gửi thông báo đến chủ shop để xử lý vấn đề (Chăm sóc khách hàng)
+
+* Các yêu cầu khác
+
++ Thanh toán bằng tiền mặt khi nhận hàng 
+
++ Không tính tiền ship
+
++ Giao diện phải được thiết kế dễ sử dụng để phù hợp với nhu cầu của người dùng
+ 
++ Phải đảm bảo tính bảo mật cho khách hàng và tính đúng đắn cho sản phẩm
