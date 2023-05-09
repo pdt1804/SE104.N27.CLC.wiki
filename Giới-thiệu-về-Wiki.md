@@ -1,6 +1,6 @@
 Khái quát về các trang wiki:
 
-- Tổng quan: trình bày về đề tài, lý do chọn đề tài, ứng dụng đề tài vào thực tiễn cuộc sống, tiềm năng của đề tài (dự án) để mở rộng cũng như tối đa hoá lợi nhuận trong kinh doanh.
+- Tổng quan: trình bày về đề tài, lý do chọn đề tài, ứng dụng đề tài vào thực tiễn cuộc sống, tiềm năng của đề tài (dự án) để mở rộng cũng như tối đa hoá lợi nhuận trong kinh doanh, công nghệ để làm sản phẩm (framework + database).
 
 - Yêu cầu phần mềm: yêu cầu về các tính chất (đúng đắn, mở rộng, bảo mật,...) mà khách hàng yêu cầu, các yêu cầu cần có trong sản phẩm của khách hàng (thống kê sản phẩm, thêm xoá sửa loại sản phẩm,...).
 
