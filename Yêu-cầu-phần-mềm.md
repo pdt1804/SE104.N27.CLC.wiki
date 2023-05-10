@@ -6,6 +6,12 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 ### 1. App desktop
 
++ 2 loại tài khoản: Admin và nhân viên
+
++ Tài khoản Admin: có thể tạo và xoá tài khoản nhân viên (chỉ có 1 tài khoản admin dành cho chủ shop)
+
++ Tài khoản Admin và nhân viên giống nhau, khác duy nhất là tài khoản Admin có chức năng thống kê báo cáo
+
 + Quản lý thể loại sách: cho phép người dùng thêm xoá sửa thể loại sách vào kho
 
 + Quản lý sách: cho phép người dùng thêm xoá sửa sách vào kho, nếu là sách mới sẽ tự tạo một đối tượng mới trong table, nếu là sách cũ đã có sẽ cộng thêm vào trường số lượng.
