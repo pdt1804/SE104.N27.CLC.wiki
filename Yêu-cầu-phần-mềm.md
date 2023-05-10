@@ -20,8 +20,6 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Xem tất cả sách đang có trong kho: xem tên sách, thể loại sách, số lượng còn lại, hình ảnh sách, giá cho thuê từng sách, tổng số lần được thuê.
 
-+ Quản lý thông tin sách: thông tin của đơn vị in và phát hành sách (tên công ty, mã sách, ngày phát hành sách, lần tái bản, địa chỉ công ty)
-
 + Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng cho thuê sách như doanh số cho thuê theo ngày, tuần, tháng, sách còn tồn kho, sách nào được thuê nhiều nhất trong thể loại sách, doanh thu của tháng.
 
 ### 2. Website
