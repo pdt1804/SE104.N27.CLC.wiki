@@ -20,7 +20,7 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 
 #### 1.1.1.Đối với UC đăng nhập
 - Trường thông tin đăng nhập bao gồm 2 trường:
-   * Tên tài khoản hoặc email đăng ký: trường này cho phép nhập tên tài khoản/email đã dùng để đăng ký tài khoản người dùng ở lần đăng ký trước, đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường thứ hai/click ra ngoài nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
+   * Tên tài khoản hoặc email đăng ký: trường này cho phép nhập tên tài khoản/email đã dùng để đăng ký tài khoản người dùng ở lần đăng ký trước, đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ và một kí hiệu tam giác đỏ xuất hiện bên phải trong textbox khi người dùng chuyển qua trường thứ hai/click ra ngoài nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
 ![Screenshot_1](https://github.com/ErikPham18/CNPM/assets/121101254/ec90d67d-a293-4cc2-a61b-dfa6a3460de8)
 
