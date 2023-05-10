@@ -18,9 +18,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Quản lý tài khoản mượn sách: tạo tài khoản, sửa và xoá tài khoản và xem thông tin tất cả tài khoản mượn sách
 
-+ Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, thể loại sách, tên tác giả, giá cho thuê
-
-+ Xem tất cả sách đang có trong kho: xem tên sách, thể loại sách, số lượng còn lại, hình ảnh sách, giá cho thuê từng sách, tổng số lần được thuê.
++ Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, thể loại sách, tên tác giả, giá cho thuê, còn trong kho,...
 
 + Xem tất cả các đơn mượn sách từ người mượn, nếu sách hết thì thông báo cho người mượn là sách hết, nếu sách còn thì thông báo là đã duyệt để khách lên thư viện mượn sách
 
