@@ -3,10 +3,11 @@
 Book rental App là app quản lý dành cho nhân viên cửa hàng và chủ cửa hàng (Admin)
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
-- Bao gồm 2 UC : * UC Đăng nhập (Login)
-                 * UC Đăng ký tài khoản (Register)
+- Bao gồm 2 UC : * UC Đăng nhập (Login) (Dành cho cả Admin và nhân viên)
+                 * UC Đăng ký tài khoản (Register) + Dành cho Nhân viên
+                                                   + Dành cho chủ cửa hàng (Admin)
 ### Đối với Tài khoản nhân viên:
-* Việc lưu lại thông tin nhân viên là điều quan trọng, các nhân viên có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các nhân viên có thể dễ dàng tạo tài khoản và quản lý khách hàng và luồng sách thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
+* Việc lưu lại thông tin nhân viên là điều quan trọng, các nhân viên có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các nhân viên có thể dễ dàng tạo tài khoản và quản lý khách hàng và luồng nhập mua sách... thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
 
 * Form đăng nhập/đăng ký được tạo ra với nhiệm vụ giúp nhân viên mới đăng ký thông tin tài khoản mới và các nhân viên đã có tài khoản có thể truy cập vào hệ thống dễ dàng cũng như có thể quản lý các thông tin về việc mượn/trả sách của khách hàng, việc nhập sách, các chi phí và nhiều thông tin khác
 
@@ -28,6 +29,20 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
+#### 1.1.2.Đối với UC đăng ký tài khoản
+UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
+   * Họ và tên: trường này yêu cầu người dùng nhập tên đầy đủ của nhân viên, theo thứ tự Họ + tên đệm(nếu có) + tên, đây là trường bắt buộc nhập
+   * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc  
+   * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập, không bắt buộc, nếu trường tên đăng nhập bị bỏ trống, hệ thống sẽ lấy số điện thoại làm tên đăng nhập mặc định
+   * Địa chỉ email: trường này yêu cầu người dùng nhập địa chỉ email. Địa chỉ email này sẽ được sử dụng để liên lạc và gửi thông tin liên quan đến công việc cho nhân viên.
+   * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc 
+   * Địa chỉ: trường này yêu cầu nhập địa chỉ nhà riêng của nhân viên, đây là trường bắt buộc
+   * Giới tính: trường giới tính là hai checkbox "Nam" và "Nữ", người dùng lựa chọn checkbox đúng với giới tính, nội dung ghi vào cơ sở dữ liệu là nội dung của checkbox tương ứng, đây là trường bắt buộc chọn
+   * Số chứng minh nhân dân/CCCD: yêu cầu nhập số chứng minh nhân dân hoặc số căn cước công dân của nhân viên để xác định danh tính và đăng ký các dịch vụ liên quan, đây là trường bắt buộc 
+   * Mật khẩu: trường này yêu cầu nhập mật khẩu sử dụng để đăng nhập vào hệ thống về sau. Mật khẩu này nên được bảo mật và chỉ được biết đến bởi nhân viên.Mật khẩu phải bao gồm chữ thường, chữ hoa và số, nếu người dùng nhập mật khẩu thiếu các phần bao gồm kia, viền textbox sẽ đổi thành màu đỏ, các chú thích về việc đặt mật khẩu sẽ đi kèm với label nằm lồng trong trường đặt mật khẩu 
+   * Xác nhận mật khẩu: trường này yêu cầu nhập lại mật khẩu để xác nhận rằng người dùng đã nhập đúng mật khẩu mong muốn, trường này là bắt buộc
+- Các trường mang tính bắt buộc yêu cầu người dùng phải nhập thông tin vào, nếu người dùng cố tình để trống, viền của textbox sẽ chuyển đỏ để thông báo hoặc 1 cửa sổ thông báo cần nhập sẽ hiện ra
+- Đối với UC đăng ký tài khoản Admin (Chủ cửa hàng) sẽ chỉ có thể đăng ký 1 lần (chỉ có 1 chủ cửa hàng tại 1 thời điểm), khi nhấn đăng ký tài khoản với vai trò admin trên form Register, hệ thống sẽ kiểm tra database, nếu đã có 1 tài khoản Admin tồn tại trong hệ thống, form đăng ký admin sẽ không hiện lên đồng thời cửa sổ thông báo Admin đã tồn tại sẽ xuất hiện để thông báo, nếu chưa có tài khoản Admin trong hệ thống, thì form yêu cầu nhập mã xác thực (được khởi tạo bởi hệ thống và được gửi đến email Admin) sẽ xuất hiện, nếu nhập đúng mã thì form đăng ký tài khoản Amin sẽ xuất hiện, nếu sai mã cửa sổ báo lỗi mã xác thực sai sẽ xuất hiện và yêu cầu nhập lại
 
 
 
