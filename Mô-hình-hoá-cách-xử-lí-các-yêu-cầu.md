@@ -221,4 +221,24 @@
 + B2: Lấy tất cả các dữ liệu trong table User của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
+
+## 1.4 Tìm kiếm sách
+### 1.4.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/73617c48-9d41-4b73-b969-9ed4c1fa02b4)
+### 1.4.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin sách cần tìm
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+### 1.4.3 Thuật toán
++ B1: Chọn loại thông tin cần tìm (Loại sách hay sách, tìm theo trường dữ liệu nào)
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
+
  
