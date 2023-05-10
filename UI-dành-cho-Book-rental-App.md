@@ -1,0 +1,2 @@
+# 1. User Control đăng nhập/đăng ký tài khoản mượn sách 
+Việc lưu lại thông tin khách hàng mượn/trả sách là điều quan trọng, các khách hàng có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các khách hàng có thể dễ dàng tạo tài khoản và sử dụng dịch vụ thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
