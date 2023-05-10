@@ -3,6 +3,8 @@
 Book rental App là app quản lý dành cho nhân viên cửa hàng và chủ cửa hàng (Admin)
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
+- Bao gồm 2 UC : * UC Đăng nhập (Login)
+                 * UC Đăng ký tài khoản (Register)
 ### Đối với Tài khoản nhân viên:
 * Việc lưu lại thông tin nhân viên là điều quan trọng, các nhân viên có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các nhân viên có thể dễ dàng tạo tài khoản và quản lý khách hàng và luồng sách thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
 
@@ -21,9 +23,11 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
   + Tên tài khoản hoặc email đăng ký: trường này cho phép nhập tên tài khoản/email đã dùng để đăng ký tài khoản người dùng ở lần đăng ký trước, đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường thứ hai/click ra ngoài nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
   + Mật khẩu: trường này cho phép người dùng nhập mật khẩu mà đã được thiết lập trong lần đăng ký/lần đổi mật khẩu trước,  đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường khác/click ra ngoài textbox nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
+![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
 
-    
+
+
 
 
 
