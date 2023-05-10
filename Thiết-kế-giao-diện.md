@@ -22,6 +22,8 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 - Trường thông tin đăng nhập bao gồm 2 trường:
   + Tên tài khoản hoặc email đăng ký: trường này cho phép nhập tên tài khoản/email đã dùng để đăng ký tài khoản người dùng ở lần đăng ký trước, đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường thứ hai/click ra ngoài nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
+![Screenshot_1](https://github.com/ErikPham18/CNPM/assets/121101254/ec90d67d-a293-4cc2-a61b-dfa6a3460de8)
+
   + Mật khẩu: trường này cho phép người dùng nhập mật khẩu mà đã được thiết lập trong lần đăng ký/lần đổi mật khẩu trước,  đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường khác/click ra ngoài textbox nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
