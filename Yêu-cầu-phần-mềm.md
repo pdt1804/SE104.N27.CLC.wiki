@@ -34,7 +34,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Quên mật khẩu: xác thực bằng chuỗi CCCD và số điện thoại ở lần gần nhất cập nhật. 
 
-+ Quản lý khách hàng và đơn cho thuê: cho phép khách hàng quản lý thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
++ Quản lý khách hàng và đơn cho thuê: cho phép khách hàng chỉnh sửa thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
 
 + Tính năng bảo mật và đăng nhập: tính năng nhớ mật khẩu (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất).
 
@@ -48,7 +48,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 ### 3. Các yêu cầu khác
 
-+ Tài khoản phải được tạo trực tiếp ở thư viện để có thể xác minh CCCD, không hỗ trợ tạo online
++ Tài khoản phải được tạo trực tiếp ở thư viện để có thể xác minh CCCD, không hỗ trợ tạo online, CCCD là username
 
 + Phải kiểm tra thông tin của người thuê sách trước khi cho mượn (đã có tài khoản hay chưa, nếu có thì phải có đủ thông tin số điện thoại, CCCD, địa chỉ) để tránh tình trạng trộm sách
 
