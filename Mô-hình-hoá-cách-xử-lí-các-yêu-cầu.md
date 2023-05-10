@@ -168,17 +168,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 1.2.2. Sửa thông tin user
-#### 1.2.2.1 Sơ đồ luồng dữ liệu:
+### 1.3.2. Sửa thông tin user
+#### 1.3.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/8678cd9a-e29d-4e49-8c21-6457572ad3ac)
-#### 1.2.2.2 Mô tả luồng dữ liệu:
+#### 1.3.2.2 Mô tả luồng dữ liệu:
 + D1: idUser + thông tin chỉnh sửa
 + D2: Không có
 + D3: idUser 
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 1.2.2.3 Thuật toán
+#### 1.3.2.3 Thuật toán
 + B1: Nhập idUser muốn chỉnh sửa và chỉnh sửa thông tin tài khoản (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table User của tất cả các thanh ghi trong table
@@ -187,17 +187,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 1.2.3. Xoá user
-#### 1.2.3.1 Sơ đồ luồng dữ liệu:
+### 1.3.3. Xoá user
+#### 1.3.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/440d5dfb-cd8a-47d6-98b2-93140a82ae4c)
-#### 1.2.3.2 Mô tả luồng dữ liệu:
+#### 1.3.3.2 Mô tả luồng dữ liệu:
 + D1: idUser 
 + D2: Không có
 + D3: idUser 
 + D4: Xoá User chứa idUser 
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 1.2.3.3 Thuật toán
+#### 1.3.3.3 Thuật toán
 + B1: Nhập idUser xoá từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table User của tất cả các thanh ghi trong table
@@ -206,8 +206,8 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 1.2.4. Lấy ra tất cả user
-#### 1.2.4.1 Sơ đồ luồng dữ liệu:
+### 1.3.4. Lấy ra tất cả user
+#### 1.3.4.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/1ec82ace-1546-4d33-a52a-00d5261afa1c)
 #### 1.2.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
@@ -216,7 +216,7 @@
 + D4: Không có
 + D5: Không có
 + D6: Xuất ra tất cả các thanh ghi ở D3
-#### 1.2.4.3 Thuật toán
+#### 1.3.4.3 Thuật toán
 + B1: Thiết lập kết nối với cơ sở dữ liệu
 + B2: Lấy tất cả các dữ liệu trong table User của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
