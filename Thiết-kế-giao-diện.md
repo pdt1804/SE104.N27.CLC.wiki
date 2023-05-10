@@ -1,1 +1,4 @@
-a
+# A. UI dành cho Book rental App
+## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
+Việc lưu lại thông tin khách hàng mượn/trả sách là điều quan trọng, các khách hàng có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các khách hàng có thể dễ dàng tạo tài khoản và sử dụng dịch vụ thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
+Form đăng nhập được tạo ra với nhiệm vụ giúp khách hàng mới đăng ký thông tin tài khoản mới và các khách hàng cũ có thể truy cập vào hệ thống mượn sách dễ dàng cũng như có thể quản lý các thông tin về việc mượn/trả sách mà không cần thông qua nhân viên của app
