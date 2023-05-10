@@ -16,7 +16,9 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Quản lý sách: cho phép người dùng thêm xoá sửa sách vào kho, nếu là sách mới sẽ tự tạo một đối tượng mới trong table, nếu là sách cũ đã có sẽ cộng thêm vào trường số lượng.
 
-+ Xem trạng thái tài khoản mượn sách: cho phép thủ thư có quyền xem trạng thái của thẻ là đang mượn sách hay chưa mượn sách (mỗi tài khoản chỉ được mượn 1 quyển)
++ Quản lý tài khoản mượn sách: tạo tài khoản, sửa và xoá tài khoản
+
++ Xem trạng thái tất cả tài khoản mượn sách: cho phép thủ thư có quyền xem trạng thái của thẻ là đang mượn sách hay chưa mượn sách (mỗi tài khoản chỉ được mượn 1 quyển)
 
 + Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, thể loại sách, tên tác giả, giá cho thuê
 
@@ -28,7 +30,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 ### 2. Website
 
-+ Quản lý tài khoản: cho phép người dùng tạo tài khoản (bao gồm: username là khoá chính và các thông tin của khách hàng), các thông tin bắt buộc có để mượn sách là CCCD, địa chỉ và số điện thoại để tránh tình trạng trộm sách.
++ Đăng nhập: đăng nhập bằng tài khoản được tạo ở App desktop (lên thư viện tạo tài khoản)
 
 + Quên mật khẩu: xác thực bằng chuỗi CCCD và số điện thoại ở lần gần nhất cập nhật. 
 
@@ -45,6 +47,8 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 + Nếu có bất kỳ lỗi không mong muốn phát sinh, phải có một tính năng gửi thông báo đến chủ shop để xử lý vấn đề (Chăm sóc khách hàng)
 
 ### 3. Các yêu cầu khác
+
++ Tài khoản phải được tạo trực tiếp ở thư viện để có thể xác minh CCCD, không hỗ trợ tạo online
 
 + Phải kiểm tra thông tin của người thuê sách trước khi cho mượn (đã có tài khoản hay chưa, nếu có thì phải có đủ thông tin số điện thoại, CCCD, địa chỉ) để tránh tình trạng trộm sách
 
