@@ -319,6 +319,24 @@
 + B5: Đóng kết nối cơ sở dữ liệu
 + B6: Kết thúc
 
+## 2.2 Quên mật khẩu
+### 2.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/82c492a2-246a-471c-91ff-6885d397c969)
+### 2.1.2 Mô tả luồng dữ liệu:
++ D1: username, sđt
++ D2: Không có
++ D3: User có chứa username ở D1
++ D4: Không có
++ D5: Không có
++ D6: Thông báo xác nhận thành công hay thất bại
+### 2.1.3 Thuật toán
++ B1: Nhập username và sđt
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Lấy User có chứa username ở B1, nếu user không tồn tại, thông báo sai username chuyển đến bước B5
++ B4: Kiểm tra xem đối tượng ở B3 có trùng sđt với ở B1 không, nếu trùng thông báo xác nhận thành công chuyển tới màn hình đổi mật khẩu, nếu không thông báo xác nhận không thành công
++ B5: Đóng kết nối cơ sở dữ liệu
++ B6: Kết thúc
+
 
 
 
