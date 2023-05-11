@@ -30,11 +30,11 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
 #### 1.1.2.Đối với UC đăng ký tài khoản
-UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
+- UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
    * Họ và tên: trường này yêu cầu người dùng nhập tên đầy đủ của nhân viên, theo thứ tự Họ + tên đệm(nếu có) + tên, đây là trường bắt buộc nhập
    * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc  
    * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập, không bắt buộc, nếu trường tên đăng nhập bị bỏ trống, hệ thống sẽ lấy số điện thoại làm tên đăng nhập mặc định
-   * Địa chỉ email: trường này yêu cầu người dùng nhập địa chỉ email. Địa chỉ email này sẽ được sử dụng để liên lạc và gửi thông tin liên quan đến công việc cho nhân viên.
+   * Địa chỉ email: trường này yêu cầu người dùng nhập địa chỉ email. Địa chỉ email này sẽ được sử dụng để liên lạc và gửi thông tin liên quan đến công việc cho nhân viên, đồng thời email này cũng là email khôi để gửi mã xác nhận đổi mật khẩu sau này, đây là trường bắt buộc nhập
    * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc 
    * Địa chỉ: trường này yêu cầu nhập địa chỉ nhà riêng của nhân viên, đây là trường bắt buộc
    * Giới tính: trường giới tính là hai checkbox "Nam" và "Nữ", người dùng lựa chọn checkbox đúng với giới tính, nội dung ghi vào cơ sở dữ liệu là nội dung của checkbox tương ứng, đây là trường bắt buộc chọn
@@ -44,7 +44,12 @@ UC đăng ký tài khoản của cả Admin và nhân viên có các trường g
 - Các trường mang tính bắt buộc yêu cầu người dùng phải nhập thông tin vào, nếu người dùng cố tình để trống, viền của textbox sẽ chuyển đỏ để thông báo hoặc 1 cửa sổ thông báo cần nhập sẽ hiện ra
 - Đối với UC đăng ký tài khoản Admin (Chủ cửa hàng) sẽ chỉ có thể đăng ký 1 lần (chỉ có 1 chủ cửa hàng tại 1 thời điểm), khi nhấn đăng ký tài khoản với vai trò admin trên form Register, hệ thống sẽ kiểm tra database, nếu đã có 1 tài khoản Admin tồn tại trong hệ thống, form đăng ký admin sẽ không hiện lên đồng thời cửa sổ thông báo Admin đã tồn tại sẽ xuất hiện để thông báo, nếu chưa có tài khoản Admin trong hệ thống, thì form yêu cầu nhập mã xác thực (được khởi tạo bởi hệ thống và được gửi đến email Admin) sẽ xuất hiện, nếu nhập đúng mã thì form đăng ký tài khoản Amin sẽ xuất hiện, nếu sai mã cửa sổ báo lỗi mã xác thực sai sẽ xuất hiện và yêu cầu nhập lại
 
-
+### 1.2.Các Element thực hiện chức năng trên UC đăng nhập/đăng ký tài khoản
+####1.2.1.Đối với UC Login:
+   * Button Hiện mật khẩu: button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu, hình vuông và có kí hiệu con mắt
+   * LinkLabel Quên mật khẩu: linklabel này nằm bên dưới trường nhập mật khẩu, nhằm chuyển người dùng tới Form Recover Password khi người dùng click vào    (trong trường hợp người dùng quên mật khẩu)
+   * Button Đăng nhập: Buttton này sẽ chuyển người dùng đến Trang chủ của ứng dụng khi click vào trong trường hợp mọi thông tin trong 2 trường Email và Password là chính xác với dữ liệu lưu tại Database, trong trường hợp một trong hai trường trên bị sai, khi nhấn vào button này một cửa sổ thông báo người dùng đã nhập sai nội dung sẽ hiện ra 
+  
 
 
 
