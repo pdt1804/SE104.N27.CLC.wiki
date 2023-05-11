@@ -281,6 +281,25 @@
 + B9: Đóng kết nối cơ sở dữ liệu
 + B10: Kết thúc
 
+## 1.6 Thống kê báo cáo
+### 1.6.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/4f38e72f-f40f-4bfb-9f94-50b0659dfd58)
+### 1.6.2 Mô tả luồng dữ liệu:
++ D1: Nhập tiêu chí để thống kê (chọn khoảng thời gian 1 ngày, 7 ngày, 1 tháng, từ lúc phần mềm hoạt động đến nay) và chọn tiêu chí (sách tồn kho, tất cả các đơn đã mượn sách, doanh thu, các quyển sách được thuê nhiều nhất)
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+### 1.6.3 Thuật toán
++ B1: Nhập tiêu chí để thống kê (chọn khoảng thời gian 1 ngày, 7 ngày, 1 tháng, từ lúc phần mềm hoạt động đến nay) và chọn tiêu chí (sách tồn kho, tất cả các đơn đã mượn sách, doanh thu, các quyển sách được thuê nhiều nhất)
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
++ B4: Trả về tất cả dữ liệu ở B3
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
+
+
 
 
  
