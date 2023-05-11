@@ -241,4 +241,46 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
+
+## 1.5 Xử lí tất cả các đơn mượn sách từ người mượn
+### 1.5.1 Lấy tất cả các đơn chờ xử lí
+#### 1.5.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/206daffd-7864-4fe0-a18c-182b7d646b2f)
+#### 1.5.1.2 Mô tả luồng dữ liệu:
++ D1: Không có
++ D2: Không có
++ D3: Lấy tất cả các đơn cần xử lí
++ D4: Không có
++ D5: Không có
++ D6: D3
+#### 1.5.1.3 Thuật toán
++ B1: Mở kết nối cơ sở dữ liệu
++ B2: Lấy tất cả đơn mượn đang chờ xử lí
++ B3: Trả về tất cả dữ liệu ở B2
++ B4: Đóng kết nối cơ sở dữ liệu
++ B5: Kết thúc
+### 1.5.2 Xử lí các đơn chờ xử lí
+#### 1.5.2.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/0288c854-91e9-4ca1-ac80-d45f3ef591a3)
+#### 1.5.2.2 Mô tả luồng dữ liệu:
++ D1: idUser, trangThai, maDon
++ D2: Không có
++ D3: DonMuonSach chứa maDon của D1
++ D4: Cập nhật trạng thái cho đối tượng DonMuonSach ở D3 và cập nhật trạng thái user chứa idUser sang chờ lấy sách
++ D5: Không có
++ D6: Thông báo thành công hay thất bại (thất bại khi trước đó đang mượn sách chưa trả)
+#### 1.5.1.3 Thuật toán
++ B1: Chọn đơn mượn sách muốn xử lí sau khi load danh sách đơn chờ xử lí
++ B2: Bấm vào kiểm tra tài khoản mượn sách
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Kiểm tra xem trạng thái user, nếu trạng thái user là đang chờ xác nhận - chờ lấy sách - đang mượn sách, mượn thất bại và chuyển tới bước B8, nếu trạng thái là bình thường thì chuyển đến B5
++ B5: Thông báo tài khoản có thể mượn sách, ấn vào button duyệt đơn để đến B6 và B7
++ B6: Cập nhật trạng thái cho user sang chờ lấy sách
++ B7: Cập nhật trạng thái cho đối tượng DonMuonSach đang xử lí sang đã duyệt và chuyển đến B9
++ B8: Thông báo tài khoản chưa trả sách nên không được mượn thêm và bấm từ chối đơn
++ B9: Đóng kết nối cơ sở dữ liệu
++ B10: Kết thúc
+
+
+
  
