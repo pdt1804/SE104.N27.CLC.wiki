@@ -299,6 +299,26 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
+# 2. Website
+
+## 2.1 Đăng nhập
+### 2.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/ErikPham18/CNPM/assets/128351905/82c492a2-246a-471c-91ff-6885d397c969)
+### 2.1.2 Mô tả luồng dữ liệu:
++ D1: username, password
++ D2: Không có
++ D3: User có chứa username ở D1
++ D4: Không có
++ D5: Không có
++ D6: Thông báo đăng nhập thành công hoặc thất bại.
+### 2.1.3 Thuật toán
++ B1: Nhập username và password
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Lấy User có chứa username ở B1, nếu user không tồn tại, thông báo sai username chuyển đến bước B5
++ B4: Kiểm tra xem đối tượng ở B3 có trùng password với ở B1 không, nếu trùng thông báo đăng nhập thành công chuyển tới màn hình chính, nếu không thông báo sai mật khẩu
++ B5: Đóng kết nối cơ sở dữ liệu
++ B6: Kết thúc
+
 
 
 
