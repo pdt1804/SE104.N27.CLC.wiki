@@ -369,8 +369,8 @@
 + B3: Lấy User hiện tại đang đăng nhập và kiểm tra password hiện tại đã nhập có trùng không, nếu không trùng chuyển tới B5
 + B4: Nếu trùng ở B3, cập nhật lại giá trị thuộc tính password bằng giá trị ở mật khẩu mới xuống database
 + B5: Thông báo đổi thành công/thất bại
-+ B3: Đóng kết nối cơ sở dữ liệu và kết nối file
-+ B4: Kết thúc
++ B6: Đóng kết nối cơ sở dữ liệu và kết nối file
++ B7: Kết thúc
 
 
 
