@@ -32,7 +32,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Quản lý khách hàng và đơn cho thuê: cho phép khách hàng chỉnh sửa thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
 
-+ Tính năng bảo mật và đăng nhập: tính năng nhớ mật khẩu (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất).
++ Tính năng đổi mật khẩu và nhớ tài khoản: tính năng nhớ tài khoản (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất), tinh năng đổi mật khẩu nằm trong phần cài đặt giúp người dùng bảo mật hơn về vấn đề tài khoản.
 
 + Xem tất cả sách đang được cho thuê (sách trong kho): xem tên sách, thể loại, giá thuê từng sách, tổng số lượng đã thuê, hình ảnh sách.
 
