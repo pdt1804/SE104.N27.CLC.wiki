@@ -60,4 +60,4 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Trạng thái tài khoản là: bình thường - đang chờ xác nhận - chờ lấy sách - đang mượn sách, đến khi trả sách sẽ quay về trạng thái bình thường
 
-+ Trạng thái đơn là: chờ duyệt - đã duyệt
++ Trạng thái đơn là: chờ duyệt - đã duyệt - đã huỷ đơn (thoả yêu cầu mỗi tài khoản chỉ được mượn 1 quyển sách)
