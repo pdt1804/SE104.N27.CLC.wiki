@@ -28,7 +28,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Đăng nhập: đăng nhập bằng tài khoản được tạo ở App desktop (lên thư viện tạo tài khoản)
 
-+ Quên mật khẩu: xác thực bằng chuỗi CCCD và số điện thoại ở lần gần nhất cập nhật. 
++ Quên mật khẩu: xác thực bằng chuỗi username và số điện thoại ở lần gần nhất cập nhật. 
 
 + Quản lý khách hàng và đơn cho thuê: cho phép khách hàng chỉnh sửa thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
 
