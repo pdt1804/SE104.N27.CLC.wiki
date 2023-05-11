@@ -14,7 +14,6 @@ Book rental App là app quản lý dành cho nhân viên cửa hàng và chủ c
 ### Đối với tài khoản Admin:
 * Ngoài ra form đăng nhập/đăng ký cho phép người dùng đăng ký tài khoản Admin (chủ cửa hàng) với các đặc quyền cao hơn nhân viên, tuy nhiên để truy cập form đăng nhập Admin yêu cầu người dùng cung cấp mã ủy quyền, được tạo bởi hệ thống và được gửi đến email của chủ cửa hàng (Eamil này được khởi tạo trong database)
 
-
 ### 1.1.Các trường (Field) thông tin đăng nhập/đăng ký tài khoản
 
 Các trường dành cho người dùng nhập thông tin cần thiết bao gồm các textbox cùng với các label hướng dẫn thông tin cần/nếu có tương ứng, các label được lồng vào các textbox, khi người dùng click vào textbox tương ứng, label hướng dẫn sẽ tự động bị ẩn đi để người dùng nhập các thông tin được yêu cầu
@@ -25,7 +24,7 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 
 ![Screenshot_1](https://github.com/ErikPham18/CNPM/assets/121101254/ec90d67d-a293-4cc2-a61b-dfa6a3460de8)
 
-   * Mật khẩu: trường này cho phép người dùng nhập mật khẩu mà đã được thiết lập trong lần đăng ký/lần đổi mật khẩu trước,  đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường khác/click ra ngoài textbox nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
+   * Mật khẩu: trường này cho phép người dùng nhập mật khẩu mà đã được thiết lập trong lần đăng ký/lần đổi mật khẩu trước, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*",  đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ khi người dùng chuyển qua trường khác/click ra ngoài textbox nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
@@ -39,13 +38,13 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
    * Địa chỉ: trường này yêu cầu nhập địa chỉ nhà riêng của nhân viên, đây là trường bắt buộc
    * Giới tính: trường giới tính là hai checkbox "Nam" và "Nữ", người dùng lựa chọn checkbox đúng với giới tính, nội dung ghi vào cơ sở dữ liệu là nội dung của checkbox tương ứng, đây là trường bắt buộc chọn
    * Số chứng minh nhân dân/CCCD: yêu cầu nhập số chứng minh nhân dân hoặc số căn cước công dân của nhân viên để xác định danh tính và đăng ký các dịch vụ liên quan, đây là trường bắt buộc 
-   * Mật khẩu: trường này yêu cầu nhập mật khẩu sử dụng để đăng nhập vào hệ thống về sau. Mật khẩu này nên được bảo mật và chỉ được biết đến bởi nhân viên.Mật khẩu phải bao gồm chữ thường, chữ hoa và số, nếu người dùng nhập mật khẩu thiếu các phần bao gồm kia, viền textbox sẽ đổi thành màu đỏ, các chú thích về việc đặt mật khẩu sẽ đi kèm với label nằm lồng trong trường đặt mật khẩu 
-   * Xác nhận mật khẩu: trường này yêu cầu nhập lại mật khẩu để xác nhận rằng người dùng đã nhập đúng mật khẩu mong muốn, trường này là bắt buộc
+   * Mật khẩu: trường này yêu cầu nhập mật khẩu sử dụng để đăng nhập vào hệ thống về sau. Mật khẩu này nên được bảo mật và chỉ được biết đến bởi nhân viên.Mật khẩu phải bao gồm chữ thường, chữ hoa và số, nếu người dùng nhập mật khẩu thiếu các phần bao gồm kia, viền textbox sẽ đổi thành màu đỏ, các chú thích về việc đặt mật khẩu sẽ đi kèm với label nằm lồng trong trường đặt mật khẩu, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*" 
+   * Xác nhận mật khẩu: trường này yêu cầu nhập lại mật khẩu để xác nhận rằng người dùng đã nhập đúng mật khẩu mong muốn, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*" , trường này là bắt buộc
 - Các trường mang tính bắt buộc yêu cầu người dùng phải nhập thông tin vào, nếu người dùng cố tình để trống, viền của textbox sẽ chuyển đỏ để thông báo hoặc 1 cửa sổ thông báo cần nhập sẽ hiện ra
 - Đối với UC đăng ký tài khoản Admin (Chủ cửa hàng) sẽ chỉ có thể đăng ký 1 lần (chỉ có 1 chủ cửa hàng tại 1 thời điểm), khi nhấn đăng ký tài khoản với vai trò admin trên form Register, hệ thống sẽ kiểm tra database, nếu đã có 1 tài khoản Admin tồn tại trong hệ thống, form đăng ký admin sẽ không hiện lên đồng thời cửa sổ thông báo Admin đã tồn tại sẽ xuất hiện để thông báo, nếu chưa có tài khoản Admin trong hệ thống, thì form yêu cầu nhập mã xác thực (được khởi tạo bởi hệ thống và được gửi đến email Admin) sẽ xuất hiện, nếu nhập đúng mã thì form đăng ký tài khoản Amin sẽ xuất hiện, nếu sai mã cửa sổ báo lỗi mã xác thực sai sẽ xuất hiện và yêu cầu nhập lại
 
 ### 1.2.Các Element thực hiện chức năng trên UC đăng nhập/đăng ký tài khoản
-####1.2.1.Đối với UC Login:
+#### 1.2.1.Đối với UC Login:
    * Button Hiện mật khẩu: button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu, hình vuông và có kí hiệu con mắt
    * LinkLabel Quên mật khẩu: linklabel này nằm bên dưới trường nhập mật khẩu, nhằm chuyển người dùng tới Form Recover Password khi người dùng click vào    (trong trường hợp người dùng quên mật khẩu)
    * Button Đăng nhập: Buttton này sẽ chuyển người dùng đến Trang chủ của ứng dụng khi click vào trong trường hợp mọi thông tin trong 2 trường Email và Password là chính xác với dữ liệu lưu tại Database, trong trường hợp một trong hai trường trên bị sai, khi nhấn vào button này một cửa sổ thông báo người dùng đã nhập sai nội dung sẽ hiện ra 
