@@ -59,8 +59,8 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
    * LinkLabel Nhân viên: LinkLabel này sẽ chuyển người dùng trở lại UC Login dành cho nhân viên
    * Đối với Button Đăng ký: Button này sẽ không chuyển người dùng đến giao diện đăng ký dành cho Admin mà trước tiên sẽ chuyển người dùng đến Form nhập mã xác nhận quyền đăng ký tài khoản Admin, nhằm đảm bảo tài khoản Admin không thể được đăng ký tùy ý bởi nhân viên
 
-### 1.2.2.Đối với UC Register:
-#### 1.2.2.1.UC Register dành cho nhân viên
+#### 1.2.2.Đối với UC Register:
+##### 1.2.2.1.UC Register dành cho nhân viên
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu và xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
    * Button Chọn ảnh: Button này khi nhấn vào sẽ mở FileDialog của máy tính giúp người dùng truy cập vào các thư mục và chọn 1 file ảnh dùng làm ảnh đại diện cho tài khoản đang đăng ký
    * PictureBox hiển thị ảnh đại diện: pictureBox này sẽ hiển thị ảnh được người dùng chọn từ thư mục trên máy tính, ảnh này sẽ được sử dụng như ảnh đại diện dành cho nhân viên
