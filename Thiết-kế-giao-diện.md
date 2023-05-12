@@ -72,9 +72,9 @@ hoàn tất việc đăng ký tài khoản mới, trong trường hợp một tr
 ##### Form Xác nhận ủy quyền
 Form xác nhận ủy quyền xuất hiện khi người dùng bấm vào nút Đăng ký tài khoản trong UC Login dành cho Admin, nhằm đảm bảo việc đăng ký có sự cho phép/thuộc về chủ cửa hàng mà không phải một nhân viên bất kì có thể tùy ý đăng ký tài khoản Admin
 - Các trường và Element chức năng trong Form này bao gồm:
-   * Trường mã xác nhận: trường này yêu cầu người dùng nhập mã xác nhận ủy quyền đăng ký, mã xác nhận được tạo ngẫu nhiên vvà được gửi đến Email của chủ cửa hàng, Email này được khai báo trong cơ sở dữ liệu của ứng dụng, Email của Admin có thể được thay đổi khi người dùng truy cập được vào UC Register dành cho Admin và đăng ký 1 email khác
+   * Trường mã xác nhận: trường này yêu cầu người dùng nhập mã xác nhận ủy quyền đăng ký, mã xác nhận được tạo ngẫu nhiên và được gửi đến Email của chủ cửa hàng, Email này được khai báo trong cơ sở dữ liệu của ứng dụng, Email của Admin có thể được thay đổi khi người dùng truy cập được vào UC Register dành cho Admin và đăng ký 1 email khác
    * Button Xác nhận: Xác nhận mã được nhập vào là đúng/sai, nếu đúng sẽ chuyển người dùng đến UC Register dành cho Admin, nếu sai cửa sổ thông báo bạn đã nhập sai mã sẽ xuất hiện yêu cầu người dùng nhập lại
-   * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại email của chủ cửa hàng
+   * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email của chủ cửa hàng
    * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Xác nhận ủy quyền và chuyển người dùng về UC Login 
 ##### Các Element chức năng
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu và xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
@@ -82,6 +82,23 @@ Form xác nhận ủy quyền xuất hiện khi người dùng bấm vào nút �
    * PictureBox hiển thị ảnh đại diện: pictureBox này sẽ hiển thị ảnh được người dùng chọn từ thư mục trên máy tính, ảnh này sẽ được sử dụng như ảnh đại diện dành cho nhân viên
    * Button Đăng ký: Sau khi hoàn tất việc nhập các thông tin bắt buộc và thêm ảnh thành công, ấn vào button này sẽ thực hiện việc lưu tài khản người dùng xuống cơ sở dữ liệu, hoàn tất việc đăng ký tài khoản mới, trong trường hợp một trong các trường thông tin bắt buộc vẫn còn bị bỏ trống, khi nhấn vào button này sẽ hiện ra cửa sổ báo lỗi chưa nhập đủ thông tin
    * Button Hủy: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản và chuyển người dùng về UC Login
+
+### 1.3.UC Đổi mật khẩu
+UC Đổi mật khẩu được tạo nhằm giúp người dùng đổi lại mật khẩu mới trong trường hợp người dùng đã quên mất mật khẩu hiện tại
+#### Form lấy mã xác nhận
+Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật khẩu, nhằm xác nhận người đang cố đăng nhập vào tài khoản là chủ thực sự của tài khoản, bằng cách tạo và gửi mã xác nhận vào email đã dùng để đăng ký tài khoản
+- Các trường và Element chức năng trong Form này bao gồm:
+   * Trường Nhập Email: yêu cầu người dùng nhập email đã dùng để đăng ký tài khoản trước đây
+   * Trường Mã xác nhận: trường này yêu cầu người dùng nhập mã xác nhận, mã xác nhận được tạo ngẫu nhiên và được gửi đến Email đăng ký của nhân viên
+   * Button Xác nhận: Trước tiên kiểm tra Email người dùng nhập có khớp với một trong các Email được lưu trong cơ sở dữ liệu không, nếu sai thì cửa sổ thông báo Email không tồn tại sẽ xuất hiện và yêu cầu nhập lại, nếu đúng sẽ tiếp tục xác nhận mã được nhập vào là đúng/sai, nếu đúng sẽ chuyển người dùng đến UC Đổi mật khẩu, nếu sai cửa sổ thông báo bạn đã nhập sai mã sẽ xuất hiện yêu cầu người dùng nhập lại
+   * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email 
+   * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Login 
+#### Các Element chức năng
+   * Trường Nhập mật khẩu mới: yêu cầu người dùng nhập mật khẩu mới, tối thiểu 8 ký tự, các kí tự được nhập vào trường này sẽ tự động chuyển thành dấu "*" nhằm bảo mật thông tin
+   * Trường Xác nhận mật khẩu: yêu cầu người dùng nhập lại mật khẩu vừa nhập ở trên để chắc chắn đây là mật khẩu mong muốn của người dùng
+   * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường Nhập mật khẩu mới và Xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
+   * Button Đổi mật khẩu: khi nhấn vào, button sẽ khiểm tra hai trường mật khẩu bên trên, nếu nội dung hai trường giống nhau, cửa sổ thông báo đổi mật khẩu thành công sẽ xuất hiện, UC Đổi mật khẩu sẽ đóng và đưa người dùng về UC Login, nếu hai nội dung không khớp nhau, cửa sổ báo lỗi mật khẩu xác nhận không khớp sẽ xuất hiện và yêu cầu nhập lại
+   * Button Hủy: hủy yêu cầu đổi mật khẩu, đóng UC Đổi mật khẩu và đưa người dùng về UC Login
 
    
 
