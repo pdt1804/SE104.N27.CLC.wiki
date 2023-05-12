@@ -45,10 +45,29 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 
 ### 1.2.Các Element thực hiện chức năng trên UC đăng nhập/đăng ký tài khoản
 #### 1.2.1.Đối với UC Login:
+##### 1.2.1.1.Đối với UC Login dành cho nhân viên 
+(Đây là UC mặc định sẽ xuất hiện đầu tiên khi mở ứng dụng)
    * Button Hiện mật khẩu: button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu, hình vuông và có kí hiệu con mắt
    * LinkLabel Quên mật khẩu: linklabel này nằm bên dưới trường nhập mật khẩu, nhằm chuyển người dùng tới Form Recover Password khi người dùng click vào    (trong trường hợp người dùng quên mật khẩu)
-   * Button Đăng nhập: Buttton này sẽ chuyển người dùng đến Trang chủ của ứng dụng khi click vào trong trường hợp mọi thông tin trong 2 trường Email và Password là chính xác với dữ liệu lưu tại Database, trong trường hợp một trong hai trường trên bị sai, khi nhấn vào button này một cửa sổ thông báo người dùng đã nhập sai nội dung sẽ hiện ra 
-  
+   * Button Đăng nhập: Buttton này sẽ chuyển người dùng đến Trang chủ của ứng dụng khi click vào trong trường hợp mọi thông tin trong 2 trường Email và Password là chính xác với dữ liệu lưu tại Database, trong trường hợp một trong hai trường trên bị sai, khi nhấn vào button này một cửa sổ thông báo người dùng đã nhập sai thông tin đăng nhập sẽ hiện ra
+   * LinkLabel Quản trị viên: LinkLabel này sẽ chuyển người dùng đến UC Login dành cho Admin khi click vào (trong trường hợp người đăng nhập là quản trị viên/chủ cửa hàng)
+   * Button Thoát: Buttton sẽ thực hiện đóng ứng dụng khi người dùng click vào 
+   * Button Đăng ký: khi click vào, button này sẽ chuyển người dùng đến UC Đăng ký tài khoản (mặc định sẽ chuyển tới UC đăng ký tài khoản nhân viên)
+
+##### 1.2.1.1.Đối với UC Login dành cho Admin
+   * Các Element chức năng trong UC này giống với các Element trong UC Login dành cho nhân viên, bao gồm: Button Hiện mật khẩu, Button Đăng nhập, Button Thoát, Button Đăng ký, LinkLabel Quên mật khẩu
+   * LinkLabel Nhân viên: LinkLabel này sẽ chuyển người dùng trở lại UC Login dành cho nhân viên
+   * Đối với Button Đăng ký: Button này sẽ không chuyển người dùng đến giao diện đăng ký dành cho Admin mà trước tiên sẽ chuyển người dùng đến Form nhập mã xác nhận quyền đăng ký tài khoản Admin, nhằm đảm bảo tài khoản Admin không thể được đăng ký tùy ý bởi nhân viên
+
+#### 1.2.2.Đối với UC Register:
+#### 1.2.2.2.UC Register dành cho nhân viên
+   * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu và xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
+   * Button Chọn ảnh: Button này khi nhấn vào sẽ mở FileDialog của máy tính giúp người dùng truy cập vào các thư mục và chọn 1 file ảnh dùng làm ảnh đại diện cho tài khoản đang đăng ký
+   * PictureBox hiển thị ảnh đại diện: pictureBox này sẽ hiển thị ảnh được người dùng chọn từ thư mục trên máy tính, ảnh này sẽ được sử dụng như ảnh đại diện dành cho nhân viên
+   * Button Đăng ký: Sau khi hoàn tất việc nhập các thông tin bắt buộc và thêm ảnh thành công, ấn vào button này sẽ thực hiện việc lưu tài khản người dùng xuống cơ sở dữ liệu
+hoàn tất việc đăng ký tài khoản mới, trong trường hợp một trong các trường thông tin bắt buộc vẫn còn bị bỏ trống, khi nhấn vào button này sẽ hiện ra cửa sổ báo lỗi chưa nhập đủ thông tin
+   * Button Hủy: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản và chuyển người dùng về UC Login
+   
 
 
 
