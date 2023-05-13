@@ -299,78 +299,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
-# 2. Website
 
-## 2.1 Đăng nhập
-### 2.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/82c492a2-246a-471c-91ff-6885d397c969)
-### 2.1.2 Mô tả luồng dữ liệu:
-+ D1: username, password
-+ D2: Không có
-+ D3: User có chứa username ở D1
-+ D4: Không có
-+ D5: Không có
-+ D6: Thông báo đăng nhập thành công hoặc thất bại.
-### 2.1.3 Thuật toán
-+ B1: Nhập username và password
-+ B2: Mở kết nối cơ sở dữ liệu
-+ B3: Lấy User có chứa username ở B1, nếu user không tồn tại, thông báo sai username chuyển đến bước B5
-+ B4: Kiểm tra xem đối tượng ở B3 có trùng password với ở B1 không, nếu trùng thông báo đăng nhập thành công chuyển tới màn hình chính, nếu không thông báo sai mật khẩu
-+ B5: Đóng kết nối cơ sở dữ liệu
-+ B6: Kết thúc
-
-## 2.2 Quên mật khẩu
-### 2.2.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/82c492a2-246a-471c-91ff-6885d397c969)
-### 2.2.2 Mô tả luồng dữ liệu:
-+ D1: username, sđt
-+ D2: Không có
-+ D3: User có chứa username ở D1
-+ D4: Không có
-+ D5: Không có
-+ D6: Thông báo xác nhận thành công hay thất bại
-### 2.2.3 Thuật toán
-+ B1: Nhập username và sđt
-+ B2: Mở kết nối cơ sở dữ liệu
-+ B3: Lấy User có chứa username ở B1, nếu user không tồn tại, thông báo sai username chuyển đến bước B5
-+ B4: Kiểm tra xem đối tượng ở B3 có trùng sđt với ở B1 không, nếu trùng thông báo xác nhận thành công chuyển tới màn hình đổi mật khẩu, nếu không thông báo xác nhận không thành công
-+ B5: Đóng kết nối cơ sở dữ liệu
-+ B6: Kết thúc
-
-## 2.3 Tính năng đổi mật khẩu và nhớ tài khoán
-### 2.3.1 Nhớ tài khoản
-#### 2.3.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/a6697a90-df94-41f4-8466-f4149376dd20)
-#### 2.3.1.2 Mô tả luồng dữ liệu:
-+ D1: Không có
-+ D2: Không có
-+ D3: username và password trong filesystem, User trong database
-+ D4: Không có
-+ D5: Không có
-+ D6: Thành công trả về màn hình chính, không thành công (filesystem không chứa gì hết) trả về màn hình login
-#### 2.3.1.3 Thuật toán
-+ B1: Mở kết nối cơ sở dữ liệu và kết nối file
-+ B2: Lấy username và password, nếu file rỗng thì chuyển đến màn hình login và chuyển tới B3 nếu lấy được username vá password trong file thì kiểm tra xem có tồn tại user trong database trùng username với password đã lấy hay không, nếu không trùng, xoá nội dung trong file và chuyển đến B3, nếu trùng chuyển đến màn hình chính với dữ liệu của user chứa username trong file
-+ B3: Đóng kết nối cơ sở dữ liệu và kết nối file
-+ B4: Kết thúc
-### 2.3.2 Đổi mật khẩu
-#### 2.3.2.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/31b6b4d2-5ee8-4357-b174-3255e4dc1a96)
-#### 2.3.2.2 Mô tả luồng dữ liệu:
-+ D1: password và new password
-+ D2: Không có
-+ D3: user 
-+ D4: cập nhật lại giá trị password thành giá trị new password
-+ D5: Không có
-+ D6: Thông báo đổi thành công/thất bại
-#### 2.3.2.3 Thuật toán
-+ B1: Nhập mật khẩu hiện tại và mật khẩu mới
-+ B2: Mở kết nối cơ sở dữ liệu và kết nối file
-+ B3: Lấy User hiện tại đang đăng nhập và kiểm tra password hiện tại đã nhập có trùng không, nếu không trùng chuyển tới B5
-+ B4: Nếu trùng ở B3, cập nhật lại giá trị thuộc tính password bằng giá trị ở mật khẩu mới xuống database
-+ B5: Thông báo đổi thành công/thất bại
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Kết thúc
 
 
 
