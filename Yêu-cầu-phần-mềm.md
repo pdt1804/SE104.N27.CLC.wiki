@@ -24,25 +24,7 @@ Phần mềm quản lý thư viện cần có các tính năng sau:
 
 + Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng cho thuê sách như doanh số cho thuê theo ngày, tuần, tháng, sách còn tồn kho, sách nào được thuê nhiều nhất trong thể loại sách, doanh thu của tháng.
 
-### 2. Website
-
-+ Đăng nhập: đăng nhập bằng tài khoản được tạo ở App desktop (lên thư viện tạo tài khoản)
-
-+ Quên mật khẩu: xác thực bằng chuỗi username và số điện thoại ở lần gần nhất cập nhật. 
-
-+ Quản lý khách hàng và đơn cho thuê: cho phép khách hàng chỉnh sửa thông tin khách hàng (chỉnh sửa thông tin) và xem lịch sử đã thuê sách trên website
-
-+ Tính năng đổi mật khẩu và nhớ tài khoản: tính năng nhớ tài khoản (tự động đăng nhập nếu lần đăng nhập trước đó chưa đăng xuất), tinh năng đổi mật khẩu nằm trong phần cài đặt giúp người dùng bảo mật hơn về vấn đề tài khoản.
-
-+ Xem tất cả sách đang được cho thuê (sách trong kho): xem tên sách, thể loại, giá thuê từng sách, tổng số lượng đã thuê, hình ảnh sách.
-
-+ Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, tác giả hoặc tìm kiếm theo bộ lọc (thể loại sách, giá thuê, tổng số lần thuê)
-
-+ Thêm, sửa, xoá các comment vào từng sách.
-
-+ Nếu có bất kỳ lỗi không mong muốn phát sinh, phải có một tính năng gửi thông báo đến chủ shop để xử lý vấn đề (Chăm sóc khách hàng)
-
-### 3. Các yêu cầu khác
+### 2. Các yêu cầu khác
 
 + Tài khoản phải được tạo trực tiếp ở thư viện để có thể xác minh CCCD, không hỗ trợ tạo online, CCCD là username
 
