@@ -10,8 +10,8 @@
 
 
 
-### 2. USECASE Quản lý sách
-#### Thêm
+### 3. USECASE Quản lý sách
+3.1 Thêm
 | Mô tả | Cho phép người dùng thêm các đối tượng vào danh sách sách, thể loại, tác giả | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
@@ -21,6 +21,35 @@
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
+3.2 Xóa
+| Mô tả | Cho phép người dùng xóa một đối tượng danh sách sách, thể loại, tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn  đối tượng cần xóa <br> 4. Hệ thống hiển thị hộp thoại xác nhận xóa. <br> 5. Chọn nút "xóa". <br> 6. Thông báo thành công khi xác nhận xóa.| 
+| Dòng sự kiện phụ | Nếu xác nhận không xóa thì quay lại dòng sự kiện 3. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo xóa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+3.3 Sửa
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng danh sách sách, thể loại, tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi xác nhận sửa.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+3.4 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng danh sách sách, thể loại, tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Sách <br> • Thể loại <br> • Tác giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
 
 ### USECASE:
 I. Tài khoản:
