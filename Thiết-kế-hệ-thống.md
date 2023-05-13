@@ -11,14 +11,15 @@
 
 
 ### 2. USECASE Quản lý sách
-
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/1075b9cc-e3a4-4783-94e8-ac171843ddf8)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/eb7075dc-bd68-4fe5-bb4c-f7b80f90eea2)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/65e3e3c5-b428-498b-b55e-b7d5f91aab3b)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/6125b759-9232-4e10-ae96-d47665951805)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/c1b5ced7-b83e-4b5d-909d-8c75e64fd3aa)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/af137cde-1206-4c78-b95e-5582dcae7e27)
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/826cbe49-2f66-4a57-9ef2-c196acc1eef4)
+#### Thêm
+| Mô tả | Cho phép người dùng thêm các đối tượng vào danh sách sách, thể loại, tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
 
 
 ### USECASE:
