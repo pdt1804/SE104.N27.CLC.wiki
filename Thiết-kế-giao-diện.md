@@ -105,6 +105,10 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    + Panel bên phải được thiết kế thành thanh menu của App, giúp dễ dàng điều hướng người dùng đến giao diện tính năng mong muốn cũng như quay lại các giao diện trước đây 
    + Panel bên trái là nơi hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
 ### 2.1.Menu Bar
+- Thanh menu của App đặt bên trái của UC Home, là một danh sách các button trỏ đến các UC tính năng của App, nhằm tạo sự thuận tiện cho người dùng trong việc sử dụng các tính năng của App và cũng là bản tóm tắt các tính năng đang được hỗ trợ
+#### Các thành phần và Element của Menu Bar:
+   * Logo ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thnah menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app, khi người dùng click vào picturebox này, panel bên phải sẽ chuyển về giao diện màn hình chờ (màn hình khóa) của app
+   * Button Dashboard: button này sẽ hiển thị giao diện của UC Dashboard ở panel bên phải của UC Home khi người dùng click vào 
 
 
    
