@@ -7,7 +7,8 @@ Sơn:
 + Thiết kế cơ sở dữ liệu
 
 Quân:
-+ Thiết kế giao diện
++ Thiết kế giao diện cho App quản lý sách (dành cho nhân viên và chủ cửa hàng)
++ Thiết kế giao diện cho Web cho thuê sách (dành cho khách hàng thuê sách)
 
 Thông
 + Giới thiệu về Wiki
