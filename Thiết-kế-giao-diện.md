@@ -99,7 +99,12 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường Nhập mật khẩu mới và Xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
    * Button Đổi mật khẩu: khi nhấn vào, button sẽ khiểm tra hai trường mật khẩu bên trên, nếu nội dung hai trường giống nhau, cửa sổ thông báo đổi mật khẩu thành công sẽ xuất hiện, UC Đổi mật khẩu sẽ đóng và đưa người dùng về UC Login, nếu hai nội dung không khớp nhau, cửa sổ báo lỗi mật khẩu xác nhận không khớp sẽ xuất hiện và yêu cầu nhập lại
    * Button Hủy: hủy yêu cầu đổi mật khẩu, đóng UC Đổi mật khẩu và đưa người dùng về UC Login
-
+## 2.User Control Home 
+- User Control Home đóng vai trò là bộ khung của app, nơi đặt Menu bar chứa các button điều hướng người dùng đến User Control tính năng tướng ứng và vùng hiển thị cị giao diện của các User Control đảm nhiệm các chức năng của app 
+- Được chia thành 2 phần bởi 2 Panel
+   + Panel bên phải được thiết kế thành thanh menu của App, giúp dễ dàng điều hướng người dùng đến giao diện tính năng mong muốn cũng như quay lại các giao diện trước đây 
+   + Panel bên trái là nơi hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
+### 2.1.Menu Bar
 
 
    
