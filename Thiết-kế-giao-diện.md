@@ -101,6 +101,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường Nhập mật khẩu mới và Xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
    * Button Đổi mật khẩu: khi nhấn vào, button sẽ khiểm tra hai trường mật khẩu bên trên, nếu nội dung hai trường giống nhau, cửa sổ thông báo đổi mật khẩu thành công sẽ xuất hiện, UC Đổi mật khẩu sẽ đóng và đưa người dùng về UC Login, nếu hai nội dung không khớp nhau, cửa sổ báo lỗi mật khẩu xác nhận không khớp sẽ xuất hiện và yêu cầu nhập lại
    * Button Hủy: hủy yêu cầu đổi mật khẩu, đóng UC Đổi mật khẩu và đưa người dùng về UC Login
+
 ## 2.User Control Home 
 - User Control Home đóng vai trò là bộ khung của app, nơi đặt Menu bar chứa các button điều hướng người dùng đến User Control tính năng tướng ứng và vùng hiển thị giao diện của các User Control đảm nhiệm các chức năng của app 
 - Được chia thành 2 phần bởi 2 Panel
@@ -121,6 +122,44 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Thoát: button thực hiện việc thoát UC Home nhưng không đóng ứng dụng mà chỉ kết thúc và lưu phiên làm việc của nhân viên trên ứng dụng và chuyển trở lại giao diện Đăng nhập
 ### 2.2.Panel hiển thị các User Control chức năng
 - Hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
+
+## 3.User Control Dashboard
+### Tổng quan
+- Hiển thị các thông tin quản lý cơ bản và các thông kê dưới dạng biểu đồ cho doanh thu, lợi nhuận cho thuê sách theo thời gian có thể tùy chỉnh
+- Cung cấp cái nhìn tổng quan về việc kinh doanh sách hiện tại và quá khứ, số sách đang cho thuê, số sách trong kho, cách sách được đặt nhiều nhất trong khoảng thời gian tháng
+- Các dữ liệu hiển thị trên trang Dashboard chỉ đơn giản là các con số thống kê tổng thể cho các mục đang xét, không có thông tin chi tiết, các chi tiết liên quan đến các số liệu hiển thị trên Dashboard có thể được kiểm tra và tính toán trên các UC khác
+### Các chức năng cụ thể
+#### 1.Số đơn trong ngày
+- Hiển thị tổng các đơn đặt mượn sách trong một ngày cụ thể, có thể tùy chỉnh ngày và ngày hiển thị mặc định là ngày hiện tại trên lịch
+- Cụm hiển thị này bao gồm các Element:
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
+  * Label chú thích thông số đang hiển thị "Số đơn trong ngày"
+  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/60821dc5-e079-4d61-be73-f2666526cc4a)
+
+#### 2.Tổng doanh thu
+- Hiển thị tổng doanh thu từ việc cho thuê sách trong một khoảng thời gian cụ thể, có thể tùy chỉnh thời gian, mặc định sẽ hiển thị tổng doanh thu trong ngày hiện tại, thông tin hiển thị chỉ là con số cụ thể, không có chi tiết doanh thu
+- Cụm hiển thị này bao gồm các Element:
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
+  * Label chú thích thông số đang hiển thị "Tổng doanh thu"
+  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/045f5793-b7b1-4e92-a148-f08161a731da)
+
+#### 3.Tổng số sách đang cho thuê
+- Hiển thị tổng số sách đang được cho thuê trong một khoảng thời gian cụ thể, có thể tùy chỉnh theo mong muốn, thời gian hiển thị mặc định là ngày hiện tại theo lịch, nội dung hiển thị chỉ gồm con số, không có thống kê chi tiết
+- Cụm hiển thị này bao gồm các Element:
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
+  * Label chú thích thông số đang hiển thị "Tổng số sach đang thuê"
+  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/c60d230d-2596-482b-a4a7-0c79734e279d)
+
+
+ 
+ 
+
 
    
 
