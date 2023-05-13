@@ -24,7 +24,7 @@
 ### USECASE:
 I. Tài khoản:
  1. Admin:
- * Tên: Tạo tài khoản: 
+ * **Tên: Tạo tài khoản: **
  * Mô tả: Chủ cửa hàng muốn có một tài khoản Admin để quản lý thư viện.
 
  Bước 1: Chủ cửa hàng liên hệ với người tạo ra app.
@@ -36,7 +36,7 @@ I. Tài khoản:
  * Kết quả mong đợi: Có được tài khoản Admin để quản lý.
 
  2. Nhân viên:
- * Tên: Tạo tài khoản: 
+ * **Tên: Tạo tài khoản: **
  * Mô tả: Nhân viên cửa hàng muốn có một tài khoản để quản lý thư viện.
 
  Bước 1: Nhân viên đến cửa hàng.
@@ -49,7 +49,7 @@ I. Tài khoản:
 
  * Kết quả mong đợi: Có được tài khoản nhân viên quản lý để quản lý để quản lý thư viện.
 
- * Tên: Xóa tài khoản: 
+ * **Tên: Xóa tài khoản: **
  * Mô tả: Nhân viên cửa hàng muốn nghỉ việc.
 
  Bước 1: Nhân viên đến cửa hàng.
@@ -63,7 +63,7 @@ I. Tài khoản:
  * Kết quả mong đợi: Được xóa tài khoản nhân viên quản lý để quản lý.
 
  3. Khách hàng:
- * Tên: Tạo tài khoản: 
+ * **Tên: Tạo tài khoản: **
  * Mô tả: Khách hàng muốn có một tài khoản để mượn sách của thư viện.
 
  Bước 1: Khách hàng đến cửa hàng.
@@ -78,7 +78,7 @@ I. Tài khoản:
 
  * Kết quả mong đợi: Có được tài khoản khách hàng để mượn sách từ thư viện.
 
- * Tên: Xóa tài khoản: 
+ * **Tên: Xóa tài khoản: **
  * Mô tả: Khách hàng không mượn sách nữa nên muốn xóa tài khoản.
 
  Bước 1: Khách hàng đến cửa hàng.
@@ -98,7 +98,7 @@ II. Quản lý:
 
  1.1.1. Quản lý loại đọc giả: 
 
- * Tên: Tìm kiếm: 
+ * **Tên: Tìm kiếm: **
  * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin loại đọc giả trong database.
 
  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
@@ -113,7 +113,7 @@ II. Quản lý:
 
  * Kết quả mong đợi: Tìm được thông tin về loại đọc giả.
 
- * Tên: Thêm loại đọc giả: 
+ * **Tên: Thêm loại đọc giả: **
  * Mô tả: Quản lý của cửa hàng muốn thêm thông tin loại đọc giả mới vào trong database.
 
  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
@@ -134,7 +134,7 @@ II. Quản lý:
 
  * Kết quả mong đợi: Thêm thành công loại đọc giả mới.
 
- * Tên: Xóa loại đọc giả: 
+ * **Tên: Xóa loại đọc giả:** 
  * Mô tả: Quản lý của cửa hàng muốn xóa thông tin loại đọc giả đã có sẵn trong database.
 
  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
@@ -154,4 +154,746 @@ II. Quản lý:
  Bước 8: Kết thúc.
 
  * Kết quả mong đợi: Xóa thành công loại đọc giả đã có sẵn.
+
+ * **Tên: Sửaloại đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửathông tin loại đọc giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý loại đọc giả.
+
+  Bước 4: Click loại đọc giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin loại đọc giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa loại đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửaloại đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công loại đọc giả đã có sẵn.
+
+ 1.1.2. Quản lý đọc giả: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin đọc giả trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Tìm kiếm thông tin đọc giả trong thanh tìm kiếm bằng cách nhập chính xác tên đọc giả, sđt hoặc mã đọc giả.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về đọc giả.
+
+ * **Tên: Thêm đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin đọc giả mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Click vào phần tạo để tạo thông tin đọc giả.
+
+ Bước 5: Nhập thông tin chi tiết về đọc giả muốn thêm, trong trường hợp thông tin bị trùng với đọc giả đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công đọc giả mới.
+
+ * **Tên: Xóa đọc giả:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin đọc giả đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Click đọc giả cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công đọc giả đã có sẵn.
+
+ * **Tên: Sửa thông tin đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin đọc giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý đọc giả.
+
+  Bước 4: Click đọc giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin đọc giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công đọc giả đã có sẵn.
+
+ 1.2. Thủ Thư:
+1.1.1. Quản lý loại đọc giả: 
+
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin loại đọc giả trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý loại đọc giả.
+
+ Bước 4: Tìm kiếm thông tin loại đọc giả trong thanh tìm kiếm bằng cách nhập chính xác tên loại đọc giả.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về loại đọc giả.
+
+ * **Tên: Thêm loại đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin loại đọc giả mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý loại đọc giả.
+
+ Bước 4: Click vào phần tạo để tạo thông tin loại đọc giả.
+
+ Bước 5: Nhập thông tin chi tiết về loại đọc giả muốn thêm, trong trường hợp thông tin bị trùng với loại đọc giả đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm loại đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng k quyết định là sẽ thêm loại đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công loại đọc giả mới.
+
+ * **Tên: Xóa loại đọc giả:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin loại đọc giả đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý loại đọc giả.
+
+ Bước 4: Click loại đọc giả cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa loại đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa loại đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công loại đọc giả đã có sẵn.
+
+ * **Tên: Sửaloại đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửathông tin loại đọc giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý loại đọc giả.
+
+  Bước 4: Click loại đọc giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin loại đọc giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa loại đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửaloại đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công loại đọc giả đã có sẵn.
+
+ 1.1.2. Quản lý đọc giả: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin đọc giả trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Tìm kiếm thông tin đọc giả trong thanh tìm kiếm bằng cách nhập chính xác tên đọc giả, sđt hoặc mã đọc giả.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về đọc giả.
+
+ * **Tên: Thêm đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin đọc giả mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Click vào phần tạo để tạo thông tin đọc giả.
+
+ Bước 5: Nhập thông tin chi tiết về đọc giả muốn thêm, trong trường hợp thông tin bị trùng với đọc giả đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công đọc giả mới.
+
+ * **Tên: Xóa đọc giả:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin đọc giả đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý đọc giả.
+
+ Bước 4: Click đọc giả cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công đọc giả đã có sẵn.
+
+ * **Tên: Sửa thông tin đọc giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin đọc giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý đọc giả.
+
+  Bước 4: Click đọc giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin đọc giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa đọc giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa đọc giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công đọc giả đã có sẵn.
+
+ 2. Quản lý sách:
+1.1. Admin:
+
+ 1.1.1. Quản lý sách: 
+
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin sách trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Tìm kiếm thông tin sách trong thanh tìm kiếm bằng cách nhập chính xác tên sách.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về sách.
+
+ * **Tên: Thêm sách: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin sách mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Click vào phần tạo để tạo thông tin sách.
+
+ Bước 5: Nhập thông tin chi tiết về sách muốn thêm, trong trường hợp thông tin bị trùng với sách đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng k quyết định là sẽ thêm sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công sách mới.
+
+ * **Tên: Xóa sách:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin sách đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Click sách cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công sách đã có sẵn.
+
+ * **Tên: Sửa sách: **
+ * Mô tả: Quản lý của cửa hàng muốn sửathông tin sách đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý sách.
+
+  Bước 4: Click sách cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin sách theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửasách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công sách đã có sẵn.
+
+ 1.1.2. Quản lý thể loại sách: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin thể loại sách trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Tìm kiếm thông tin thể loại sách trong thanh tìm kiếm bằng cách nhập chính xác tên thể loại sách, sđt hoặc mã thể loại sách.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về thể loại sách.
+
+ * **Tên: Thêm thể loại sách: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin thể loại sách mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Click vào phần tạo để tạo thông tin thể loại sách.
+
+ Bước 5: Nhập thông tin chi tiết về thể loại sách muốn thêm, trong trường hợp thông tin bị trùng với thể loại sách đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công thể loại sách mới.
+
+ * **Tên: Xóa thể loại sách:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin thể loại sách đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Click thể loại sách cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công thể loại sách đã có sẵn.
+
+ * **Tên: Sửa thông tin thể loại sách: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin thể loại sách đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý thể loại sách.
+
+  Bước 4: Click thể loại sách cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin thể loại sách theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công thể loại sách đã có sẵn.
+1.1.3. Quản lý tác giả: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin tác giả trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Tìm kiếm thông tin tác giả trong thanh tìm kiếm bằng cách nhập chính xác tên tác giả, sđt hoặc mã tác giả.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về tác giả.
+
+ * **Tên: Thêm tác giả: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin tác giả mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Click vào phần tạo để tạo thông tin tác giả.
+
+ Bước 5: Nhập thông tin chi tiết về tác giả muốn thêm, trong trường hợp thông tin bị trùng với tác giả đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công tác giả mới.
+
+ * **Tên: Xóa tác giả:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin tác giả đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Click tác giả cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công tác giả đã có sẵn.
+
+ * **Tên: Sửa thông tin tác giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin tác giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý tác giả.
+
+  Bước 4: Click tác giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin tác giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công tác giả đã có sẵn.
+
+
+ 1.2. Thủ Thư:
+1.1.1. Quản lý sách: 
+
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin sách trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Tìm kiếm thông tin sách trong thanh tìm kiếm bằng cách nhập chính xác tên sách.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về sách.
+
+ * **Tên: Thêm sách: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin sách mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Click vào phần tạo để tạo thông tin sách.
+
+ Bước 5: Nhập thông tin chi tiết về sách muốn thêm, trong trường hợp thông tin bị trùng với sách đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng k quyết định là sẽ thêm sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công sách mới.
+
+ * **Tên: Xóa sách:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin sách đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý sách.
+
+ Bước 4: Click sách cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công sách đã có sẵn.
+
+ * **Tên: Sửasách: **
+ * Mô tả: Quản lý của cửa hàng muốn sửathông tin sách đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý sách.
+
+  Bước 4: Click sách cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin sách theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửasách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công sách đã có sẵn.
+
+ 1.1.2. Quản lý thể loại sách: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin thể loại sách trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Tìm kiếm thông tin thể loại sách trong thanh tìm kiếm bằng cách nhập chính xác tên thể loại sách, sđt hoặc mã thể loại sách.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về thể loại sách.
+
+ * **Tên: Thêm thể loại sách: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin thể loại sách mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Click vào phần tạo để tạo thông tin thể loại sách.
+
+ Bước 5: Nhập thông tin chi tiết về thể loại sách muốn thêm, trong trường hợp thông tin bị trùng với thể loại sách đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công thể loại sách mới.
+
+ * **Tên: Xóa thể loại sách:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin thể loại sách đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý thể loại sách.
+
+ Bước 4: Click thể loại sách cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công thể loại sách đã có sẵn.
+
+ * **Tên: Sửa thông tin thể loại sách: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin thể loại sách đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý thể loại sách.
+
+  Bước 4: Click thể loại sách cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin thể loại sách theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa thể loại sách sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa thể loại sách thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công thể loại sách đã có sẵn.
+1.1.3. Quản lý tác giả: 
+ * **Tên: Tìm kiếm: **
+ * Mô tả: Quản lý của cửa hàng muốn tìm kiếm thông tin tác giả trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Tìm kiếm thông tin tác giả trong thanh tìm kiếm bằng cách nhập chính xác tên tác giả, sđt hoặc mã tác giả.
+
+ Bước 5: Kết thúc.
+
+ * Kết quả mong đợi: Tìm được thông tin về tác giả.
+
+ * **Tên: Thêm tác giả: **
+ * Mô tả: Quản lý của cửa hàng muốn thêm thông tin tác giả mới vào trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Click vào phần tạo để tạo thông tin tác giả.
+
+ Bước 5: Nhập thông tin chi tiết về tác giả muốn thêm, trong trường hợp thông tin bị trùng với tác giả đã có sẵn, khi chủ cửa hàng ấn xác nhận thì sẽ hiện lên thông báo bị trùng và yêu cầu sửa lại nếu có sai xót.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn thêm thì click vào ô Xác nhận, trong trường hợp thông tin bị sai lệch hoặc cần chỉnh sửa thì chủ cửa hàng ấn chọn xóa để xóa toàn bộ nội dung đã nhập.
+
+ Bước 7: Ô thông báo xác nhận muốn thêm tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ thêm tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Thêm thành công tác giả mới.
+
+ * **Tên: Xóa tác giả:** 
+ * Mô tả: Quản lý của cửa hàng muốn xóa thông tin tác giả đã có sẵn trong database.
+
+ Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+ Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+ Bước 3: Chọn danh mục quản lý tác giả.
+
+ Bước 4: Click tác giả cần xóa.
+
+ Bước 5: Góc dưới phía bên trái sẽ có một nút Xóa. Ấn nút xóa.
+
+ Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn xóa thì click vào ô Xác nhận.
+
+ Bước 7: Ô thông báo xác nhận muốn xóa tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ xóa tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Xóa thành công tác giả đã có sẵn.
+
+ * **Tên: Sửa thông tin tác giả: **
+ * Mô tả: Quản lý của cửa hàng muốn sửa thông tin tác giả đã có sẵn trong database.
+
+  Bước 1: Quản lý truy cập vào trang web của cửa hàng.
+
+  Bước 2: Đăng nhập bằng tài khoản Admin đã được người thiết kế phần mềm tạo.
+
+  Bước 3: Chọn danh mục quản lý tác giả.
+
+  Bước 4: Click tác giả cần sửa.
+
+  Bước 5: Chỉnh sửa thông tin tác giả theo ý chủ cửa hàng.
+
+  Bước 6: Nếu chủ cửa hàng muốn xác nhận là muốn sửa thì click vào ô Lưu.
+
+  Bước 7: Ô thông báo xác nhận muốn sửa tác giả sẽ hiện lên, chủ cửa hàng chắc chắn với quyết định của mình thì sẽ ấn xác nhận, trong trường hợp chủ cửa hàng không quyết định là sẽ sửa tác giả thì ấn hủy.
+
+ Bước 8: Kết thúc.
+
+ * Kết quả mong đợi: Sửa thành công tác giả đã có sẵn.
+
+
+
 ***
