@@ -124,6 +124,9 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
 
 ## 3.User Control Dashboard
+
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/2b44babf-76c2-49e7-9e84-374e9fad1deb)
+
 ### Tổng quan
 - Hiển thị các thông tin quản lý cơ bản và các thông kê dưới dạng biểu đồ cho doanh thu, lợi nhuận cho thuê sách theo thời gian có thể tùy chỉnh
 - Cung cấp cái nhìn tổng quan về việc kinh doanh sách hiện tại và quá khứ, số sách đang cho thuê, số sách trong kho, cách sách được đặt nhiều nhất trong khoảng thời gian tháng
@@ -136,6 +139,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
   * Label chú thích thông số đang hiển thị "Số đơn trong ngày"
   * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/60821dc5-e079-4d61-be73-f2666526cc4a)
 
 #### 2.Tổng doanh thu
@@ -145,6 +149,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
   * Label chú thích thông số đang hiển thị "Tổng doanh thu"
   * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/045f5793-b7b1-4e92-a148-f08161a731da)
 
 #### 3.Tổng số sách đang cho thuê
@@ -154,18 +159,33 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
   * Label chú thích thông số đang hiển thị "Tổng số sach đang thuê"
   * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/c60d230d-2596-482b-a4a7-0c79734e279d)
 
+#### 4.Cụm chỉnh thời gian
+- Cho phép người dùng chỉnh thời gian thành các khoảng mong muốn để xem được các thông số thống kê trong dashboard
+- Việc chỉnh thời gian làm thay đổi toàn bộ thông số hiển thị trên Dashboard
+- Thời gian hiển thị mặc định luôn là ngày hiện tại trong lịch
+- Cụm điều chỉnh này bao gồm các Element:
+  * DateTimePicker StartDay: dùng để chọn ngày bắt đầu mong muốn điều chỉnh, các điều chỉnh đi kèm tháng và năm tương ứng
+  * Label StartDay: được đặt phía trên DateTimePicker StartDay để ẩn đi element này nhằm tạo tính thẩm mỹ và màu sắc cho giao diện, thông tin hiển thị trên label thay đổi theo thông tin thời gian được chọn bởi DateTimePicker bên dưới
+  * DateTimePicker EndDay: dùng để chọn ngày kết thúc mong muốn điều chỉnh, các điều chỉnh đi kèm tháng và năm tương ứng
+  * Label EndDay: được đặt phía trên DateTimePicker EndDay để ẩn đi element này nhằm tạo tính thẩm mỹ và màu sắc cho giao diện, thông tin hiển thị trên label thay đổi theo thông tin thời gian được chọn bởi DateTimePicker bên dưới
 
- 
- 
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/f3c52cf3-402f-490e-aa55-58f2b8a38983)
 
+  * Button Hôm nay: điều chỉnh thời gian trở về ngày hiện tại trong lịch khi click vào
+  * Button Tuần trước: điều chỉnh thời gian thành khoảng thời gian của một tuần trước tính từ ngày hiện tại
+  * Button Tháng trước: điều chỉnh thời gian thành khoảng thời gian của một tháng trước tính từ ngày hiện tại
+  * Button Tháng này: điều chỉnh thời gian thành khoảng thời gian của tháng này tính từ ngày hiện tại
+- Các button trên tự dộng điều chỉnh ngày tháng khi nhấn vào, nên 2 trường điều chỉnh StartDay và EndDay sẽ không xuất hiện khi nhấn vào các button này
+  * Button Tùy chỉnh: khi nhấn vào button này, 2 trường StartDay và EndDay và button OK sẽ xuất hiện,cho phép người dùng tùy ý điều chỉnh thời gian
+  * Button OK: xác nhận việc tùy chỉnh thời gian đã hoàn tất và thay đổi toàn bộ thông số Dashboard theo thời gian đã chỉnh
+
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/f6dba8f2-7d90-43fa-af37-f4de07ac65c1)
 
    
 
 
-   
 
-
-
-
+ 
