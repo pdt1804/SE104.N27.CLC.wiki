@@ -115,7 +115,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Logo ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thanh menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app, khi người dùng click vào picturebox này, panel bên phải sẽ chuyển về giao diện màn hình chờ (màn hình khóa) của app
    * Button Dashboard: button này sẽ hiển thị giao diện của UC Dashboard ở panel bên phải của UC Home khi người dùng click vào, UC này hiển thị các thông tin quản lý cơ bản như: các nhà cung cấp sách, doanh thu và lợi nhuận (chỉ hiển thị số, không chi tiết), số lượng sách đang mượn và các biểu đồ thống kê doanh thu theo thời gian 
    * Button Quản lý sách: button này sẽ hiển thị giao diện của UC Quản lý sách lên Home, UC này hiển thị các danh mục sách được phân chia thành từng loại sách khác nhau như tiểu thuyết, truyện tranh, sách kinh tế, sách văn học... khi người dùng nhấp vào từng danh mục sẽ hiển thị danh sách các quyển sách thuộc loại đó.
-   * Button Sách đang mượn: button này sẽ hiển thị giao diện của UC Sách đang mượn lên Home, UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn...
+   * Button Quản lý thuê sách: button này sẽ hiển thị giao diện của UC Quản lý thuê sách lên Home, UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn...
    * Button Lịch sử mượn sách: button này sẽ hiển thị giao diện của UC Lịch sử mượn sách, UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ, bao gồm cả thông tin về sách đã trả và sách chưa trả.
    * Button Quản lý khách hàng: button này sẽ hiển thị giao diện của UC Quản ký khách hàng, UC này cho phép người dùng quản lý thông tin về khách hàng của mình, bao gồm tên khách hàng, địa chỉ, số điện thoại, email và lịch sử số lần mượn sách.
    * Button Cài đặt: button này sẽ hiển thị giao diện của UC Cài đặt, UC này cho phép người dùng tùy chỉnh các thiết lập ứng dụng như đổi mật khẩu, cập nhật thông tin cá nhân
@@ -306,8 +306,13 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Element chức năng:
   * Button Ok: hoàn tất việc thêm thể loại sách và đóng UC
   * Button Hủy: hủy việc thêm thể loại và đóng UC
-  
-  
+
+## 5.User Control Quản lý thuê sách: 
+- UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
+### 5.1.List Sách đang cho thuê
+- Hiển thị danh sách các sách hiện đang được cho thuê theo hàng, mỗi hàng là thông tin của 1 sách đang cho thuê
+- Các thông tin hiển thị bao gồm ảnh bìa sách và tên sách đang được thuê
+
   
 
 
