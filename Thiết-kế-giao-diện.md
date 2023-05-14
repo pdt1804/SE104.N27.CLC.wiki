@@ -310,8 +310,24 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 ## 5.User Control Quản lý thuê sách: 
 - UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
 ### 5.1.List Sách đang cho thuê
-- Hiển thị danh sách các sách hiện đang được cho thuê theo hàng, mỗi hàng là thông tin của 1 sách đang cho thuê
+- Là 1 Panel hiển thị danh sách các sách hiện đang được cho thuê theo hàng, mỗi hàng là thông tin của 1 sách đang cho thuê
 - Các thông tin hiển thị bao gồm ảnh bìa sách và tên sách đang được thuê
+- Thông tin sách là 1 UC bao gồm các trường:
+  * PictureBox ảnh bìa sách
+  * Label tên sách
+  * Label tên tác giả
+#### UC Chi tiết sách đang thuê
+- Hiển thị các thông tin chi tiết của cuốn sách đang cho thuê, các thông tin bao gồm:
+  * PictureBox ảnh bìa sách
+  * Mã sách: mã của sách đang cho thuê
+  * Tên sách: tên của sách đang cho thuê
+  * Giá thuê
+  * Ngày thuê: ngày mà khách hàng đến thuê sách
+  * Hạn trả sách: hạn khách phải hoản trả sách cho cửa hàng
+  * Mã khách thuê: Mã của khách hàng đang thuê
+  * Tên khách thuê
+- Button close: đóng UC Chi tiết và quay trở lại giao diện UC quản lý sách
+  
 
   
 
