@@ -494,6 +494,22 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
     * Tổng ngày làm việc trong tháng hiện tại 
     * Số ngày nghỉ phép trong tháng
 
+## 10.User Control Cài đặt
+### 10.1.Tổng quan
+- Cho phép người dùng tùy chỉnh các thiết lập ứng dụng và trên tài khoản cá nhân như đổi mật khẩu, cập nhật thông tin cá nhân...
+- Các thay đổi trên UC này sẽ được áp dụng từ lần đăng nhập tiếp theo
+- Ứng dụng chỉ thay đổi đối với từng tài khoản, không phải tất cả
+### 10.2.Các trường thông tin cá nhân 
+#### Các trường thông tin cá nhân của người dùng 
+  * Mã nhân viên/Admin 
+  * Tên nhân viên/Admin
+  * Chức vụ của nhân viên
+  * Email đăng ký: dùng để đổi mật khẩu khi cần
+  * Số điện thoại người dùng
+  * Ảnh đại diện người dùng
+#### Các element chức năng
+  * Button chọn ảnh: chọn ảnh đại diện cho người dùng bằng cách mở FileDialog để truy cập thư mục ảnh trên máy
+  * Button cập nhật thông tin: kiểm tra các trường thông tin vừa nhập đã hợp lệ chưa, nếu hợp lệ, lập tức cập nhật thông tin người dùng và cửa sổ thông báo cập nhật thành công sẽ xuất hiện, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
 
 
   
