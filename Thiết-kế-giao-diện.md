@@ -196,7 +196,11 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/f6dba8f2-7d90-43fa-af37-f4de07ac65c1)
 
-   
+#### 5.Biểu đồ doanh thu
+- Hiển thị trạng thái biến động của doanh thu trong đoạn thời gian (theo giờ trong ngày, theo ngày trong tuần/tháng/khoảng thời gian > 24h)
+- Có thể tùy chỉnh hiển thị biến động theo thời gian mong muốn, mặc định là theo giờ trong ngày hiện tại 
+- Element chức năng   
+  * Chart Area (biểu đồ miền) doanh thu với dạng mặt phẳng tọa độ 2 trục, trục dọc hiển thị doanh thu bằng tiền (VNĐ), trục ngang hiển thị mốc thời gian (giờ/ngày)
 
 
 
