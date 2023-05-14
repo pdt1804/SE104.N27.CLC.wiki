@@ -404,7 +404,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 ##### 7.1.2.List thông tin khách hàng
 - Là 1 Panel hiển thị danh sách các tài khoản khách hàng theo hàng, mỗi hàng là thông tin của 1 tài khoản khách hàng
 - Các thông tin hiển thị bao gồm ảnh đại diện và tên khách hàng (Nickname/username)
-- Thông tin sách là 1 UC bao gồm các trường:
+- Thông tin khách hàng là 1 UC bao gồm các trường:
   * PictureBox ảnh đại diện
   * Label user name
  - Khi click vào ảnh đại diện, UC thông tin chi tiết khách hàng sẽ xuất hiện
@@ -443,6 +443,13 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên nhân viên: nhập mã hân viênn hoặc tên nhân viên cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có nhân viên, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 nhân viên mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có nhân viên đang tìm/mã sai
+##### 8.2.3.List thông tin nhân viên
+- Là 1 Panel hiển thị danh sách các tài khoản nhân viên theo hàng, mỗi hàng là thông tin của 1 tài khoản nhân viên
+- Các thông tin hiển thị bao gồm ảnh đại diện và tên nhân viên (Nickname/username)
+- Thông tin nhân viên là 1 UC bao gồm các trường:
+  * PictureBox ảnh đại diện
+  * Label user name
+ - Khi click vào ảnh đại diện, UC thông tin chi tiết nhân viên sẽ xuất hiện
 
 
 
