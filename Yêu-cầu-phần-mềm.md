@@ -50,6 +50,7 @@
 * **Quản lý tài liệu**: cho phép người dùng thêm, sửa, và xóa các tài liệu trong thư viện.
 * **Đăng ký mượn/trả tài liệu**: cho phép người dùng đăng ký mượn/trả tài liệu và cập nhật thông tin mượn/trả.
 * **Thống kê**: cung cấp các báo cáo và thống kê về tình trạng tài liệu trong thư viện, số lượng tài liệu được mượn/trả, và các hoạt động khác của người dùng trong thư viện.
+
 App quản lý thư viện giúp cho việc quản lý thư viện của người dùng trở nên dễ dàng hơn. Ứng dụng này cung cấp một cách tiện lợi và nhanh chóng để tìm kiếm tài liệu, quản lý mượn/trả tài liệu, và đưa ra các báo cáo về hoạt động của thư viện.
 
 ### 1. Tình năng tìm kiếm tài liệu: 
