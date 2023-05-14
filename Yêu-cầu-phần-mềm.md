@@ -42,7 +42,7 @@
 
 ## Chi tiết các chức năng của phần mềm quản lý thư viện: 
 
- App quản lý thư viện là một ứng dụng giúp người dùng quản lý các tài liệu, sách, báo, tạp chí, và các tài nguyên khác trong thư viện của họ. Ứng dụng này cung cấp một giao diện dễ sử dụng để cho phép người dùng tìm kiếm, mượn, trả, và quản lý các tài liệu trong thư viện của họ.
+ App quản lý thư viện là một ứng dụng giúp người dùng quản lý các tài liệu, sách, báo, tạp chí, và các tài nguyên khác trong thư viện. Ứng dụng này cung cấp một giao diện dễ sử dụng để cho phép người dùng tìm kiếm, mượn, trả, và quản lý các tài liệu trong thư viện.
 
 # Tính năng chính của app quản lý thư viện bao gồm:
 
