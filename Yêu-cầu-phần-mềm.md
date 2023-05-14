@@ -77,5 +77,22 @@ Tính năng Tìm kiếm tài liệu trong app quản lý thư viện cho phép n
 5. **Tự động sắp xếp tài liệu**: Tính năng này cho phép app tự động sắp xếp các tài liệu trong thư viện của người dùng theo nhiều tiêu chí khác nhau, bao gồm thể loại, tác giả, năm xuất bản, v.v. Tính năng này giúp người dùng tìm kiếm và sắp xếp các tài liệu một cách dễ dàng và nhanh chóng.
 
 6. **Quản lý mượn/trả tài liệu**: Tính năng quản lý tài liệu trong app quản lý thư viện cung cấp tính năng quản lý mượn và trả tài liệu. Người dùng có thể theo dõi các tài liệu đang được mượn, ngày trả dự kiến và thông tin liên quan khác.
-* Tóm lại, tính năng quản lý mượn/trả tài liệu của app quản lý thư viện giúp người dùng quản lý các tài liệu trong thư viện của họ một cách hiệu quả và thuận tiện, đồng thời giúp đảm bảo các tài liệu được mượn và trả đúng hạn.
-### 3. Tình năng đăng kí, mượn/trả tài liệu: 
+* Tóm lại, tính năng quản lý tài liệu của app quản lý thư viện giúp người dùng quản lý các tài liệu trong thư viện của họ một cách hiệu quả và thuận tiện, đồng thời giúp đảm bảo các tài liệu tránh bị sai xót khi quản lý.
+### 3. Tính năng đăng kí, mượn/trả tài liệu: 
+* Tính năng đăng ký mượn/trả tài liệu trong app quản lý thư viện là một tính năng quan trọng giúp người dùng dễ dàng đăng ký mượn và trả các tài liệu trong thư viện của họ.
+
+Tính năng này cho phép người dùng tìm kiếm tài liệu một cách nhanh chóng và đăng ký mượn tài liệu từ danh sách tài liệu được cung cấp. Khi người dùng đăng ký mượn tài liệu, họ sẽ được yêu cầu cung cấp thông tin liên lạc và thông tin về ngày mượn và ngày trả dự kiến.
+
+Ngoài ra, tính năng Đăng ký mượn/trả tài liệu còn cung cấp các tính năng khác như:
+
+1. **Kiểm tra tình trạng tài liệu**: Người dùng có thể kiểm tra tình trạng của tài liệu trước khi đăng ký mượn. Điều này giúp họ biết được tài liệu đó có sẵn để mượn hay không.
+
+2. **Tự động nhắc nhở trả tài liệu**: App quản lý thư viện có thể tự động gửi thông báo nhắc nhở đến người dùng về ngày trả tài liệu dự kiến. Tính năng này giúp người dùng tránh quên trả tài liệu và tránh bị phạt phí trễ hạn.
+
+3. **Quản lý lịch sử mượn/trả tài liệu**: Tính năng này cho phép người dùng xem lịch sử mượn/trả tài liệu của mình. Điều này giúp họ có thể theo dõi các tài liệu mình đã mượn và trả, và đảm bảo rằng họ sẽ không quên trả tài liệu.
+
+* Tóm lại, tính năng đăng ký mượn/trả tài liệu giúp người dùng dễ dàng đăng ký mượn và trả các tài liệu trong thư viện của họ một cách thuận tiện và nhanh chóng. Nó cũng giúp người dùng quản lý các tài liệu của mình một cách hiệu quả và đảm bảo rằng họ sẽ trả tài liệu đúng hạn.
+
+### 4. Tính năng thống kê: 
+
+
