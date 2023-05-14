@@ -201,7 +201,18 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Có thể tùy chỉnh hiển thị biến động theo thời gian mong muốn, mặc định là theo giờ trong ngày hiện tại 
 - Element chức năng   
   * Chart Area (biểu đồ miền) doanh thu với dạng mặt phẳng tọa độ 2 trục, trục dọc hiển thị doanh thu bằng tiền (VNĐ), trục ngang hiển thị mốc thời gian (giờ/ngày)
-
+#### 6.Cụm hiển thị thông tin thống kê
+- Hiển thị thông tin tổng quan về tổng số khách hàng, tổng đơn vị cung cấp sách, tổng số sách cửa hàng đang sở hữu
+- Thông tin hiển thị là con số tổng thể, không có báo cáo chi tiết
+- Element chức năng   
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị, gồm 3 picturebox cho 3 trường thông tin
+  * Label chú thích thông số đang hiển thị "Tổng số khách hàng"
+  * Label chú thích "Tổng đơn vị cung cấp sách"
+  * Label chú thích "Tổng số sách"
+  * Label hiển thị Tổng số khách hàng: label này lấy dữ liệu về tổng số khách hàng trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+  * Label hiển thị Tổng đơn vị cung cấp sách: label này lấy dữ liệu về đơn vị cung cấp sách tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+  * Label hiển thị Tổng số sách: label này lấy dữ liệu về tổng số sách cửa hàng đang sở hữu tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
 
 
  
