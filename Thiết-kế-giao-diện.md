@@ -349,6 +349,25 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
+### 6.2.Chi tiết lịch sử mượn sách
+- Hiển thị chi tiết lịch sử mượn trả sách của khách hàng được chọn ra bằng thanh tìm kiếm bên trên
+- Các trường thông tin hiển thị bao gồm:
+#### 6.2.1.Thông tin khách hàng đang tra lịch sử
+- Xuất hiện phía dưới thanh tìm kiếm sau khi có kết quả tìm kiếm
+- Hiển thị thông tin khách hàng cần tra cứu lịch sử, nội dung bao gồm các lable thông tin:
+  * Mã khách hàng cần tra lịch sử
+  * Tên khách hàng cần tra lịch sử
+#### 6.2.2.List lịch sử mượn sách
+- Hiển thị lịch sử mượn sách, trạng thái mượn, thời gian mượn sách và các thông tin khác
+- Là một DatagridView bao gồm các trường thông tin hiển thị ở mỗi dòng:
+  * Ngày mượn: ngày khách hàng bắt đầu đăng ký mượn sách
+  * Ngày trả: ngày khách hàng tới trả sách, không phải là hạn trả sách
+  * Mã sách mà khách hàng đã mượn
+  * Tên sách mà khách hàng đã mượn
+  * Giá thuê sách
+  * Tình trạng phạt trả muộn: có/không phạt 
+  * Tình trạng cho thuê: đã trả sách hay vẫn đang thuê
+
 
 
 
