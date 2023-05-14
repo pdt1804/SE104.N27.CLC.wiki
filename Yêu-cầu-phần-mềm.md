@@ -39,3 +39,15 @@
 - Trạng thái tài khoản là: bình thường - đang chờ xác nhận - chờ lấy sách - đang mượn sách, đến khi trả sách sẽ quay về trạng thái bình thường
 
 - Trạng thái đơn là: chờ duyệt - đã duyệt - đã huỷ đơn (thoả yêu cầu mỗi tài khoản chỉ được mượn 1 quyển sách)
+
+## Chi tiết các chức năng của phần mềm quản lý thư viện: 
+
+ App quản lý thư viện là một ứng dụng giúp người dùng quản lý các tài liệu, sách, báo, tạp chí, và các tài nguyên khác trong thư viện của họ. Ứng dụng này cung cấp một giao diện dễ sử dụng để cho phép người dùng tìm kiếm, mượn, trả, và quản lý các tài liệu trong thư viện của họ.
+
+# Tính năng chính của app quản lý thư viện bao gồm:
+
+* **Tìm kiếm tài liệu**: cho phép người dùng tìm kiếm các tài liệu trong thư viện bằng từ khóa, tác giả, hoặc tiêu đề.
+* **Quản lý tài liệu**: cho phép người dùng thêm, sửa, và xóa các tài liệu trong thư viện.
+* **Đăng ký mượn/trả tài liệu**: cho phép người dùng đăng ký mượn/trả tài liệu và cập nhật thông tin mượn/trả.
+* **Thống kê**: cung cấp các báo cáo và thống kê về tình trạng tài liệu trong thư viện, số lượng tài liệu được mượn/trả, và các hoạt động khác của người dùng trong thư viện.
+App quản lý thư viện giúp cho việc quản lý thư viện của người dùng trở nên dễ dàng hơn. Ứng dụng này cung cấp một cách tiện lợi và nhanh chóng để tìm kiếm tài liệu, quản lý mượn/trả tài liệu, và đưa ra các báo cáo về hoạt động của thư viện.
