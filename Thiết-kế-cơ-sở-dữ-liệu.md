@@ -22,3 +22,41 @@
 |16|NhanVien|Nhân viên|
 |17|Account|Tài khoản đăng nhập|
 |18|ThamSo|Các quy định|
+
+# 2. Thiết kế cơ sở dữ liệu
+## 2.1 Bảng tbAccount
+|STT|Tên thuộc tính| Diễn giải|
+|---|---------------|-------|
+|1|idAccount|Mã tài khoản|
+|2|username|Tên đăng nhập|
+|3|password|Mật khẩu|
+|4|idper|Mã phân quyền ( Dùng cho chức năng phân quyền tài khoản )|
+## 2.2 Bảng tbPhanquyen
+|STT|Tên thuộc tính| Diễn giải|
+|---|---------------|-------|
+|1|idper|Mã phân quyền|
+|2|name|Tên quyền|
+|3|description|Mô tả|
+## 2.3 Bảng tbAdmin
+|STT|Tên thuộc tính| Diễn giải|
+|---|---------------|-------|
+|1|idAdmin|Mã admin|
+|2|idAccount|Mã account|
+|3|hoten|Họ tên|
+|4|ngaysinh|Ngày sinh|
+|5|diachi|Địa chỉ|
+|6|email|Địa chỉ email|
+|7|sdt|Số điện thoại|
+## 2.4 Bảng tbDocgia
+|STT|Tên thuộc tính| Diễn giải|
+|---|---------------|-------|
+|1|madocgia|Mã đọc giả|
+|2|hoten|Họ tên đọc giả|
+|3|maloaidocgia|Mã loại đọc giả|
+|4|ngaysinh|Ngày sinh|
+|5|diachi|Địa chỉ|
+|6|email|Địa chỉ email|
+|7|ngaylapthe|Ngày lập thẻ thư viện|
+|8|ngayhethan|Ngày hết hạn thẻ thư viện|
+
+
