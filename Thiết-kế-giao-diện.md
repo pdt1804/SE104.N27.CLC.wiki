@@ -386,7 +386,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   + Label hiển thị thông tin (tên, mã khách hàng...)
 ###### Thông tin chi tiết khách hàng
   * Tên khách: hiển thị tên của khách hàng được chọn trong list,mỗi khách có 1 mã khác nhau
-  * User name: nickname của khách hàng đặt, khách với tên đầy đủ
+  * User name: nickname của khách hàng đặt, khác với tên đầy đủ
   * Giới tính: nam/nữ
   * Địa chỉ cụ thể của khách hàng để phục vụ việc chuyển sách
   * Số CMND/CCCD của khách hàng nhằm đảm bảo sự tin cậy trong việc cho thuê sách
@@ -409,11 +409,37 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Label user name
  - Khi click vào ảnh đại diện, UC thông tin chi tiết khách hàng sẽ xuất hiện
 
-## 7.User Control Quản lý nhân viên (Admin)
-### 7.1.Tổng quan
+## 8.User Control Quản lý nhân viên (Admin)
+### 8.1.Tổng quan
 - UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
 - Cho phép việc thêm hoặc xóa nhân viên khỏi hệ thống 
 - Không cho phép việc sửa thông tin nhân viên, việc sửa thông tin của thừng nhân viên chỉ có thể thực hiện khi đăng nhập với tư cách nhân viên và đến UC Cài đặt
+- Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách quản trị viên
+### 8.2.List thông tin nhân viên
+- List thông tin nhân viên hiển thị tất cả các khách hàng dưới dạng ảnh đại diện và tên nhân viên
+- Các thông tin chi tiết như mã nhân viên, email, sđt sẽ được hiển thị bởi UC chi tiết nhân viên khi click vào ảnh đại diện trên List nhân viên
+- KHÔNG cho phép chỉnh sửa thông tin nhân viên
+##### 8.2.1.UC Chi tiết nhân viên
+  + Cung cấp thông tin chi tiết của một nhân viên bất kì
+  + Xuất hiện khi người dùng ấn vào ảnh đại diện trên List thông tin nhân viên
+- Các trường thông tin hiển thị và element 
+###### Các trường hiển thị thông tin
+- Là tập hợp các element: 
+  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
+  + Label chú thích tên trường thông tin đang hiển thị
+  + Label hiển thị thông tin (tên, mã nhân viên...)
+###### Thông tin chi tiết khách hàng
+  * Tên nhân viên: hiển thị tên của nhân viên được chọn trong list,mỗi nhân viên có 1 mã khác nhau
+  * User name: nickname của nhân viên đặt, khác với tên đầy đủ
+  * Giới tính: nam/nữ
+  * Địa chỉ cụ thể của nhân viên
+  * Số CMND/CCCD của nhân viên để định danh và đăng ký các dịch vụ phúc lợi
+  * Email: Email nhân viên đã dùng để đăng ký tài khoản 
+  * Mật khẩu: mật khẩu của tài khoản nhân viên đã đăng ký
+  * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của nhân viên, ảnh được lưu vào cơ sở dữ liệu khi nhân viên chọn ảnh đăng kí tài khoản
+  * Button Back: thoát UC Thông tin chi tiết
+
+
 
 
 
