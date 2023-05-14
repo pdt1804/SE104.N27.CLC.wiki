@@ -368,6 +368,35 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Tình trạng phạt trả muộn: có/không phạt 
   * Tình trạng cho thuê: đã trả sách hay vẫn đang thuê
 
+## 7.User Control Quản lý khách hàng:
+- UC này cho phép người dùng quản lý thông tin chi tiết về khách hàng đã và đang thuê sách
+- Đồng thời KHÔNG cho phép việc thêm mới khách hàng, sửa hoặc xóa thông tin khách hàng, việc thêm mới hay không được thực hiện trực tiếp bởi khách hàng tại thời điểm khách đăng ký tài khoản/chỉnh sửa thông tin trên Web Book Rental 
+### 7.1.List thông tin khách hàng 
+- List thông tin khách hàng hiển thị tất cả các khách hàng dưới dạng ảnh đại diện và tên khách hàng
+- Các thông tin chi tiết như mã khách hàng, email, sđt sẽ được hiển thị bởi UC chi tiết khách hàng khi click vào ảnh đại diện trên List khách hàng
+- KHÔNG cho phép xóa / chỉnh sửa thông tin khách hàng
+##### 7.1.1.UC Chi tiết khách hàng
+  + Cung cấp thông tin chi tiết của một khách hàng bất kì
+  + Xuất hiện khi người dùng ấn vào ảnh đại diện trên List thông tin khách hàng
+- Các trường thông tin hiển thị và element 
+###### Các trường hiển thị thông tin
+- Là tập hợp các element: 
+  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
+  + Label chú thích tên trường thông tin đang hiển thị
+  + Label hiển thị thông tin (tên, mã khách hàng...)
+###### Thông tin chi tiết khách hàng
+  * Mã khách hàng: hiển thị mã khách hàng
+  * Tên khách: hiển thị tên của khách hàng được chọn trong list,mỗi khách có 1 mã khác nhau
+  * Giới tính: nam/nữ
+  * Địa chỉ cụ thể của khách hàng để phục vụ việc chuyển sách
+  * Số CMND/CCCD của khách hàng nhằm đảm bảo sự tin cậy trong việc cho thuê sách
+  * Email: Email khách hàng đã dùng để đăng ký tài khoản 
+  * Mật khẩu: mật khẩu của tài khoản khách hàng đã đăng ký
+  * Tình trạng thuê: hiển thị tình trạng khách có đang thuê sách hay không
+  * Số lần thuê sách: hiển thị số lần khách đã thuê sách từ trước đến nay (chi tiết từng lần có thể tra cứu trong UC Lịch sử thuê)
+  * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của khách, ảnh được lưu vào cơ sở dữ liệu khi khách chọn ảnh đăng kí tài khoản trên web
+  * Button Back: thoát UC Thông tin chi tiết
+
 
 
 
