@@ -143,6 +143,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Hiển thị các thông tin quản lý cơ bản và các thông kê dưới dạng biểu đồ cho doanh thu, lợi nhuận cho thuê sách theo thời gian có thể tùy chỉnh
 - Cung cấp cái nhìn tổng quan về việc kinh doanh sách hiện tại và quá khứ, số sách đang cho thuê, số sách trong kho, cách sách được đặt nhiều nhất trong khoảng thời gian tháng
 - Các dữ liệu hiển thị trên trang Dashboard chỉ đơn giản là các con số thống kê tổng thể cho các mục đang xét, không có thông tin chi tiết, các chi tiết liên quan đến các số liệu hiển thị trên Dashboard có thể được kiểm tra và tính toán trên các UC khác
+- Giao diện và chức năng trên UC Dashboard đối với tài khoản Admin và Nhân viên tương đối giống nhau, các hiển thị chỉ có ở tài khoản admin sẽ có chú thích khi liệt kê dưới đây
 ### Các chức năng cụ thể
 #### 1.Số đơn trong ngày
 - Hiển thị tổng các đơn đặt mượn sách trong một ngày cụ thể, có thể tùy chỉnh ngày và ngày hiển thị mặc định là ngày hiện tại trên lịch
@@ -213,6 +214,16 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Label hiển thị Tổng số khách hàng: label này lấy dữ liệu về tổng số khách hàng trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
   * Label hiển thị Tổng đơn vị cung cấp sách: label này lấy dữ liệu về đơn vị cung cấp sách tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
   * Label hiển thị Tổng số sách: label này lấy dữ liệu về tổng số sách cửa hàng đang sở hữu tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+#### 7.Tổng số nhân viên (Admin)
+- Hiển thị tổng số nhân viên của cửa hàng
+- Cụm hiển thị này bao gồm các Element:
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
+  * Label chú thích thông số đang hiển thị "Tổng số nhân viên"
+  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số nhân viên cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
 
+
+## 4.User Control Quản lý sách
+- Hiển thị các danh mục sách cửa hàng đang sở hữu, được phân theo 3 chế độ hiển thị 
 
  
