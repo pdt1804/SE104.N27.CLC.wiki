@@ -159,11 +159,12 @@
 |1|tuoitoida|Độ tuổi tối đa được lập thẻ mượn sách|
 |2|tuoitoithieu|Độ tuổi tối thiểu được lập thẻ mượn sách|
 |3|thoihanthe|Thời gian thẻ mượn sách còn hiệu lực|
-|4|matacgia|Mã tác giả sách|
+|4|khoangcachxb|Nhận các sách xuất bản trong vòng khoangcachxb năm|
 |5|namxb|Năm xuất bản|
-|6|ngaynhap|Ngày nhập sách|
-|7|trigia|Giá sách|
-|8|tinhtrang|Tình trạng sách (được thuê hay chưa; còn hay hết sách)|
-|9|anhbia|Ảnh của sách|
+|6|sosachmuontoida|Số sách cho phép mượn tối đa|
+|7|songaymuontoida|Số ngày cho phép mượn tối đa|
+|8|tienphatmoingay|Tiền phạt theo ngày mà đọc giả phải đóng nếu không trả sách đúng hạn|
+|9|tienphatsachhong|Tiền phạt nếu gây ra hư hỏng của sách|
+|10|QDKTTienthu| Có áp dụng quy định kiểm tra tiền thu không quá số nợ hay không|
 
 
