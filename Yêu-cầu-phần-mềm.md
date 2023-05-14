@@ -57,9 +57,25 @@ Tính năng Tìm kiếm tài liệu trong app quản lý thư viện cho phép n
 
 * Các tính năng chính của tính năng Tìm kiếm tài liệu trong app quản lý thư viện bao gồm:
 
-1. **Tìm kiếm nhanh chóng**: người dùng có thể nhập các từ khóa, tên tác giả hoặc tiêu đề tài liệu để tìm kiếm nhanh chóng các tài liệu trong thư viện.
-2. **Tìm kiếm nâng cao**: tính năng Tìm kiếm tài liệu cung cấp các tùy chọn tìm kiếm nâng cao để giúp người dùng tìm kiếm chính xác hơn, bao gồm tìm kiếm theo thể loại, năm xuất bản, mô tả, v.v.
-3. **Tìm kiếm dựa trên các từ đồng nghĩa và chính tả**: tính năng Tìm kiếm tài liệu trong app quản lý thư viện cung cấp tính năng tìm kiếm dựa trên các từ đồng nghĩa và chính tả, giúp người dùng tìm kiếm được các tài liệu liên quan đến các từ khóa tương đương hoặc các từ bị viết sai chính tả.
+1. **Tìm kiếm nhanh chóng**: Người dùng có thể nhập từ khóa, tên tác giả hoặc tiêu đề tài liệu vào ô tìm kiếm để tìm kiếm nhanh chóng các tài liệu trong thư viện. Tính năng này cho phép người dùng tìm kiếm và xem thông tin tài liệu nhanh chóng và thuận tiện.
+2. **Tìm kiếm nâng cao**: Ngoài tìm kiếm nhanh chóng, tính năng Tìm kiếm tài liệu trong app quản lý thư viện cung cấp các tùy chọn tìm kiếm nâng cao để giúp người dùng tìm kiếm chính xác hơn. Người dùng có thể chọn các tiêu chí tìm kiếm bao gồm thể loại, tác giả, năm xuất bản, mô tả, v.v. để giới hạn kết quả tìm kiếm và tìm kiếm được các tài liệu phù hợp với nhu cầu của mình.
+3. **Tìm kiếm dựa trên các từ đồng nghĩa và chính tả**: Tính năng Tìm kiếm tài liệu trong app quản lý thư viện cung cấp tính năng tìm kiếm dựa trên các từ đồng nghĩa và chính tả. Tức là nếu người dùng nhập một từ khóa bị sai chính tả hoặc các từ tương đương, tính năng này sẽ đề xuất các tài liệu liên quan đến từ khóa tương đương hoặc các từ bị sai chính tả, giúp người dùng tìm kiếm được các tài liệu một cách chính xác và hiệu quả hơn.
 4. **Kết quả tìm kiếm đa dạng**: tính năng Tìm kiếm tài liệu trong app quản lý thư viện sẽ hiển thị kết quả tìm kiếm đa dạng, bao gồm các thông tin chi tiết về tài liệu như tác giả, tiêu đề, năm xuất bản, mô tả và trạng thái.
 
 * Tính năng Tìm kiếm tài liệu trong app quản lý thư viện giúp người dùng tiết kiệm thời gian và nỗ lực trong việc tìm kiếm các tài liệu cần thiết. Các tính năng nâng cao của tính năng này giúp người dùng tìm kiếm chính xác hơn và tìm kiếm các tài liệu liên quan đến các từ khóa tương đương hoặc các từ bị viết sai chính tả.
+### 2. Tình năng quản lý tài liệu: 
+* Tính năng quản lý tài liệu của app quản lý thư viện là một trong những tính năng quan trọng và cơ bản nhất của ứng dụng. Tính năng này cho phép người dùng quản lý và sắp xếp các tài liệu trong thư viện của họ một cách dễ dàng và thuận tiện. Nó cung cấp cho người dùng nhiều công cụ và tính năng để quản lý các tài liệu trong thư viện của họ, bao gồm:
+
+1. **Thêm tài liệu mới**: Người dùng có thể thêm các tài liệu mới vào thư viện bằng cách nhập thông tin về tác giả, tiêu đề, thể loại, năm xuất bản, v.v. Tính năng này cho phép người dùng quản lý các tài liệu của mình một cách hiệu quả và nhanh chóng.
+
+2. **Chỉnh sửa thông tin tài liệu**: Nếu có bất kỳ thay đổi nào về thông tin tài liệu, người dùng có thể chỉnh sửa thông tin đó trong tính năng Quản lý tài liệu của app quản lý thư viện. Tính năng này giúp người dùng duy trì thông tin chính xác về các tài liệu trong thư viện của họ.
+
+3. **Xóa tài liệu**: Người dùng có thể xóa các tài liệu không còn cần thiết trong thư viện của mình. Tính năng này giúp người dùng dễ dàng quản lý thư viện của họ và giữ cho thư viện của họ luôn được sạch sẽ và gọn gàng.
+
+4. **Tự động lưu trữ thông tin tài liệu**: Tính năng Quản lý tài liệu trong app quản lý thư viện tự động lưu trữ thông tin về các tài liệu trong thư viện của người dùng. Điều này giúp người dùng dễ dàng truy cập vào thông tin về các tài liệu một cách nhanh chóng và thuận tiện.
+
+5. **Tự động sắp xếp tài liệu**: Tính năng này cho phép app tự động sắp xếp các tài liệu trong thư viện của người dùng theo nhiều tiêu chí khác nhau, bao gồm thể loại, tác giả, năm xuất bản, v.v. Tính năng này giúp người dùng tìm kiếm và sắp xếp các tài liệu một cách dễ dàng và nhanh chóng.
+
+6. **Quản lý mượn/trả tài liệu**: Tính năng quản lý tài liệu trong app quản lý thư viện cung cấp tính năng quản lý mượn và trả tài liệu. Người dùng có thể theo dõi các tài liệu đang được mượn, ngày trả dự kiến và thông tin liên quan khác.
+* Tóm lại, tính năng quản lý mượn/trả tài liệu của app quản lý thư viện giúp người dùng quản lý các tài liệu trong thư viện của họ một cách hiệu quả và thuận tiện, đồng thời giúp đảm bảo các tài liệu được mượn và trả đúng hạn.
+### 3. Tình năng đăng kí, mượn/trả tài liệu: 
