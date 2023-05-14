@@ -400,7 +400,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có khách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
 ##### 7.1.2.List thông tin khách hàng
 - Là 1 Panel hiển thị danh sách các tài khoản khách hàng theo hàng, mỗi hàng là thông tin của 1 tài khoản khách hàng
 - Các thông tin hiển thị bao gồm ảnh đại diện và tên khách hàng (Nickname/username)
@@ -428,7 +428,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
   + Label chú thích tên trường thông tin đang hiển thị
   + Label hiển thị thông tin (tên, mã nhân viên...)
-###### Thông tin chi tiết khách hàng
+###### Thông tin chi tiết nhân viên
   * Tên nhân viên: hiển thị tên của nhân viên được chọn trong list,mỗi nhân viên có 1 mã khác nhau
   * User name: nickname của nhân viên đặt, khác với tên đầy đủ
   * Giới tính: nam/nữ
@@ -438,6 +438,11 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Mật khẩu: mật khẩu của tài khoản nhân viên đã đăng ký
   * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của nhân viên, ảnh được lưu vào cơ sở dữ liệu khi nhân viên chọn ảnh đăng kí tài khoản
   * Button Back: thoát UC Thông tin chi tiết
+##### 8.2.2.Thanh tìm kiếm nhân viên
+- Dùng để tìm kiếm nhân viên theo tên và mã nhân viên
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên nhân viên: nhập mã hân viênn hoặc tên nhân viên cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có nhân viên, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 nhân viên mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có nhân viên đang tìm/mã sai
 
 
 
