@@ -342,7 +342,14 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách đang cho thuê, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
 
-  
+## 6.User Control Lịch sử mượn sách: 
+- UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ và hiện tại, bao gồm cả thông tin về sách đã trả và sách chưa trả. 
+### 6.1.Thanh tìm kiếm 
+- Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
+
 
 
  
