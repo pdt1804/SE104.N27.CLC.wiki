@@ -223,12 +223,12 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Label hiển thị số đơn: label này lấy dữ liệu về tổng số nhân viên cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
 
 ## 4.User Control Quản lý sách
-### Tổng quan
+### 4.1.Tổng quan
 - Hiển thị các danh mục các sách cửa hàng đang sở hữu, được phân theo 3 chế độ hiển thị: Sách - Thể loại - Tác giả
 - Có thể thực hiện việc tìm kiếm sách theo tên sách, mã sách, thể loại và tác giả
 - Có thể thêm, xóa, sửa tất cả thông tin chi tiết của sách
-### Các chức năng cụ thể
-#### 1.List thông tin sách 
+### 4.2.Các chức năng cụ thể
+#### 4.2.1.List thông tin sách 
 - List thông tin sách hiển thị tất cả các sách mà cửa hàng sở hữu dưới dạng hình ảnh bìa sách và tên sách cùng tên tác giả
 - Các thông tin chi tiết như mã sách, thể loại, tình trạng sách, tình trạng thuê sẽ xuất hiện ở UC Chi tiết sách khi người dùng click vào một bìa sách bất kỳ
 ##### 1.1.UC Chi tiết sách
@@ -277,7 +277,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Button Ok: hoàn tất việc thêm sách và đóng UC
   * Button Hủy: hủy việc thêm sách và đóng UC
   
-#### 2.List thể loại sách
+#### 4.2.2.List thể loại sách
 - List thể loại sách hiển thị tất cả các thể loại của các sách mà cửa hàng sở hữu 
 - Các sách có thể có nhiều thể loại và 2 thể loại khác nhau có thể có chung một sách
 ##### DatagridView hiển thị thể loại
@@ -327,6 +327,8 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Mã khách thuê: Mã của khách hàng đang thuê
   * Tên khách thuê
 - Button close: đóng UC Chi tiết và quay trở lại giao diện UC quản lý sách
+### 5.2.Chức năng Refresh
+- Là một button thực hiện việc tải lại List Sách đang cho thuê, nhằm cập nhật lại thông tin các sách đang cho thuê tính đến hiện tại
   
 
   
