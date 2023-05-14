@@ -4,10 +4,10 @@ Book rental App là app quản lý dành cho nhân viên cửa hàng và chủ c
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
 - Bao gồm 2 UC :
- * UC Đăng nhập (Login) (Dành cho cả Admin và nhân viên)
- * UC Đăng ký tài khoản (Register) 
-         + Dành cho Nhân viên
-         + Dành cho chủ cửa hàng (Admin)
+  * UC Đăng nhập (Login) (Dành cho cả Admin và nhân viên)
+  * UC Đăng ký tài khoản (Register) 
+    + Dành cho Nhân viên
+    + Dành cho chủ cửa hàng (Admin)
 ### Đối với Tài khoản nhân viên:
 * Việc lưu lại thông tin nhân viên là điều quan trọng, các nhân viên có thông tin đăng nhập khác nhau và được lưu lại trên database của hệ thống, giúp cho các nhân viên có thể dễ dàng tạo tài khoản và quản lý khách hàng và luồng nhập mua sách... thuận tiện cũng như theo dõi các thông tin về việc mượn/trả sách dễ dàng
 
@@ -385,8 +385,8 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   + Label chú thích tên trường thông tin đang hiển thị
   + Label hiển thị thông tin (tên, mã khách hàng...)
 ###### Thông tin chi tiết khách hàng
-  * Mã khách hàng: hiển thị mã khách hàng
   * Tên khách: hiển thị tên của khách hàng được chọn trong list,mỗi khách có 1 mã khác nhau
+  * User name: nickname của khách hàng đặt, khách với tên đầy đủ
   * Giới tính: nam/nữ
   * Địa chỉ cụ thể của khách hàng để phục vụ việc chuyển sách
   * Số CMND/CCCD của khách hàng nhằm đảm bảo sự tin cậy trong việc cho thuê sách
@@ -401,6 +401,13 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
+##### 7.1.2.List thông tin khách hàng
+- Là 1 Panel hiển thị danh sách các tài khoản khách hàng theo hàng, mỗi hàng là thông tin của 1 tài khoản khách hàng
+- Các thông tin hiển thị bao gồm ảnh đại diện và tên khách hàng (Nickname/username)
+- Thông tin sách là 1 UC bao gồm các trường:
+  * PictureBox ảnh đại diện
+  * Label user name
+ - Khi click vào ảnh đại diện, UC thông tin chi tiết khách hàng sẽ xuất hiện
 
 
 
