@@ -312,8 +312,6 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách hoặc thể loại cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
 
-  
-
 ## 5.User Control Quản lý thuê sách 
 - UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
 ### 5.1.List Sách đang cho thuê
@@ -412,8 +410,8 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 ## 8.User Control Quản lý nhân viên (Admin)
 ### 8.1.Tổng quan
 - UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
-- Cho phép việc thêm hoặc xóa nhân viên khỏi hệ thống 
-- Không cho phép việc sửa thông tin nhân viên, việc sửa thông tin của thừng nhân viên chỉ có thể thực hiện khi đăng nhập với tư cách nhân viên và đến UC Cài đặt
+- Cho phép việc xóa nhân viên khỏi hệ thống 
+- Không cho phép việc thêm/sửa thông tin nhân viên, việc thêm/sửa thông tin của từng nhân viên chỉ có thể thực hiện khi đăng ký/đăng nhập với tư cách nhân viên và đến UC Cài đặt
 - Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách quản trị viên
 ### 8.2.List thông tin nhân viên
 - List thông tin nhân viên hiển thị tất cả các khách hàng dưới dạng ảnh đại diện và tên nhân viên
@@ -437,6 +435,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Email: Email nhân viên đã dùng để đăng ký tài khoản 
   * Mật khẩu: mật khẩu của tài khoản nhân viên đã đăng ký
   * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của nhân viên, ảnh được lưu vào cơ sở dữ liệu khi nhân viên chọn ảnh đăng kí tài khoản
+  * Button xóa: xóa tài khoản nhân viên khỏi hệ thống
   * Button Back: thoát UC Thông tin chi tiết
 ##### 8.2.2.Thanh tìm kiếm nhân viên
 - Dùng để tìm kiếm nhân viên theo tên và mã nhân viên
@@ -449,7 +448,31 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Thông tin nhân viên là 1 UC bao gồm các trường:
   * PictureBox ảnh đại diện
   * Label user name
+  * LinkLabel Tổng quan làm việc: hiển thị UC tổng quan làm việc của nhân viên tương ứng
  - Khi click vào ảnh đại diện, UC thông tin chi tiết nhân viên sẽ xuất hiện
+### 8.3.UC Tổng quan làm việc
+#### Vai trò
+- Cho phép theo dõi thông tin làm việc của nhân, bao gồm lịch sử đăng nhập, lịch làm việc...nhằm mục đích chấm công
+- Đây là thống kê ghi nhận bởi ứng dụng, KHÔNG thể sửa hoặc xóa thông tin
+- Xuất hiện khi click vào label Tổng quan làm việc của từng nhân viên hiển thị trên list thông tin nhân viên
+#### Các trường thông tin
+##### 1.Cụm hiển thị thông tin
+- Là tập hợp các trường thông tin gồm các label chú thích thông tin và label hiển thị thông thông tin tương ứng
+  + Bao gồm các trường:
+    * Mã nhân viên
+    * Tên nhân viên 
+    * Bảng lịch làm việc trong tuần
+    * Tổng ngày làm việc trong tháng hiện tại 
+    * Số ngày nghỉ phép
+##### 2.Lịch sử đăng nhập
+- Hiển thị lịch sử đăng nhập ứng dụng chi tiết theo ngày giờ bằng DatagridView
+- Các thông tin hiển thị bao gồm:
+  * Ngày đăng nhập 
+  * Thời điểm đăng nhập (trong ngày)
+  * Thời gian làm việc trên tài khoản (theo giờ trong ngày)
+  * Thời điểm thoát ứng dụng
+  
+
 
 
 
