@@ -295,6 +295,18 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Số lượng sách: hiển thị số lượng sách thuộc thể loại đang chọn, số lượng được tính toán tự động bởi ứng dụng khi một cuốn sách mới được thêm vào, không thể chỉnh sửa
   * Button Ok: hoàn tất việc chỉnh sửa thể loại sách và đóng UC
   * Button Hủy: hủy việc chỉnh sửa tên thể loại và đóng UC
+##### Chức năng thêm thể loại
+- Cho phép thêm các thể loại mới
+- khi nhấn vào button thêm thể loại, UC Thêm thể loại sẽ xuất hiện
+###### UC Thêm thể loại
+- Các trường thông tin cần nhập là nhóm label mô tả tên trường thông tin và textbox nhập thông tin, bao gồm:
+  * Mã thể loại sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi
+  * Tên thể loại: cho phép nhập tên thể loại
+  * Mô tả: mô tả về thể loại đang thêm (nếu có)
+- Element chức năng:
+  * Button Ok: hoàn tất việc thêm thể loại sách và đóng UC
+  * Button Hủy: hủy việc thêm thể loại và đóng UC
+  
   
   
 
