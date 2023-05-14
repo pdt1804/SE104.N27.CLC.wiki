@@ -51,3 +51,14 @@
 * **Đăng ký mượn/trả tài liệu**: cho phép người dùng đăng ký mượn/trả tài liệu và cập nhật thông tin mượn/trả.
 * **Thống kê**: cung cấp các báo cáo và thống kê về tình trạng tài liệu trong thư viện, số lượng tài liệu được mượn/trả, và các hoạt động khác của người dùng trong thư viện.
 App quản lý thư viện giúp cho việc quản lý thư viện của người dùng trở nên dễ dàng hơn. Ứng dụng này cung cấp một cách tiện lợi và nhanh chóng để tìm kiếm tài liệu, quản lý mượn/trả tài liệu, và đưa ra các báo cáo về hoạt động của thư viện.
+
+### 1. Tình năng tìm kiếm tài liệu: 
+Tính năng Tìm kiếm tài liệu trong app quản lý thư viện cho phép người dùng tìm kiếm các tài liệu trong thư viện bằng các từ khóa, tác giả hoặc tiêu đề. Đây là tính năng quan trọng trong quản lý thư viện, giúp người dùng tiết kiệm thời gian và nỗ lực trong việc tìm kiếm các tài liệu cần thiết.
+
+* Các tính năng chính của tính năng Tìm kiếm tài liệu trong app quản lý thư viện bao gồm:
+
+1. **Tìm kiếm nhanh chóng**: người dùng có thể nhập các từ khóa, tên tác giả hoặc tiêu đề tài liệu để tìm kiếm nhanh chóng các tài liệu trong thư viện.
+2. **Tìm kiếm nâng cao**: tính năng Tìm kiếm tài liệu cung cấp các tùy chọn tìm kiếm nâng cao để giúp người dùng tìm kiếm chính xác hơn, bao gồm tìm kiếm theo thể loại, năm xuất bản, mô tả, v.v.
+3. **Tìm kiếm dựa trên các từ đồng nghĩa và chính tả**: tính năng Tìm kiếm tài liệu trong app quản lý thư viện cung cấp tính năng tìm kiếm dựa trên các từ đồng nghĩa và chính tả, giúp người dùng tìm kiếm được các tài liệu liên quan đến các từ khóa tương đương hoặc các từ bị viết sai chính tả.
+4. **Kết quả tìm kiếm đa dạng**: tính năng Tìm kiếm tài liệu trong app quản lý thư viện sẽ hiển thị kết quả tìm kiếm đa dạng, bao gồm các thông tin chi tiết về tài liệu như tác giả, tiêu đề, năm xuất bản, mô tả và trạng thái.
+Tính năng Tìm kiếm tài liệu trong app quản lý thư viện giúp người dùng tiết kiệm thời gian và nỗ lực trong việc tìm kiếm các tài liệu cần thiết. Các tính năng nâng cao của tính năng này giúp người dùng tìm kiếm chính xác hơn và tìm kiếm các tài liệu liên quan đến các từ khóa tương đương hoặc các từ bị viết sai chính tả.
