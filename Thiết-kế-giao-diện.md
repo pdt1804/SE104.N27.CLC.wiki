@@ -222,8 +222,37 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Label chú thích thông số đang hiển thị "Tổng số nhân viên"
   * Label hiển thị số đơn: label này lấy dữ liệu về tổng số nhân viên cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
 
-
 ## 4.User Control Quản lý sách
-- Hiển thị các danh mục sách cửa hàng đang sở hữu, được phân theo 3 chế độ hiển thị 
+### Tổng quan
+- Hiển thị các danh mục các sách cửa hàng đang sở hữu, được phân theo 3 chế độ hiển thị: Sách - Thể loại - Tác giả
+- Có thể thực hiện việc tìm kiếm sách theo tên sách, mã sách, thể loại và tác giả
+- Có thể thêm, xóa, sửa tất cả thông tin chi tiết của sách
+### Các chức năng cụ thể
+#### 1.List thông tin sách 
+- List thông tin sách hiển thị tất cả các sách mà cửa hàng sở hữu dưới dạng hình ảnh bìa sách và tên sách cùng tên tác giả
+- Các thông tin chi tiết như mã sách, thể loại, tình trạng sách, tình trạng thuê sẽ xuất hiện ở UC Chi tiết sách khi người dùng click vào một bìa sách bất kỳ
+##### UC Chi tiết sách
+  + Cung cấp thông tin chi tiết của một cuốn sách bất kì
+  + Xuất hiện khi người dùng ấn vào ảnh bìa sách trên List thông tin sách
+- Các trường thông tin hiển thị và element 
+##### Các trường hiển thị thông tin
+- Là tập hợp các element: 
+  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
+  + Label chú thích tên trường thông tin đang hiển thị
+  + Label hiển thị thông tin (tên, mã sách...)
+##### Thông tin chi tiết
+  * Tên sách: hiển thị tên của sách được chọn trong list sách
+  * Mã sách: hiển thị thông tin mã sách, mã sách dùng để phân biệt các cuốn sách với nhau, mỗi sách có 1 mã khác nhau
+  * Thể loại: hiển thị thể loại mà sách thuộc về, mỗi sách có thể có 1 hoặc nhiều thể loại
+  * Tác giả: hiển thị tên tác giả/các tác giả đã viết ra sách
+  * Giá cho thuê: hiển thị giá cho thuê của sách
+  * Tình trạng cho thuê: hiển thị tình trạng sách đang cho thuê hay không
+  * PictureBox Ảnh bìa sách: hiển thị ảnh bìa của sách, được chọn từ thư mục trên máy
+  * Button xóa sách: xóa sách đang hiển thị khỏi cơ sở dữ liệu và thoát khỏi UC Thông tin chi tiết
+
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/581e17d7-6c50-4946-9f0c-7fb89a6561aa)
+
+  
+
 
  
