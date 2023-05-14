@@ -473,11 +473,19 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Thời điểm thoát ứng dụng
 
 ## 9.User Control Chấm công (Nhân viên) 
-### Tổng quan
+### 9.1.Tổng quan
 - Hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên
 - Giúp nhân viên theo dõi thời gian làm việc của mình trên app 
 - Các thông số được thống kê trong UC này được ghi lại tự dộng bởi hệ thống, KHÔNG thể xóa/chỉnh sửa
 - Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách nhân viên
+### 9.2.Các thông tin hiển thị
+#### 9.2.1.Lịch sử đăng nhập
+- Hiển thị lịch sử đăng nhập ứng dụng chi tiết của người dùng theo ngày giờ bằng DatagridView
+- Các thông tin hiển thị bao gồm:
+  * Ngày đăng nhập 
+  * Thời điểm đăng nhập (trong ngày)
+  * Thời gian làm việc trên tài khoản (theo giờ trong ngày)
+  * Thời điểm thoát ứng dụng
 
   
 
