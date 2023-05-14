@@ -517,6 +517,10 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Mật khẩu: nhập mật khẩu hiện tại
 #### Element chức năng
   * Button Đổi mật khẩu: kiểm tra các thông tin vừa nhập là đúng hay sai, nếu đúng sẽ chuyển người dùng đến Form Lấy mã xác nhận để gửi mã xác nhận đổi mật khẩu, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
+
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/707e16ef-9bc2-4613-85ca-136189cc2627)
+
+
 #### Form lấy mã xác nhận
 - Form này xuất hiện khi người dùng nhấn vào button Đổi mật khẩu, nhằm xác nhận người đang cố đổi mật khẩu tài khoản là chủ thực sự của tài khoản, bằng cách tạo và gửi mã xác nhận vào email đã dùng để đăng ký tài khoản
 - Các trường và Element chức năng trong Form này bao gồm:
@@ -526,6 +530,9 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email 
    * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Cài đặt
 - Sau khi hoàn tất nhập mã xác nhận, người dùng sẽ được chuyển đến UC Đổi mật khẩu
+
+![image](https://github.com/ErikPham18/CNPM/assets/121101254/9d675c17-e8cf-43a0-80fe-6bfe5d4ae905)
+
 
 
   
