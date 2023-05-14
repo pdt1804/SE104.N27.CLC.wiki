@@ -231,16 +231,16 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 #### 1.List thông tin sách 
 - List thông tin sách hiển thị tất cả các sách mà cửa hàng sở hữu dưới dạng hình ảnh bìa sách và tên sách cùng tên tác giả
 - Các thông tin chi tiết như mã sách, thể loại, tình trạng sách, tình trạng thuê sẽ xuất hiện ở UC Chi tiết sách khi người dùng click vào một bìa sách bất kỳ
-##### UC Chi tiết sách
+##### 1.1.UC Chi tiết sách
   + Cung cấp thông tin chi tiết của một cuốn sách bất kì
   + Xuất hiện khi người dùng ấn vào ảnh bìa sách trên List thông tin sách
 - Các trường thông tin hiển thị và element 
-##### Các trường hiển thị thông tin
+###### Các trường hiển thị thông tin
 - Là tập hợp các element: 
   + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
   + Label chú thích tên trường thông tin đang hiển thị
   + Label hiển thị thông tin (tên, mã sách...)
-##### Thông tin chi tiết
+###### Thông tin chi tiết
   * Tên sách: hiển thị tên của sách được chọn trong list sách
   * Mã sách: hiển thị thông tin mã sách, mã sách dùng để phân biệt các cuốn sách với nhau, mỗi sách có 1 mã khác nhau
   * Thể loại: hiển thị thể loại mà sách thuộc về, mỗi sách có thể có 1 hoặc nhiều thể loại
@@ -252,6 +252,17 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/581e17d7-6c50-4946-9f0c-7fb89a6561aa)
 
+##### 1.2.Panel hiển thị list sách
+- Hiển thị danh sách các sách cửa hàng đang có dạng ảnh bìa và tên sách, tác giả
+- Mỗi hàng hiển thị 5 bìa sách và có thể cuộn để theo dõi
+###### UC Sách:
+ + Dùng để hiển thị bìa sách lên Panel hiển thị list sách
+ + Bao gồm các element:
+   * PictureBox bìa sách: hiển thị ảnh bìa của sách lên giao diện, dạng hình chữ nhật đứng
+   * Label tên sách: hiển thị tên của sách
+   * Label Tác giả: hiển thị tên các tác giả viết sách
+
+  
   
 
 
