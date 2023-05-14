@@ -314,7 +314,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
   
 
-## 5.User Control Quản lý thuê sách: 
+## 5.User Control Quản lý thuê sách 
 - UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
 ### 5.1.List Sách đang cho thuê
 - Là 1 Panel hiển thị danh sách các sách hiện đang được cho thuê theo hàng, mỗi hàng là thông tin của 1 sách đang cho thuê
@@ -342,7 +342,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
   * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách đang cho thuê, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
 
-## 6.User Control Lịch sử mượn sách: 
+## 6.User Control Lịch sử mượn sách
 - UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ và hiện tại, bao gồm cả thông tin về sách đã trả và sách chưa trả. 
 ### 6.1.Thanh tìm kiếm 
 - Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
@@ -368,7 +368,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Tình trạng phạt trả muộn: có/không phạt 
   * Tình trạng cho thuê: đã trả sách hay vẫn đang thuê
 
-## 7.User Control Quản lý khách hàng:
+## 7.User Control Quản lý khách hàng
 - UC này cho phép người dùng quản lý thông tin chi tiết về khách hàng đã và đang thuê sách
 - Đồng thời KHÔNG cho phép việc thêm mới khách hàng, sửa hoặc xóa thông tin khách hàng, việc thêm mới hay không được thực hiện trực tiếp bởi khách hàng tại thời điểm khách đăng ký tài khoản/chỉnh sửa thông tin trên Web Book Rental 
 ### 7.1.List thông tin khách hàng 
@@ -408,6 +408,14 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * PictureBox ảnh đại diện
   * Label user name
  - Khi click vào ảnh đại diện, UC thông tin chi tiết khách hàng sẽ xuất hiện
+
+## 7.User Control Quản lý nhân viên (Admin)
+### 7.1.Tổng quan
+- UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
+- Cho phép việc thêm hoặc xóa nhân viên khỏi hệ thống 
+- Không cho phép việc sửa thông tin nhân viên, việc sửa thông tin của thừng nhân viên chỉ có thể thực hiện khi đăng nhập với tư cách nhân viên và đến UC Cài đặt
+
+
 
 
 
