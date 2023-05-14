@@ -94,5 +94,19 @@ Ngoài ra, tính năng Đăng ký mượn/trả tài liệu còn cung cấp các
 * Tóm lại, tính năng đăng ký mượn/trả tài liệu giúp người dùng dễ dàng đăng ký mượn và trả các tài liệu trong thư viện của họ một cách thuận tiện và nhanh chóng. Nó cũng giúp người dùng quản lý các tài liệu của mình một cách hiệu quả và đảm bảo rằng họ sẽ trả tài liệu đúng hạn.
 
 ### 4. Tính năng thống kê: 
+* Tính năng thống kê trong app quản lý thư viện là một tính năng quan trọng giúp người quản lý thư viện nắm bắt được thông tin về việc sử dụng tài liệu trong thư viện và đưa ra các quyết định quản lý hiệu quả hơn.
 
+Các tính năng của tính năng thống kê trong app quản lý thư viện có thể bao gồm:
+
+1. **Thống kê lượt mượn**: Tính năng này cung cấp thông tin về số lượt mượn của từng tài liệu trong thư viện trong một khoảng thời gian nhất định. Thông tin này giúp người quản lý thư viện biết được tài liệu nào được sử dụng nhiều và tài liệu nào ít được sử dụng hơn.
+
+2. **Thống kê lượt truy cập**: Tính năng này cung cấp thông tin về số lượt truy cập vào các tài liệu trong thư viện trên app hoặc trên trang web. Thông tin này giúp người quản lý thư viện biết được tài liệu nào được quan tâm nhiều hơn và tài liệu nào ít được quan tâm.
+
+3. **Thống kê tài liệu mới**: Tính năng này cung cấp thông tin về tài liệu mới được thêm vào thư viện trong một khoảng thời gian nhất định. Thông tin này giúp người quản lý thư viện biết được loại tài liệu mới nào được thêm vào thư viện và quyết định mua thêm tài liệu loại đó hoặc tăng số lượng tài liệu đó.
+
+4. **Thống kê người dùng**: Tính năng này cung cấp thông tin về số lượt mượn của từng người dùng trong thư viện trong một khoảng thời gian nhất định. Thông tin này giúp người quản lý thư viện biết được người dùng nào sử dụng tài liệu nhiều nhất và có thể đưa ra các chương trình khuyến mãi hay các chính sách ưu đãi cho những người dùng đó.
+
+5. **Thống kê chi phí**: Tính năng này cung cấp thông tin về chi phí để mua các tài liệu trong thư viện và các chi phí liên quan đến việc bảo trì, sửa chữa thư viện. Thông tin này giúp người quản lý thư viện quản lý chi phí hiệu quả hơn và tối ưu hóa chi phí cho các hoạt động của thư viện.
+
+* Tóm lại, tính năng này giúp người quản lý thư viện quản lý chi phí hiệu quả hơn và tối ưu hóa chi phí cho các hoạt động của thư viện.
 
