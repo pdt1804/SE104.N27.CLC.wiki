@@ -499,7 +499,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Cho phép người dùng tùy chỉnh các thiết lập ứng dụng và trên tài khoản cá nhân như đổi mật khẩu, cập nhật thông tin cá nhân...
 - Các thay đổi trên UC này sẽ được áp dụng từ lần đăng nhập tiếp theo
 - Ứng dụng chỉ thay đổi đối với từng tài khoản, không phải tất cả
-### 10.2.Các trường thông tin cá nhân 
+### 10.2.Cập nhật thông tin cá nhân 
 #### Các trường thông tin cá nhân của người dùng 
   * Mã nhân viên/Admin 
   * Tên nhân viên/Admin
@@ -510,6 +510,22 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 #### Các element chức năng
   * Button chọn ảnh: chọn ảnh đại diện cho người dùng bằng cách mở FileDialog để truy cập thư mục ảnh trên máy
   * Button cập nhật thông tin: kiểm tra các trường thông tin vừa nhập đã hợp lệ chưa, nếu hợp lệ, lập tức cập nhật thông tin người dùng và cửa sổ thông báo cập nhật thành công sẽ xuất hiện, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
+### 10.3.Đổi mật khẩu
+- Cho phép việc đổi mật khẩu cho tài khoản người dúng
+#### Các trường thông tin
+  * User name: nhập user name hiện tại 
+  * Mật khẩu: nhập mật khẩu hiện tại
+#### Element chức năng
+  * Button Đổi mật khẩu: kiểm tra các thông tin vừa nhập là đúng hay sai, nếu đúng sẽ chuyển người dùng đến Form Lấy mã xác nhận để gửi mã xác nhận đổi mật khẩu, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
+#### Form lấy mã xác nhận
+- Form này xuất hiện khi người dùng nhấn vào button Đổi mật khẩu, nhằm xác nhận người đang cố đổi mật khẩu tài khoản là chủ thực sự của tài khoản, bằng cách tạo và gửi mã xác nhận vào email đã dùng để đăng ký tài khoản
+- Các trường và Element chức năng trong Form này bao gồm:
+   * Trường Nhập Email: yêu cầu người dùng nhập email đã dùng để đăng ký tài khoản trước đây
+   * Trường Mã xác nhận: trường này yêu cầu người dùng nhập mã xác nhận, mã xác nhận được tạo ngẫu nhiên và được gửi đến Email đăng ký của nhân viên
+   * Button Xác nhận: Trước tiên kiểm tra Email người dùng nhập có khớp với một trong các Email được lưu trong cơ sở dữ liệu không, nếu sai thì cửa sổ thông báo Email không tồn tại sẽ xuất hiện và yêu cầu nhập lại, nếu đúng sẽ tiếp tục xác nhận mã được nhập vào là đúng/sai, nếu đúng sẽ chuyển người dùng đến UC Đổi mật khẩu, nếu sai cửa sổ thông báo bạn đã nhập sai mã sẽ xuất hiện yêu cầu người dùng nhập lại
+   * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email 
+   * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Cài đặt
+- Sau khi hoàn tất nhập mã xác nhận, người dùng sẽ được chuyển đến UC Đổi mật khẩu
 
 
   
