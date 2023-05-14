@@ -396,6 +396,11 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Số lần thuê sách: hiển thị số lần khách đã thuê sách từ trước đến nay (chi tiết từng lần có thể tra cứu trong UC Lịch sử thuê)
   * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của khách, ảnh được lưu vào cơ sở dữ liệu khi khách chọn ảnh đăng kí tài khoản trên web
   * Button Back: thoát UC Thông tin chi tiết
+##### 7.1.2.Thanh tìm kiếm khách hàng
+- Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
 
 
 
