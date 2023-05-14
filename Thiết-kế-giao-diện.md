@@ -306,6 +306,13 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Element chức năng:
   * Button Ok: hoàn tất việc thêm thể loại sách và đóng UC
   * Button Hủy: hủy việc thêm thể loại và đóng UC
+#### 4.2.3.Thanh tìm kiếm
+- cho phép tìm sách cụ thể theo tên, mã sách hoặc thể loại
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách hoặc thể loại cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
+
+  
 
 ## 5.User Control Quản lý thuê sách: 
 - UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
@@ -329,7 +336,11 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Button close: đóng UC Chi tiết và quay trở lại giao diện UC quản lý sách
 ### 5.2.Chức năng Refresh
 - Là một button thực hiện việc tải lại List Sách đang cho thuê, nhằm cập nhật lại thông tin các sách đang cho thuê tính đến hiện tại
-  
+### 5.3.Thanh tìm kiếm
+- cho phép tìm sách đang được cho thuê (các sách chưa được thuê sẽ không hiển thị dù có nhập đúng mã hoặc tên sách lưu trên hệ thống
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách đang cho thuê, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
 
   
 
