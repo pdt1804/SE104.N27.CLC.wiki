@@ -6,11 +6,19 @@
 |---|---------------|-------|
 |1|Sach|Sách|
 |2|TheLoai|Thể loại|
-|3|TacGia|Sách|
-|4|DocGia|Sách|
-|5|LoaiDocGia|Sách|
-|6|PhieuMuon|Sách|
-|7|CTPhieuMuon|Sách|
-|7|CTPhieuMuon|Sách|
-|7|CTPhieuMuon|Sách|
-|7|CTPhieuMuon|Sách|
+|3|TacGia|Tác giả|
+|4|DocGia|Đọc giả|
+|5|LoaiDocGia|Loại đọc giả|
+|6|PhieuMuon|Phiếu mượn|
+|7|CTPhieuMuon|Chi tiết phiếu mượn|
+|8|PhieuTra|Phiếu trả|
+|9|CTPhieuTra|Chi tiết phiếu trả|
+|10|BaoCaoTheoTheLoai|Báo cáo sách mượn theo thể loại|
+|11|CTBaoCaoTheoTheLoai|Chi tiết báo cáo sách mượn theo thể loại|
+|12|ReportMuonTheoTheLoai|Chi tiết báo cáo sách mượn theo thể loại để lập report|
+|13|BaoCaoSachTraTre|Báo cáo sách trả trễ trong ngày|
+|14|CTBaoCaoSTT|Chi tiết báo cáo sách trả trễ trong ngày|
+|15|ReportSachTT|Chi tiết báo cáo sách trả trễ trong ngày để lập report|
+|16|NhanVien|Nhân viên|
+|17|Account|Tài khoản đăng nhập|
+|18|ThamSo|Các quy định|
