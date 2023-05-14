@@ -474,9 +474,10 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ## 9.User Control Chấm công (Nhân viên) 
 ### 9.1.Tổng quan
-- Hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên
+- Hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên 
 - Giúp nhân viên theo dõi thời gian làm việc của mình trên app 
 - Các thông số được thống kê trong UC này được ghi lại tự dộng bởi hệ thống, KHÔNG thể xóa/chỉnh sửa
+- Khi người dùng đăng nhâp/thoát phiên làm việc, hệ thống sẽ tự động lưu lại thông tin phiên làm việc và hiển thị các thay đổi tại UC này
 - Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách nhân viên
 ### 9.2.Các thông tin hiển thị
 #### 9.2.1.Lịch sử đăng nhập
@@ -486,6 +487,14 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Thời điểm đăng nhập (trong ngày)
   * Thời gian làm việc trên tài khoản (theo giờ trong ngày)
   * Thời điểm thoát ứng dụng
+#### 9.2.2.Cụm hiển thị thông tin
+- Là tập hợp các trường thông tin gồm các label chú thích thông tin và label hiển thị thông thông tin tương ứng
+  + Bao gồm các trường:
+    * Bảng lịch làm việc trong tuần
+    * Tổng ngày làm việc trong tháng hiện tại 
+    * Số ngày nghỉ phép trong tháng
+
+
 
   
 
