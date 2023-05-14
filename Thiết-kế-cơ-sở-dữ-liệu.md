@@ -47,16 +47,23 @@
 |5|diachi|Địa chỉ|
 |6|email|Địa chỉ email|
 |7|sdt|Số điện thoại|
-## 2.4 Bảng tbDocgia
+## 2.4 Bảng tbLoaidocgia
+
+## 2.5 Bảng tbDocgia
 |STT|Tên thuộc tính| Diễn giải|
 |---|---------------|-------|
 |1|madocgia|Mã đọc giả|
 |2|hoten|Họ tên đọc giả|
 |3|maloaidocgia|Mã loại đọc giả|
-|4|ngaysinh|Ngày sinh|
-|5|diachi|Địa chỉ|
-|6|email|Địa chỉ email|
-|7|ngaylapthe|Ngày lập thẻ thư viện|
-|8|ngayhethan|Ngày hết hạn thẻ thư viện|
+|4|idaccount|Mã tài khoản|
+|5|ngaysinh|Ngày sinh|
+|6|sdt|Số điện thoại|
+|7|diachi|Địa chỉ|
+|8|email|Địa chỉ email|
+|9|ngaylapthe|Ngày lập thẻ thư viện|
+|10|ngayhethan|Ngày hết hạn thẻ thư viện|
+|11|tongno|Tổng tiền nợ thông qua các lần phạt|
+
+
 
 
