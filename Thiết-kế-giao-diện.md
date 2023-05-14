@@ -108,11 +108,13 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    + Panel bên phải được thiết kế thành thanh menu của App, giúp dễ dàng điều hướng người dùng đến giao diện tính năng mong muốn cũng như quay lại các giao diện trước đây 
    + Panel bên trái là nơi hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu
 - Thanh menu của App đặt bên trái của UC Home, là một danh sách các button trỏ đến các UC tính năng của App, nhằm tạo sự thuận tiện cho người dùng trong việc sử dụng các tính năng của App và cũng là bản tóm tắt các tính năng đang được hỗ trợ
-### 2.1.Menu Bar
-#### Các thành phần và Element của Menu Bar:
+- User Control dành cho Admin và nhân viên có một vài tính năng khác nhau
+### 2.1.UC Home dành cho tài khoản nhân viên
+#### 2.1.1.Menu Bar
+##### Các thành phần và Element của Menu Bar:
    * Logo ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thanh menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app, khi người dùng click vào picturebox này, panel bên phải sẽ chuyển về giao diện màn hình chờ (màn hình khóa) của app
    * Button Dashboard: button này sẽ hiển thị giao diện của UC Dashboard ở panel bên phải của UC Home khi người dùng click vào, UC này hiển thị các thông tin quản lý cơ bản như: các nhà cung cấp sách, doanh thu và lợi nhuận (chỉ hiển thị số, không chi tiết), số lượng sách đang mượn và các biểu đồ thống kê doanh thu theo thời gian 
-   * Button Danh mục sách: button này sẽ hiển thị giao diện của UC Danh mục sách lên Home, UC này hiển thị các danh mục sách được phân chia thành từng loại sách khác nhau như tiểu thuyết, truyện tranh, sách kinh tế, sách văn học... khi người dùng nhấp vào từng danh mục sẽ hiển thị danh sách các quyển sách thuộc loại đó.
+   * Button Quản lý sách: button này sẽ hiển thị giao diện của UC Quản lý sách lên Home, UC này hiển thị các danh mục sách được phân chia thành từng loại sách khác nhau như tiểu thuyết, truyện tranh, sách kinh tế, sách văn học... khi người dùng nhấp vào từng danh mục sẽ hiển thị danh sách các quyển sách thuộc loại đó.
    * Button Sách đang mượn: button này sẽ hiển thị giao diện của UC Sách đang mượn lên Home, UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn...
    * Button Lịch sử mượn sách: button này sẽ hiển thị giao diện của UC Lịch sử mượn sách, UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ, bao gồm cả thông tin về sách đã trả và sách chưa trả.
    * Button Quản lý khách hàng: button này sẽ hiển thị giao diện của UC Quản ký khách hàng, UC này cho phép người dùng quản lý thông tin về khách hàng của mình, bao gồm tên khách hàng, địa chỉ, số điện thoại, email và lịch sử số lần mượn sách.
@@ -120,13 +122,23 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Chấm công: button này sẽ hiển thị giao diện của UC Chấm công, UC này hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên
    * Button Trợ giúp/Hỗ trợ: button này sẽ hiển thị giao diện của UC Trợ giúp/Hỗ trợ, UC này cung cấp các thông tin hỗ trợ và hướng dẫn sử dụng ứng dụng cho nhân viên, bao gồm cả hướng dẫn quản lý sách, đơn hàng, khách hàng và các thông tin về việc thống kê và phân tích dữ liệu kinh doanh.
    * Button Thoát: button thực hiện việc thoát UC Home nhưng không đóng ứng dụng mà chỉ kết thúc và lưu phiên làm việc của nhân viên trên ứng dụng và chuyển trở lại giao diện Đăng nhập
-### 2.2.Panel hiển thị các User Control chức năng
+##### 2.2.Panel hiển thị các User Control chức năng
 - Hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
+### 2.2.UC Home dành cho tài khoản Admin
+#### 2.2.1.Menu Bar
+##### Các thành phần và Element của Menu Bar:
+   * Logo ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thanh menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app, khi người dùng click vào picturebox này, panel bên phải sẽ chuyển về giao diện màn hình chờ (màn hình khóa) của app
+   * Button Dashboard: button này sẽ hiển thị giao diện của UC Dashboard ở panel bên phải của UC Home khi người dùng click vào, UC này hiển thị các thông tin quản lý cơ bản như: các nhà cung cấp sách, doanh thu và lợi nhuận (chỉ hiển thị số, không chi tiết), số lượng sách đang mượn và các biểu đồ thống kê doanh thu theo thời gian, ngoài ra còn hiển thị số lượng nhân viên
+   * Button Quản lý sách: button này sẽ hiển thị giao diện của UC Quản lý sách lên Home, UC này hiển thị các danh mục sách được phân chia thành từng loại sách khác nhau như tiểu thuyết, truyện tranh, sách kinh tế, sách văn học... khi người dùng nhấp vào từng danh mục sẽ hiển thị danh sách các quyển sách thuộc loại đó.
+   * Button Sách đang mượn: button này sẽ hiển thị giao diện của UC Sách đang mượn lên Home, UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn...
+   * Button Lịch sử mượn sách: button này sẽ hiển thị giao diện của UC Lịch sử mượn sách, UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ, bao gồm cả thông tin về sách đã trả và sách chưa trả.
+   * Button Quản lý khách hàng: button này sẽ hiển thị giao diện của UC Quản ký khách hàng, UC này cho phép người dùng quản lý thông tin về khách hàng của mình, bao gồm tên khách hàng, địa chỉ, số điện thoại, email và lịch sử số lần mượn sách.
+   * Button Quản lý nhân viên: button này sẽ hiển thị giao diện của UC Quản ký nhân viên, UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
+   * Button Cài đặt: button này sẽ hiển thị giao diện của UC Cài đặt, UC này cho phép người dùng tùy chỉnh các thiết lập ứng dụng như đổi mật khẩu, cập nhật thông tin cá nhân
+   * Button Trợ giúp/Hỗ trợ: button này sẽ hiển thị giao diện của UC Trợ giúp/Hỗ trợ, UC này cung cấp các thông tin hỗ trợ và hướng dẫn sử dụng ứng dụng cho nhân viên, bao gồm cả hướng dẫn quản lý sách, đơn hàng, khách hàng và các thông tin về việc thống kê và phân tích dữ liệu kinh doanh.
+   * Button Thoát: button thực hiện việc thoát UC Home nhưng không đóng ứng dụng mà chỉ kết thúc và lưu phiên làm việc của nhân viên trên ứng dụng và chuyển trở lại giao diện Đăng nhập
 
 ## 3.User Control Dashboard
-
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/2b44babf-76c2-49e7-9e84-374e9fad1deb)
-
 ### Tổng quan
 - Hiển thị các thông tin quản lý cơ bản và các thông kê dưới dạng biểu đồ cho doanh thu, lợi nhuận cho thuê sách theo thời gian có thể tùy chỉnh
 - Cung cấp cái nhìn tổng quan về việc kinh doanh sách hiện tại và quá khứ, số sách đang cho thuê, số sách trong kho, cách sách được đặt nhiều nhất trong khoảng thời gian tháng
