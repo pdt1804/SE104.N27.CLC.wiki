@@ -261,7 +261,40 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * PictureBox bìa sách: hiển thị ảnh bìa của sách lên giao diện, dạng hình chữ nhật đứng
    * Label tên sách: hiển thị tên của sách
    * Label Tác giả: hiển thị tên các tác giả viết sách
-
+##### 1.3.Chức năng thêm sách
+- Dùng để thêm 1 cuốn sách mới vào hệ thống 
+- Khi ấn vào button Thêm sách, UC Thêm sách sẽ xuất hiện cho phép thực hiện việc thêm các thông tin sách
+###### UC Thêm sách
+- Cho phép thực hiện việc thêm sách vào hệ thống 
+- Các trường thông tin sách cần nhập là các label chú thích tên trường và textbox để nhập thông tin, bao gồm:
+  * Mã sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi
+  * Tên sách: nhập tên sách
+  * Tác giả: tên các tác giả viết ra sách
+  * Thể loại sách
+  * Ngày nhập: ngày nhập sách về cửa hàng
+  * Giá cho thuê: giá cho thuê sách (VNĐ) 
+- Các element chức năng:
+  * Button Ok: hoàn tất việc thêm sách và đóng UC
+  * Button Hủy: hủy việc thêm sách và đóng UC
+  
+#### 2.List thể loại sách
+- List thể loại sách hiển thị tất cả các thể loại của các sách mà cửa hàng sở hữu 
+- Các sách có thể có nhiều thể loại và 2 thể loại khác nhau có thể có chung một sách
+##### DatagridView hiển thị thể loại
+###### Chức năng
+- Hiển thị thông tin thể loại sách dưới dạng danh sách các hàng, các thông tin về thể loại bao gồm:
+  + Mã thể loại: dùng phân biệt các thể loại với nhau, mỗi thể loại có 1 mã khác nhau
+  + Tên thể loại sách: có nhiều thể loại sách khác nhau theo nhiều lĩnh vực và mục đích sử dụng (kinh tế, khoa học, tiểu thuyết, truyện tranh...)
+  + Số lượng sách: số sách thuộc về thể loại đó
+  + Button chỉnh sửa (Edit): hiển thị UC Chi tiết thể loại, cho phép người dùng sửa thông tin thể loại sách
+###### UC Chi tiết thể loại
+- Hiển thị thông tin chi tiết thể loại sách và cho phép người dùng chỉnh sửa các thông tin thể loại
+- Bao gồm các trường:
+  * Mã thể loại: mã thể loại là trường được tạo tự động bởi hệ thống, không thể tự chỉnh sửa
+  * Tên thể loại: cho phép đọc và chỉnh sửa tên thể loại trên textbox
+  * Số lượng sách: hiển thị số lượng sách thuộc thể loại đang chọn, số lượng được tính toán tự động bởi ứng dụng khi một cuốn sách mới được thêm vào, không thể chỉnh sửa
+  * Button Ok: hoàn tất việc chỉnh sửa thể loại sách và đóng UC
+  * Button Hủy: hủy việc chỉnh sửa tên thể loại và đóng UC
   
   
 
