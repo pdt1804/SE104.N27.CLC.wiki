@@ -1,4 +1,4 @@
-## SƠ ĐỒ USECASE
+## I. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/2ba36af7-8fbc-41cf-bd10-46adf4172829)
@@ -212,3 +212,19 @@
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
+### => Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
+
+## II. Kiến trúc ba lớp
+### 1. Sơ lược về kiến trúc ba lớp (Three-layer)
+
+![image](https://github.com/ErikPham18/CNPM/assets/92604333/ee4c1d4e-92ea-4763-8fc2-831347669dcf)
+- Presentation Layer: Lớp này làm nhiệm vụ giao tiếp với người dùng cuối để thu thập dữ liệu và hiển thị kết quả/dữ liệu thông qua các thành phần trong giao diện người sử dụng.
+- Business Logic Layer: Đây là layer xử lý chính các dữ liệu trước khi được đưa lên hiển thị trên màn hình hoặc xử lý các dữ liệu trước khi chuyển xuống Data Access Layer để lưu dữ liệu xuống cơ sở dữ liệu. Đây cũng là nơi đê kiểm tra ràng buộc, các yêu cầu nghiệp vụ, tính toán, xử lý các yêu cầu và lựa chọn kết quả trả về cho Presentation Layers.
+- Data Access Layer: Lớp này thực hiện các nghiệp vụ liên quan đến lưu trữ và truy xuất dữ liệu của ứng dụng như đọc, lưu, cập nhật cơ sở dữ liệu.
+### 2. Các thành phần trong hệ thống
+|STT|Thành phần|Diễn giải|
+|-|-|-|
+|1|GUI|Lớp này thực hiện các công việc như nhận yêu cầu của người dùng, nhập liệu, hiển thị dữ liệu, kiểm tra tính đúng đắn của dữ liệu trước khi gọi lớp bên dưới là lớp Business Logic,…|
+|2|BLL|Lớp này có nhiệm vụ kiểm tra các ràng buộc, tính đúng đắn và toàn vẹn của dữ liệu, dùng nguồn dữ liệu truy vấn từ lớp Data Access để thực hiện tính toán và xử lý các yêu cầu nghiệp vụ rồi trả kết quả về cho lớp GUI.|
+|3|DAL|Lớp này thực hiện các công việc như truy vấn (tìm kiếm, thêm, xóa, sửa, …) và lưu trữ.|
+|4|DTO|(Data Tranfer Object) Chứa những dữ liệu được xây dựng dưới dạng lớp đối tượng.Lớp này làm nhiệm vụ đóng gói data (từ dạng data set, data table thành một class) |
