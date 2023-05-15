@@ -315,9 +315,23 @@
 ### 3.5 Yêu cầu trả sách
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/1eccc93c-9d81-4739-8f5a-fc369f7c512d)
 #### 3.5.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/ErikPham18/CNPM/assets/92604333/9ea94340-373b-456a-b14b-d2f5a0a58760)
 #### 3.5.2 Mô tả luồng dữ liệu
++ D1: Mã sách được trả, ngày trả sách.
++ D2: Không có.
++ D3: Thông tin phiếu mượn mới nhất ứng với mã sách được trả và tổng nợ cũ của độc giả.
++ D4: D1 + D3 + Số ngày trễ + Tiền phạt + Tổng nợ mới của độc giả.
++ D5: D4
++ D6: Không có
 #### 3.5.3 Thuật toán
-
++ B1: Nhận D1 từ người dùng.
++ B2: Kết nối cơ sở dữ liệu.
++ B3: Đọc D3 từ bộ nhớ phụ.
++ B4: Tính số ngày trả trễ, tính số tiền phạt, tính tổng nợ mới của độc giả.
++ B5: Lưu D4 xuống bộ nhớ phụ.
++ B6: Xuất D5 ra máy in.
++ B7: Đóng kết nối cơ sở dữ liệu.
++ B8: Kết thúc.
 ### 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/130251a0-b5c6-4ccb-9e69-e8b3f6b8ef5f)
 #### 3.6.1 Sơ đồ luồng dữ liệu
