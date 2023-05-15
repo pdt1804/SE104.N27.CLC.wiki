@@ -534,6 +534,10 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ![image](https://github.com/ErikPham18/CNPM/assets/121101254/9d675c17-e8cf-43a0-80fe-6bfe5d4ae905)
 
+#### Sơ đồ liên kết các màn hình:
+![image](https://github.com/pdt1804/CNPM/assets/128351905/5aede727-976b-413e-b23a-12dc14146804)
+
+
 
 
   
