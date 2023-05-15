@@ -212,7 +212,8 @@
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-### => Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
+### Kết luận:
+Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
 
 ## II. Kiến trúc ba lớp
 ### 1. Sơ lược về kiến trúc ba lớp (Three-layer)
