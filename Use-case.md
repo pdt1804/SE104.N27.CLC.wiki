@@ -1,4 +1,30 @@
-## I. SƠ ĐỒ USECASE
+## I. USER STORY
+
+### Quản lý (chủ cửa hàng và thử thư).
+* Là quản lý thư viện, tôi muốn có chức năng thêm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
+* Là quản lý thư viện, tôi muốn có chức năng xóa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.
+* Là quản lý thư viện, tôi muốn có chức năng chỉnh sửa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.
+* Là quản lý thư viện, tôi muốn có chức năng tìm kiếm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
+* Là quản lý thư viện, tôi muốn có chức năng đặt giới hạn thời gian cho việc mượn sách để tránh các trường hợp sách quá hạn.
+* Là quản lý thư viện, tôi muốn có chức năng kiểm tra số lượng sách hiện có để đảm bảo rằng không có quá nhiều độc giả mượn cùng một cuốn sách.
+* Là quản lý thư viện, tôi muốn có chức năng xem các sách đang được mượn để kiểm tra trạng thái và tránh tình trạng sách bị mất hoặc quá hạn.
+* Là quản lý thư viện, tôi muốn có chức năng gửi thông báo cho người dùng về việc trả sách hoặc các thông tin quan trọng khác.
+* Là quản lý thư viện, tôi muốn có chức năng xác thực tài khoản của người dùng để đảm bảo tính bảo mật và tránh các trường hợp lạm dụng.
+* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin của các độc giả để tiện việc xác nhận thông tin
+* Là quản lý thư viện, tôi muốn có chức năng quản lý số lượng thẻ thư viện để đảm bảo tính đồng bộ và tránh tình trạng quá tải.
+* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin về các tác giả, nhà xuất bản và các cuốn sách để cập nhật thông tin và giúp người dùng dễ dàng tìm kiếm sách.
+* Là quản lý thư viện, tôi muốn có chức năng gửi thông báo đến người dùng qua email hoặc tin nhắn SMS để thông báo về các sự kiện, chương trình hoặc các tin tức mới nhất của thư viện.
+* Là quản lý thư viện, tôi muốn có chức năng xem lịch sử mượn sách của người dùng để giúp quản lý các cuốn sách và tránh các trường hợp sách bị mất hoặc quá hạn.
+* Là quản lý thư viện, tôi muốn có chức năng theo dõi các cuốn sách đang được mượn để đảm bảo tính đồng bộ và tránh tình trạng sách bị mất hoặc quá hạn.
+* Là quản lý thư viện, tôi muốn có chức năng theo dõi đánh giá sách của người dùng để cải thiện dịch vụ và cập nhật thông tin sách.
+* Là quản lý thư viện, tôi muốn có chức năng quản lý các chủ đề và thể loại sách để giúp người dùng tìm kiếm sách dễ dàng hơn.
+* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin tác giả để giúp người dùng tìm kiếm sách dễ dàng hơn.
+* Là quản lý thư viện, tôi muốn có chức năng cập nhật thông tin chi tiết về sách để giúp người dùng tìm kiếm sách dễ dàng hơn.
+* Là quản lý thư viện, tôi muốn có chức năng theo dõi các danh sách đọc sau của người dùng để đáp ứng nhu cầu đọc sách của họ.
+* Là quản lý thư viện, tôi muốn có chức năng theo dõi các danh sách đọc sau của người dùng để đáp ứng nhu cầu đọc sách của họ.
+* Là quản lý thư viện, tôi muốn có chức năng theo dõi danh sách đặt trước để đảm bảo đáp ứng nhu cầu mượn sách của người dùng.
+
+## II. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/2ba36af7-8fbc-41cf-bd10-46adf4172829)
@@ -229,3 +255,7 @@ Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền t
 |2|BLL|Lớp này có nhiệm vụ kiểm tra các ràng buộc, tính đúng đắn và toàn vẹn của dữ liệu, dùng nguồn dữ liệu truy vấn từ lớp Data Access để thực hiện tính toán và xử lý các yêu cầu nghiệp vụ rồi trả kết quả về cho lớp GUI.|
 |3|DAL|Lớp này thực hiện các công việc như truy vấn (tìm kiếm, thêm, xóa, sửa, …) và lưu trữ.|
 |4|DTO|(Data Tranfer Object) Chứa những dữ liệu được xây dựng dưới dạng lớp đối tượng.Lớp này làm nhiệm vụ đóng gói data (từ dạng data set, data table thành một class) |
+
+
+
+
