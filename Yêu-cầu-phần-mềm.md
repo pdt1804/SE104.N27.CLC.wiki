@@ -10,6 +10,10 @@
 
 ### 2. Chức năng
 
+- Đăng nhập vào tài khoản (tự phân loại được loại tài khoản là admin hay thủ thư)
+
+- Tính năng quên mật khẩu, nhớ tài khoản
+
 - Quản lý thể loại sách: cho phép người dùng thêm xoá sửa thể loại sách vào kho
 
 - Quản lý sách: cho phép người quản lý thêm xoá sửa sách vào kho, nếu là sách mới sẽ tự tạo một đối tượng mới trong table, nếu là sách cũ đã có sẽ cộng thêm vào trường số lượng.
