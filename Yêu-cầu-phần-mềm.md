@@ -12,7 +12,7 @@
 
 - Đăng nhập vào tài khoản (tự phân loại được loại tài khoản là admin hay thủ thư)
 
-- Tính năng quên mật khẩu, nhớ tài khoản
+- Tính năng quên mật khẩu, đổi mật khẩu, nhớ tài khoản (Nếu không đăng xuất thì lần đăng nhập tiếp theo không cần nhập username và password lại)
 
 - Quản lý thể loại sách: cho phép người dùng thêm xoá sửa thể loại sách vào kho
 
