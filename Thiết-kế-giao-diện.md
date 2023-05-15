@@ -1,6 +1,7 @@
-# A. UI dành cho Book rental App
+# A. UI dành cho ứng dụng quản lý thư viện
 
-Book rental App là app quản lý dành cho nhân viên cửa hàng và chủ cửa hàng (Admin)
+Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
+Ứng dụng được sử dụng dành cho thủ thư và chủ thư viện (Admin)
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
 - Bao gồm 2 UC :
