@@ -241,7 +241,7 @@
 ### Kết luận:
 Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
 
-## II. Kiến trúc ba lớp
+## III. Kiến trúc ba lớp
 ### 1. Sơ lược về kiến trúc ba lớp (Three-layer)
 
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/ee4c1d4e-92ea-4763-8fc2-831347669dcf)
