@@ -25,134 +25,133 @@
 
 # 2. Thiết kế cơ sở dữ liệu
 ## 2.1 Bảng tbAccount
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|idAccount|Mã tài khoản|
-|2|username|Tên đăng nhập|
-|3|password|Mật khẩu|
-|4|idper|Mã phân quyền ( Dùng cho chức năng phân quyền tài khoản )|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-----------|
+|1|**idAccount**|Mã tài khoản| Khóa chính |
+|2|username|Tên đăng nhập||
+|3|password|Mật khẩu||
+|4|idper|Mã phân quyền ( Dùng cho chức năng phân quyền tài khoản )|Khóa ngoại|
 ## 2.2 Bảng tbPhanquyen
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|idper|Mã phân quyền|
-|2|name|Tên quyền|
-|3|description|Mô tả|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|idper|Mã phân quyền|Khóa chính|
+|2|name|Tên quyền||
+|3|description|Mô tả||
 ## 2.3 Bảng tbAdmin
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|idAdmin|Mã admin|
-|2|idAccount|Mã account|
-|3|hoten|Họ tên|
-|4|ngaysinh|Ngày sinh|
-|5|diachi|Địa chỉ|
-|6|email|Địa chỉ email|
-|7|sdt|Số điện thoại|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|idAdmin|Mã admin|Khóa chính|
+|2|idAccount|Mã account|Khóa ngoại|
+|3|hoten|Họ tên||
+|4|ngaysinh|Ngày sinh||
+|6|email|Địa chỉ email||
+|7|sdt|Số điện thoại||
 ## 2.4 Bảng tbLoaidocgia
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maloaidocgia|Mã loại đọc giả|
-|2|tenloaidocgia|Tên loại đọc giả|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maloaidocgia|Mã loại đọc giả|Khóa chính|
+|2|tenloaidocgia|Tên loại đọc giả||
 ## 2.5 Bảng tbDocgia
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|madocgia|Mã đọc giả|
-|2|hoten|Họ tên đọc giả|
-|3|maloaidocgia|Mã loại đọc giả|
-|4|idaccount|Mã tài khoản|
-|5|ngaysinh|Ngày sinh|
-|6|sdt|Số điện thoại|
-|7|diachi|Địa chỉ|
-|8|email|Địa chỉ email|
-|9|ngaylapthe|Ngày lập thẻ thư viện|
-|10|ngayhethan|Ngày hết hạn thẻ thư viện|
-|11|tongno|Tổng tiền nợ thông qua các lần phạt|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|madocgia|Mã đọc giả|Khóa chính|
+|2|hoten|Họ tên đọc giả||
+|3|maloaidocgia|Mã loại đọc giả|Khóa ngoại|
+|4|idaccount|Mã tài khoản|Khóa ngoại|
+|5|ngaysinh|Ngày sinh||
+|6|sdt|Số điện thoại||
+|7|diachi|Địa chỉ||
+|8|email|Địa chỉ email||
+|9|ngaylapthe|Ngày lập thẻ thư viện||
+|10|ngayhethan|Ngày hết hạn thẻ thư viện||
+|11|tongno|Tổng tiền nợ thông qua các lần phạt||
 ## 2.6 Bảng tbTacgia
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|matacgia|Mã tác giả|
-|2|tentacgia|Tên tác giả|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|matacgia|Mã tác giả|Khóa chính|
+|2|tentacgia|Tên tác giả||
 ## 2.7 Bảng tbLoaisach
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|mattheloai|Mã thể loại|
-|2|tentacgia|Tên thể loại|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|mattheloai|Mã thể loại|Khóa chính|
+|2|tentacgia|Tên thể loại||
 ## 2.8 Bảng tbSach
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|masach|Mã sách|
-|2|tensach|Tên sách|
-|3|matheloai|Mã thể loại sách|
-|4|matacgia|Mã tác giả sách|
-|5|namxb|Năm xuất bản|
-|6|ngaynhap|Ngày nhập sách|
-|7|trigia|Giá sách|
-|8|tinhtrang|Tình trạng sách (được thuê hay chưa; còn hay hết sách)|
-|9|anhbia|Ảnh của sách|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|masach|Mã sách|Khóa chính|
+|2|tensach|Tên sách||
+|3|matheloai|Mã thể loại sách|Khóa ngoại|
+|4|matacgia|Mã tác giả sách|Khóa ngoại|
+|5|namxb|Năm xuất bản||
+|6|ngaynhap|Ngày nhập sách||
+|7|trigia|Giá sách||
+|8|tinhtrang|Tình trạng sách (được thuê hay chưa; còn hay hết sách)||
+|9|anhbia|Ảnh của sách||
 ## 2.9 Bảng tbPhieumuon
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maphieumuon|Mã phiếu mượn sách|
-|2|madocgia|Mã đọc giả mượn sách|
-|3|ngaymuon|Ngày mượn sách|
-|4|hantra|Ngày đến hạn trả sách|
-|5|tinhtrang|Tình trạng của sách|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maphieumuon|Mã phiếu mượn sách|Khóa chính|
+|2|madocgia|Mã đọc giả mượn sách|Khóa ngoại|
+|3|ngaymuon|Ngày mượn sách||
+|4|hantra|Ngày đến hạn trả sách||
+|5|tinhtrang|Tình trạng của sách||
 ## 2.10 Bảng tbPhieutra
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maphieutra|Mã phiếu trả sách|
-|2|maphieumuon|Mã phiếu mượn sách|
-|3|madocgia|Mã đọc giả mượn sách|
-|4|hantra|Ngày đến hạn trả sách|
-|5|tienphat|Tiền phạt nếu có|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maphieutra|Mã phiếu trả sách|Khóa chính|
+|2|maphieumuon|Mã phiếu mượn sách|Khóa ngoại|
+|3|madocgia|Mã đọc giả mượn sách|Khóa ngoại|
+|4|hantra|Ngày đến hạn trả sách||
+|5|tienphat|Tiền phạt nếu có||
 ## 2.11 Bảng tbPhieuphat
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maphieutphat|Mã phiếu phạt tiền|
-|2|madocgia|Mã đọc giả mượn sách|
-|3|sotienthu|Số tiền đã thu|
-|4|conlai|Số tiền còn lại|
-|5|ngaythu|Ngày thu tiền|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maphieutphat|Mã phiếu phạt tiền|Khóa chính|
+|2|madocgia|Mã đọc giả mượn sách||
+|3|sotienthu|Số tiền đã thu||
+|4|conlai|Số tiền còn lại||
+|5|ngaythu|Ngày thu tiền||
 ## 2.12 Bảng tbBaocaosachtratre
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|mabcstt|Mã phiếu báo cáo sách trả trễ|
-|2|ngaybc|Ngày lập báo cáo|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|mabcstt|Mã phiếu báo cáo sách trả trễ|Khóa chính|
+|2|ngaybc|Ngày lập báo cáo||
 ## 2.13 Bảng tbCtBaocaosachtratre
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|mabcstt|Mã phiếu báo cáo sách trả trễ|
-|2|masach|Mã quyển sách|
-|3|tensach|Tên quyển sách|
-|4|ngaymuon|Ngày mượn sách|
-|5|songaytratre|Số ngày trả sách trễ|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|mabcstt|Mã phiếu báo cáo sách trả trễ|Khóa chính|
+|2|masach|Mã quyển sách|Khóa chính/Khóa ngoại bảng sach|
+|3|tensach|Tên quyển sách||
+|4|ngaymuon|Ngày mượn sách||
+|5|songaytratre|Số ngày trả sách trễ||
 ## 2.14 Bảng tbBaocaosachtheotheloai
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|mabaocaotheloai|Mã phiếu báo cáo sách theo the loai|
-|2|thang|Báo cáo theo tháng|
-|3|ngay|Báo cáo theo ngày|
-|4|tongluotmuon|Tổng số lượt mượn của sách theo ngày/tháng|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|mabaocaotheloai|Mã phiếu báo cáo sách theo the loai|Khóa chính|
+|2|thang|Báo cáo theo tháng||
+|3|ngay|Báo cáo theo ngày||
+|4|tongluotmuon|Tổng số lượt mượn của sách theo ngày/tháng||
 ## 2.15 Bảng tbCtBaocaosachtheotheloai
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|mabaocaotheloai|Mã phiếu báo cáo sách theo thể loai|
-|2|matheloai|Mã thể loại sách
-|3|tentheloai|Tên thể loai sách|
-|4|soluotmuon|Số lượt mượn sách|
-|5|tile|Tỉ lệ sách theo thể loại trên tổng số thể loại|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|mabaocaotheloai|Mã phiếu báo cáo sách theo thể loai|Khóa chính|
+|2|matheloai|Mã thể loại sách|Khóa chính/Khóa ngoại bảng theloaisach|
+|3|tentheloai|Tên thể loai sách||
+|4|soluotmuon|Số lượt mượn sách||
+|5|tile|Tỉ lệ sách theo thể loại trên tổng số thể loại||
 ## 2.16 Bảng tbCtPhieumuonsach
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maphieumuon|Mã phiếu mượn sách|
-|2|masach|Mã sách|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maphieumuon|Mã phiếu mượn sách|Khóa chính|
+|2|masach|Mã sách|Khóa chính/Khóa ngoại bảng sach|
 ## 2.17 Bảng tbCtPhieutrasach
-|STT|Tên thuộc tính| Diễn giải|
-|---|---------------|-------|
-|1|maphieutra|Mã phiếu trả sách|
-|2|masach|Mã sách|
-|3|tinhtrang|Tình trạng sách|
-|4|songaymuon|Số ngày đã mượn (bao gồm ngày quá hạn)|
-|5|tienphat|Tiền phạt nếu có|
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|
+|---|---------------|-------|-|
+|1|maphieutra|Mã phiếu trả sách|Khóa chính|
+|2|masach|Mã sách|Khóa chính/Khóa ngoại bảng sach|
+|3|tinhtrang|Tình trạng sách (còn mới, hư hỏng, mất)||
+|4|songaymuon|Số ngày đã mượn (bao gồm ngày quá hạn)||
+|5|tienphat|Tiền phạt nếu có||
 ## 2.18 tbThamso
 |STT|Tên thuộc tính| Diễn giải|
 |---|---------------|-------|
