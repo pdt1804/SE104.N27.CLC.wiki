@@ -21,8 +21,25 @@
 
 # 2. Danh sách các yêu cầu phần mềm
 ## 2.1 Yêu cầu nghiệp vụ
+- Lập thẻ đọc giả
+- Tiếp nhận sách mới
+- Tra cứu sách
+- Cho mượn sách
+- Nhận trả sách
+- Lập báo cáo
+- Lập phiếu thu (nếu có)
 ## 2.2 Yêu cầu chất lượng
 ## 2.3 Yêu cầu hệ thống
+|STT|Nghiệp vụ|Quản lý|Thủ thư|
+|-|-|-|-|
+|1| Phân quyền người sử dụng|x||
+|2| Quản lý người dùng|x||
+|3| Thay đổi các quy đinh|x||
+|4| Quản lý phiếu mượn trả sách|x|x|
+|5| Quản lý đọc giả|x|x|
+|6| Tra cứu sách|x|x|
+|7| Lập báo cáo|x|x|
+|8| Lập phiếu thu|x|x|
 
 # 3. Mô hình hóa các yêu cầu phần mềm 
 ## 3.1 Quản lý tài khoản mượn sách (user) (Quản lý đọc giả) 
