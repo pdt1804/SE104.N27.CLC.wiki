@@ -332,11 +332,33 @@
 + B6: Xuất D5 ra máy in.
 + B7: Đóng kết nối cơ sở dữ liệu.
 + B8: Kết thúc.
+-	D1: Mã độc giả, số tiền thu
+-	D2: Không có
+-	D3: Thông tin độc giả (Họ tên, tổng nợ hiện tại)
+-	D4: D1 + Họ tên độc giả + Tổng nợ còn lại
+-	D5: D4
+-	D6: Không có 
 ### 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/130251a0-b5c6-4ccb-9e69-e8b3f6b8ef5f)
 #### 3.6.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/ErikPham18/CNPM/assets/92604333/edeb3525-d122-485c-b657-44f4cc61c76e)
 #### 3.6.2 Mô tả luồng dữ liệu
++ D1: Mã độc giả, số tiền thu
++ D2: Không có
++ D3: Thông tin độc giả (Họ tên, tổng nợ hiện tại)
++ D4: D1 + Họ tên độc giả + Tổng nợ còn lại
++ D5: D4
++ D6: Không có 
 #### 3.6.3 Thuật toán
++ B1: Nhận D1 từ người dùng
++ B2: Kết nối cơ sở dữ liệu
++ B3: Đọc D3 từ bộ nhớ phụ
++ B4: Nếu số tiền thu lớn hơn số tiền nợ hiện tại (D3), đến B8
++ B5: Tính tổng nợ còn lại
++ B6: Lưu D4 vào bộ nhớ phụ
++ B7: Xuất D5 ra máy in
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Kết thúc
 
 ### 3.7 Thống kê báo cáo
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/3f8fe1ef-5772-4629-a555-9a545eecf71e)
