@@ -2,7 +2,7 @@
 
 ### Quản lý (chủ cửa hàng và thử thư).
 * Là quản lý thư viện, tôi muốn có chức năng thêm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
-* Là quản lý thư viện, tôi muốn có chức năng xóa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.
+* Là quản lý thư viện, tôi muốn có chức năng xóa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.(vì những lý do như: sách là bản giới hạn được nhiều người săn đón, có giá trị liên thành cao; sách không phù hợp với độc giả(sách [Giết con chim nhại] của [Harper Lee], I Know Why The Caged Bird Sings của [Maya Angelou],......)
 * Là quản lý thư viện, tôi muốn có chức năng chỉnh sửa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.
 * Là quản lý thư viện, tôi muốn có chức năng tìm kiếm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
 * Là quản lý thư viện, tôi muốn có chức năng đặt giới hạn thời gian cho việc mượn sách để tránh các trường hợp sách quá hạn.
