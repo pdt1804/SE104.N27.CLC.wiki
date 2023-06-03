@@ -5,25 +5,24 @@
 ## 1.2 Các đối tượng và quan hệ
 |STT|Tên lớp/Quan hệ|Ý nghĩa|
 |---|---------------|-------|
-|1|Sach|Sách|
-|2|TheLoai|Thể loại|
-|3|TacGia|Tác giả|
-|4|DocGia|Đọc giả|
-|5|LoaiDocGia|Loại đọc giả|
-|6|PhieuMuon|Phiếu mượn|
-|7|CTPhieuMuon|Chi tiết phiếu mượn|
-|8|PhieuTra|Phiếu trả|
-|9|CTPhieuTra|Chi tiết phiếu trả|
-|10|BaoCaoTheoTheLoai|Báo cáo sách mượn theo thể loại|
-|11|CTBaoCaoTheoTheLoai|Chi tiết báo cáo sách mượn theo thể loại|
-|12|ReportMuonTheoTheLoai|Chi tiết báo cáo sách mượn theo thể loại để lập report|
-|13|BaoCaoSachTraTre|Báo cáo sách trả trễ trong ngày|
-|14|CTBaoCaoSTT|Chi tiết báo cáo sách trả trễ trong ngày|
-|15|ReportSachTT|Chi tiết báo cáo sách trả trễ trong ngày để lập report|
-|16|NhanVien|Nhân viên|
-|17|Account|Tài khoản đăng nhập|
-|18|ThamSo|Các quy định|
-
+|1|ChucNang|Chức năng|
+|2|NhomNguoiDung|Nhóm người dung|
+|3|NguoiDung|Người dùng|
+|4|PhieuMuonTra|Phiếu mượn trả sách|
+|5|TacGia|Tác giả|
+|6|DocGia|Đọc giả|
+|7|LoaiDocGia|Loại đọc giả|
+|8|TuaSach|Tựa sách|
+|9|CuonSach|Cuốn sách|
+|10|Sach|Sách|
+|11|TheLoaiSach|Thể loại sách|
+|12|BaoCaoMuonTheoTheLoai|Báo cáo sách mượn theo thể loại|
+|13|CTBaoCaoTheoTheLoai|Chi tiết báo cáo sách mượn theo thể loại|
+|14|BaoCaoSachTraTre|Báo cáo sách trả trễ trong|
+|15|PhieuNhapSach|Phiếu nhập sách|
+|16|CTPhieuNhapSach|Chi tiết phiếu nhập sách|
+|17|PhieuThuTienPhat|Phiếu thu tiền phạt
+|18|ThamSo|Tham số|
 # 2. Thiết kế cơ sở dữ liệu
 ## 2.1 Bảng tbAccount
 |STT|Tên thuộc tính| Diễn giải|Ràng buộc|
@@ -160,11 +159,9 @@
 |2|tuoitoithieu|Độ tuổi tối thiểu được lập thẻ mượn sách|
 |3|thoihanthe|Thời gian thẻ mượn sách còn hiệu lực|
 |4|khoangcachxb|Nhận các sách xuất bản trong vòng khoangcachxb năm|
-|5|namxb|Năm xuất bản|
-|6|sosachmuontoida|Số sách cho phép mượn tối đa|
-|7|songaymuontoida|Số ngày cho phép mượn tối đa|
-|8|tienphatmoingay|Tiền phạt theo ngày mà đọc giả phải đóng nếu không trả sách đúng hạn|
-|9|tienphatsachhong|Tiền phạt nếu gây ra hư hỏng của sách|
-|10|QDKTTienthu| Có áp dụng quy định kiểm tra tiền thu không quá số nợ hay không|
+|5|sosachmuontoida|Số sách cho phép mượn tối đa|
+|6|songaymuontoida|Số ngày cho phép mượn tối đa|
+|7|tienphat|Tiền phạt mà đọc giả phải đóng nếu không trả sách đúng hạn|
+|8|QDKTTienthu| Có áp dụng quy định kiểm tra tiền thu không quá số nợ hay không|
 
 
