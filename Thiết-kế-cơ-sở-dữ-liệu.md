@@ -1,6 +1,7 @@
 # 1. Sơ đồ lớp mức phân tích
 ## 1.1 Hình ảnh sơ đồ lớp mức phân tích
-![346135176_218017060980373_6052556006811270155_n](https://github.com/ErikPham18/CNPM/assets/93442902/9bccf403-744e-4656-bed6-179b6f2b670b)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a462d18c-65d4-495a-be92-00f04a4fff4a)
+
 ## 1.2 Các đối tượng và quan hệ
 |STT|Tên lớp/Quan hệ|Ý nghĩa|
 |---|---------------|-------|
