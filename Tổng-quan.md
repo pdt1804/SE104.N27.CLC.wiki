@@ -8,6 +8,6 @@
 - Giao diện dễ sử dụng
 - Tốc độ xử lý tốt, đáp ứng được yêu cầu công việc thực tế
 - Các nghiệp vụ được ghi nhận và xử lý chính xác
-## Đối tượng sử dụng
-Cán bộ nhân viên quản lý, thủ thư, cộng tác viên trong thư viện
+## Đối tượng sử dụng chính
+Cán bộ nhân viên quản lý, thủ thư, cộng tác viên trong thư viện. Ngoài ra độc giả cũng có thể dùng để kiểm tra thông tin mượn sách.
 
