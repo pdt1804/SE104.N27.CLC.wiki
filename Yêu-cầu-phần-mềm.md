@@ -2,29 +2,29 @@
 
 ### 1. Phân quyền người sử dụng
 
-- 2 loại tài khoản: Admin và nhân viên
+- 2 loại tài khoản: Quản lý, thủ thư và độc giả
 
-+ Tài khoản Admin: có thể tạo và xoá tài khoản nhân viên (chỉ có 1 tài khoản admin dành cho chủ shop)
++ Tài khoản Admin: Nắm toàn quyền quản lý các chức năng
 
-+ Tài khoản Admin và nhân viên giống nhau, khác duy nhất là tài khoản Admin có chức năng thống kê báo cáo
++ Tài khoản thủ thư: cơ bản giống với admin khác là tài khoản thủ thư không thể quản lý người dùng về mặt tạo thủ thư hay quản lý mới và không thay đổi được các quy định.
+
++ Tài khoản độc giả: Độc giả có thể truy cập và xem thông tin cá nhân cũng như thông tin mượn sách.
 
 ### 2. Chức năng
 
-- Đăng nhập vào tài khoản (tự phân loại được loại tài khoản là admin hay thủ thư)
+- Đăng nhập vào tài khoản (tự phân loại được loại tài khoản)
 
-- Tính năng quên mật khẩu, đổi mật khẩu, nhớ tài khoản (Nếu không đăng xuất thì lần đăng nhập tiếp theo không cần nhập username và password lại)
+- Tính năng quên mật khẩu, đổi mật khẩu. **(Quên mật khẩu đang triển khai)**
 
-- Quản lý thể loại sách: cho phép người dùng thêm xoá sửa thể loại sách vào kho
+- Quản lý sách
 
-- Quản lý sách: cho phép người quản lý thêm xoá sửa sách vào kho, nếu là sách mới sẽ tự tạo một đối tượng mới trong table, nếu là sách cũ đã có sẽ cộng thêm vào trường số lượng.
+- Quản lý mượn sách
 
-- Quản lý tài khoản mượn sách: tạo tài khoản, sửa và xoá tài khoản và xem thông tin tất cả tài khoản mượn sách
+- Quản lý người dùng
 
-- Tìm kiếm sách: cung cấp tính năng tìm kiếm sách dựa trên các thông tin liên quan như tên sách, mã sách, thể loại sách, tên tác giả, giá cho thuê, còn trong kho,...
+- Thống kê báo cáo
 
-- Xử lí tất cả các đơn mượn sách từ người mượn, nếu sách hết thì thông báo cho người mượn là sách hết, nếu sách còn thì thông báo là đã duyệt dơn để khách lên thư viện mượn sách và chuyển trạng thái tài khoản là chờ lấy sách
-
-- Thống kê báo cáo: cung cấp các thông tin thống kê tình trạng cho thuê sách như doanh số cho thuê theo ngày, tuần, tháng, sách còn tồn kho, sách nào được thuê nhiều nhất trong thể loại sách, doanh thu của tháng.
+- Thay đổi quy định
 
 ### 3. Các yêu cầu khác
 
