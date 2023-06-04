@@ -18,9 +18,9 @@
 
 - Quản lý sách
 
-- Quản lý mượn sách
+- Quản lý mượn sách (Mượn trả sách, thu tiền phạt nếu có)
 
-- Quản lý người dùng
+- Quản lý người dùng (Độc giả, thủ thư, admin)
 
 - Thống kê báo cáo
 
