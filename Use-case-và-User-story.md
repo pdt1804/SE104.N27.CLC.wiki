@@ -1,28 +1,17 @@
 ## I. USER STORY
 
-### Quản lý (chủ cửa hàng và thử thư).
-* Là quản lý thư viện, tôi muốn có chức năng thêm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
-* Là quản lý thư viện, tôi muốn có chức năng xóa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.(vì những lý do như: sách là bản giới hạn được nhiều người săn đón, có giá trị liên thành cao; sách không phù hợp với độc giả(sách [Giết con chim nhại] của [Harper Lee], I Know Why The Caged Bird Sings của [Maya Angelou],......)
-* Là quản lý thư viện, tôi muốn có chức năng chỉnh sửa sách trong hệ thống để đáp ứng nhu cầu của các độc giả.
-* Là quản lý thư viện, tôi muốn có chức năng tìm kiếm sách vào hệ thống để đáp ứng nhu cầu của các độc giả.
-* Là quản lý thư viện, tôi muốn có chức năng đặt giới hạn thời gian cho việc mượn sách để tránh các trường hợp sách quá hạn.
-* Là quản lý thư viện, tôi muốn có chức năng kiểm tra số lượng sách hiện có để đảm bảo rằng không có quá nhiều độc giả mượn cùng một cuốn sách.
-* Là quản lý thư viện, tôi muốn có chức năng xem các sách đang được mượn để kiểm tra trạng thái và tránh tình trạng sách bị mất hoặc quá hạn.
-* Là quản lý thư viện, tôi muốn có chức năng gửi thông báo cho người dùng về việc trả sách hoặc các thông tin quan trọng khác.
-* Là quản lý thư viện, tôi muốn có chức năng xác thực tài khoản của người dùng để đảm bảo tính bảo mật và tránh các trường hợp lạm dụng.
-* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin của các độc giả để tiện việc xác nhận thông tin
-* Là quản lý thư viện, tôi muốn có chức năng quản lý số lượng thẻ thư viện để đảm bảo tính đồng bộ và tránh tình trạng quá tải.
-* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin về các tác giả, nhà xuất bản và các cuốn sách để cập nhật thông tin và giúp người dùng dễ dàng tìm kiếm sách.
-* Là quản lý thư viện, tôi muốn có chức năng gửi thông báo đến người dùng qua email hoặc tin nhắn SMS để thông báo về các sự kiện, chương trình hoặc các tin tức mới nhất của thư viện.
-* Là quản lý thư viện, tôi muốn có chức năng xem lịch sử mượn sách của người dùng để giúp quản lý các cuốn sách và tránh các trường hợp sách bị mất hoặc quá hạn.
-* Là quản lý thư viện, tôi muốn có chức năng theo dõi các cuốn sách đang được mượn để đảm bảo tính đồng bộ và tránh tình trạng sách bị mất hoặc quá hạn.
-* Là quản lý thư viện, tôi muốn có chức năng theo dõi đánh giá sách của người dùng để cải thiện dịch vụ và cập nhật thông tin sách.
-* Là quản lý thư viện, tôi muốn có chức năng quản lý các chủ đề và thể loại sách để giúp người dùng tìm kiếm sách dễ dàng hơn.
-* Là quản lý thư viện, tôi muốn có chức năng quản lý thông tin tác giả để giúp người dùng tìm kiếm sách dễ dàng hơn.
-* Là quản lý thư viện, tôi muốn có chức năng cập nhật thông tin chi tiết về sách để giúp người dùng tìm kiếm sách dễ dàng hơn.
-* Là quản lý thư viện, tôi muốn có chức năng theo dõi các danh sách đọc sau của người dùng để đáp ứng nhu cầu đọc sách của họ.
-* Là quản lý thư viện, tôi muốn có chức năng theo dõi các danh sách đọc sau của người dùng để đáp ứng nhu cầu đọc sách của họ.
-* Là quản lý thư viện, tôi muốn có chức năng theo dõi danh sách đặt trước để đảm bảo đáp ứng nhu cầu mượn sách của người dùng.
+Là 1 thủ thư tôi muốn nhập thêm vào kho nhiều loại sách mới để đáp ứng tính đa dạng thể loại sách nhằm phục vụ nhu cầu đọc giả.
+Là 1 thủ thư tôi muốn thay đổi thông tin các thể loại sách đã nhập nhầm hoặc có sai xót trong quá trình nhập sách để đáp ứng nhu cầu tìm kiếm đúng loại sách đọc giả cần.
+Là 1 thủ thư tôi muốn bỏ các thể loại sách không phù hợp với đọc giả nhằm tạo ra môi trường thân thiện giúp thu hút nhiều đọc giả hơn.
+Là 1 thủ thư tôi muốn nhập 1 lô sách vào kho nhằm đáp ứng tính đa dạng của sách để phục vụ nhu cầu đọc giả, nếu sách đã có trong kho thì tăng số lượng lên.
+Là 1 thủ thư tôi muốn loại bỏ các sách làm ảnh hưởng đến đọc giả ví dụ một số nội dung liên quan đến vấn đề phân biệt chủng tộc nhằm tạo nên một môi trường hòa bình không xung đột cho đọc giả.
+Là 1 thủ thư tôi muốn thay đổi thông tin một số cuốn sách vì lý do nhập sai tên sách hoặc thể loại sách nhằm đáp ứng nhu cầu tìm kiếm sách của đọc giả.
+Là 1 thủ thư tôi muốn làm một tài khoản mượn sách cho đọc giả để quản lý thông tin cũng như sách mà đọc giả đã mượn.
+Là 1 thủ thư tôi muốn thay đổi thông tin của đọc giả nhằm cập nhật thông tin mới nhất của đọc giả đó để có thể liên hệ với đọc giả khi tới hạn mượn sách.
+Là 1 thủ thư tôi muốn xóa tài khoản của một đọc giả vì đọc giả đã quá lâu không mượn sách để tránh làm lãng phí dung lượng quản lý tài khoản đọc giả.
+Là 1 thủ thư tôi muốn tìm kiếm thông tin của sách mà đọc giả yêu cầu một cách nhanh chóng nhất tránh việc phải để đọc giả chờ đợi lâu.
+Là 1 thủ thư tôi muốn xử lý nhanh gọn lẹ yêu cầu mượn sách từ đọc giả tránh để đọc giả phải chờ đợi lâu.
+Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đã cho đọc giả mượn, sách còn trong kho cũng như doanh số theo ngày, tuần, tháng; sách được đọc giả mượn nhiều nhất phân theo thể loại sách cũng như doanh thu của thư viện hàng tháng
 
 ## II. SƠ ĐỒ USECASE
 
