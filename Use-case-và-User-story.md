@@ -1,17 +1,28 @@
 ## I. USER STORY
 
 Là 1 thủ thư tôi muốn nhập thêm vào kho nhiều loại sách mới để đáp ứng tính đa dạng thể loại sách nhằm phục vụ nhu cầu đọc giả.
+
 Là 1 thủ thư tôi muốn thay đổi thông tin các thể loại sách đã nhập nhầm hoặc có sai xót trong quá trình nhập sách để đáp ứng nhu cầu tìm kiếm đúng loại sách đọc giả cần.
+
 Là 1 thủ thư tôi muốn bỏ các thể loại sách không phù hợp với đọc giả nhằm tạo ra môi trường thân thiện giúp thu hút nhiều đọc giả hơn.
+
 Là 1 thủ thư tôi muốn nhập 1 lô sách vào kho nhằm đáp ứng tính đa dạng của sách để phục vụ nhu cầu đọc giả, nếu sách đã có trong kho thì tăng số lượng lên.
+
 Là 1 thủ thư tôi muốn loại bỏ các sách làm ảnh hưởng đến đọc giả ví dụ một số nội dung liên quan đến vấn đề phân biệt chủng tộc nhằm tạo nên một môi trường hòa bình không xung đột cho đọc giả.
+
 Là 1 thủ thư tôi muốn thay đổi thông tin một số cuốn sách vì lý do nhập sai tên sách hoặc thể loại sách nhằm đáp ứng nhu cầu tìm kiếm sách của đọc giả.
+
 Là 1 thủ thư tôi muốn làm một tài khoản mượn sách cho đọc giả để quản lý thông tin cũng như sách mà đọc giả đã mượn.
+
 Là 1 thủ thư tôi muốn thay đổi thông tin của đọc giả nhằm cập nhật thông tin mới nhất của đọc giả đó để có thể liên hệ với đọc giả khi tới hạn mượn sách.
+
 Là 1 thủ thư tôi muốn xóa tài khoản của một đọc giả vì đọc giả đã quá lâu không mượn sách để tránh làm lãng phí dung lượng quản lý tài khoản đọc giả.
+
 Là 1 thủ thư tôi muốn tìm kiếm thông tin của sách mà đọc giả yêu cầu một cách nhanh chóng nhất tránh việc phải để đọc giả chờ đợi lâu.
+
 Là 1 thủ thư tôi muốn xử lý nhanh gọn lẹ yêu cầu mượn sách từ đọc giả tránh để đọc giả phải chờ đợi lâu.
-Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đã cho đọc giả mượn, sách còn trong kho cũng như doanh số theo ngày, tuần, tháng; sách được đọc giả mượn nhiều nhất phân theo thể loại sách cũng như doanh thu của thư viện hàng tháng
+
+Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đã cho đọc giả mượn, sách còn trong kho cũng như doanh số theo ngày, tuần, tháng; sách được đọc giả mượn nhiều nhất phân theo thể loại sách cũng như doanh thu của thư viện hàng tháng.
 
 ## II. SƠ ĐỒ USECASE
 
