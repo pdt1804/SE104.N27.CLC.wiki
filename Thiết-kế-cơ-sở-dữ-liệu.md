@@ -44,6 +44,7 @@
 |6|TenDangNhap|Tên đăng nhập||
 |7|MatKhau|Mật khẩu||
 |8|MaNhom|Mã nhóm người dùng|Khóa ngoại|
+|9|Email|Email||
 ## 2.4 Bảng tbLoaidocgia
 |STT|Tên thuộc tính| Diễn giải|Ràng buộc|
 |---|---------------|-------|-|
@@ -58,10 +59,9 @@
 |4|manguoidung|Mã người dùng|Khóa ngoại|
 |5|ngaysinh|Ngày sinh||
 |6|diachi|Địa chỉ||
-|7|email|Địa chỉ email||
-|8|ngaylapthe|Ngày lập thẻ thư viện||
-|9|ngayhethan|Ngày hết hạn thẻ thư viện||
-|10|tongno|Tổng tiền nợ thông qua các lần phạt||
+|7|ngaylapthe|Ngày lập thẻ thư viện||
+|8|ngayhethan|Ngày hết hạn thẻ thư viện||
+|9|tongno|Tổng tiền nợ thông qua các lần phạt||
 ## 2.6 Bảng tbTacgia
 |STT|Tên thuộc tính| Diễn giải|Ràng buộc|
 |---|---------------|-------|-|
