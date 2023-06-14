@@ -42,9 +42,9 @@
 |8| Lập phiếu thu|x|x|
 
 # 3. Mô hình hóa các yêu cầu phần mềm 
-## 3.1 Quản lý tài khoản mượn sách (user) (Quản lý đọc giả) 
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/886fc829-b18b-4af7-87a1-c07b11d20283)
-### 3.1.1. Thêm user
+## 3.1 Quản lý đọc giả 
+![image](https://github.com/pdt1804/CNPM/assets/92604333/71408e2a-4f5e-4266-b41b-6365564626d2)
+### 3.1.1. Thêm độc giả
 #### 3.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/cef8994c-acf7-41ad-998b-e9a6020959cb)
 #### 3.1.1.2 Mô tả luồng dữ liệu:
@@ -63,7 +63,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.2. Sửa thông tin user
+### 3.1.2. Sửa thông tin độc giả
 #### 3.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/8678cd9a-e29d-4e49-8c21-6457572ad3ac)
 #### 3.1.2.2 Mô tả luồng dữ liệu:
@@ -82,7 +82,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.3. Xoá user
+### 3.1.3. Xoá độc giả
 #### 3.1.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/440d5dfb-cd8a-47d6-98b2-93140a82ae4c)
 #### 3.1.3.2 Mô tả luồng dữ liệu:
@@ -101,7 +101,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.4. Lấy ra tất cả user
+### 3.1.4. Lấy ra tất cả độc giả
 #### 3.1.4.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/1ec82ace-1546-4d33-a52a-00d5261afa1c)
 #### 3.1.4.2 Mô tả luồng dữ liệu:
@@ -118,7 +118,7 @@
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
 ## 3.2 Quản lý sách
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/ae166c88-79fc-4d68-902f-0a583928cfe3)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/0b0d11df-7094-4d04-99bd-742cc8d47ffb)
 ### 3.2.1 Quản lý thể loại
 #### 3.2.1.1 Thêm loại sách
 ##### 3.2.1.1.1 Sơ đồ luồng dữ liệu:
