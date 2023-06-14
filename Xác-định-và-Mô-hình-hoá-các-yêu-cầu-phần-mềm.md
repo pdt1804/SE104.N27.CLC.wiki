@@ -267,10 +267,8 @@
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
-## 3.3 Yêu cầu tìm kiếm sách
-
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/e151af17-31a3-4f6f-9903-ce5b1a35834f)
-
+## 3.3 Quản lý người dùng
+![image](https://github.com/pdt1804/CNPM/assets/92604333/e70ddeca-e3ae-45f6-b7aa-058da1b3da95)
 ### 3.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/73617c48-9d41-4b73-b969-9ed4c1fa02b4)
 ### 3.3.2 Mô tả luồng dữ liệu:
@@ -289,35 +287,35 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
-### 3.4 Xử lí tất cả các đơn mượn sách từ người mượn ( Yêu cầu cho mượn sách)
+## 3.4 Xử lí tất cả các đơn mượn sách từ người mượn ( Yêu cầu cho mượn sách)
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/4a557feb-9922-4aa5-9f44-f780582eb498)
-#### 3.4.1 Lấy tất cả các đơn chờ xử lí
-##### 3.4.1.1 Sơ đồ luồng dữ liệu:
+### 3.4.1 Lấy tất cả các đơn chờ xử lí
+#### 3.4.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/206daffd-7864-4fe0-a18c-182b7d646b2f)
-##### 3.4.1.2 Mô tả luồng dữ liệu:
+#### 3.4.1.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
 + D3: Lấy tất cả các đơn cần xử lí
 + D4: Không có
 + D5: Không có
 + D6: D3
-##### 3.4.1.1 Thuật toán
+#### 3.4.1.3 Thuật toán
 + B1: Mở kết nối cơ sở dữ liệu
 + B2: Lấy tất cả đơn mượn đang chờ xử lí
 + B3: Trả về tất cả dữ liệu ở B2
 + B4: Đóng kết nối cơ sở dữ liệu
 + B5: Kết thúc
-#### 3.4.2 Xử lí các đơn chờ xử lí
-##### 3.4.2.1 Sơ đồ luồng dữ liệu:
+### 3.4.2 Xử lí các đơn chờ xử lí
+#### 3.4.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/0288c854-91e9-4ca1-ac80-d45f3ef591a3)
-##### 3.4.2.2 Mô tả luồng dữ liệu:
+#### 3.4.2.2 Mô tả luồng dữ liệu:
 + D1: idUser, trangThai, maDon
 + D2: Không có
 + D3: DonMuonSach chứa maDon của D1
 + D4: Cập nhật trạng thái cho đối tượng DonMuonSach ở D3 và cập nhật trạng thái user chứa idUser sang chờ lấy sách
 + D5: Không có
 + D6: Thông báo thành công hay thất bại (thất bại khi trước đó đang mượn sách chưa trả)
-##### 3.4.2.3 Thuật toán
+#### 3.4.2.3 Thuật toán
 + B1: Chọn đơn mượn sách muốn xử lí sau khi load danh sách đơn chờ xử lí
 + B2: Bấm vào kiểm tra tài khoản mượn sách
 + B3: Mở kết nối cơ sở dữ liệu
@@ -329,9 +327,9 @@
 + B9: Đóng kết nối cơ sở dữ liệu
 + B10: Kết thúc
 
-### 3.5 Yêu cầu trả sách
+## 3.5 Yêu cầu trả sách
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/1eccc93c-9d81-4739-8f5a-fc369f7c512d)
-#### 3.5.1 Sơ đồ luồng dữ liệu
+### 3.5.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/9ea94340-373b-456a-b14b-d2f5a0a58760)
 #### 3.5.2 Mô tả luồng dữ liệu
 + D1: Mã sách được trả, ngày trả sách.
