@@ -46,7 +46,7 @@
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/3e5d1946-904c-40e6-a85c-eaf4d1b1b6ca)
 ### 3.1.1. Thêm độc giả
 #### 3.1.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/cef8994c-acf7-41ad-998b-e9a6020959cb)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/904e4503-f1e5-4da6-91f4-8a656601b7d9)
 #### 3.1.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin tài khoản (các trường thuộc tính của table user)
 + D2: Không có
@@ -65,7 +65,7 @@
 
 ### 3.1.2. Sửa thông tin độc giả
 #### 3.1.2.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/8678cd9a-e29d-4e49-8c21-6457572ad3ac)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/20276538-b252-45b1-828a-df5d8e311677)
 #### 3.1.2.2 Mô tả luồng dữ liệu:
 + D1: idDG + thông tin chỉnh sửa
 + D2: Không có
@@ -84,7 +84,7 @@
 
 ### 3.1.3. Xoá độc giả
 #### 3.1.3.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/440d5dfb-cd8a-47d6-98b2-93140a82ae4c)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/107a679b-bef1-47d7-836d-37144c07b87f)
 #### 3.1.3.2 Mô tả luồng dữ liệu:
 + D1: idDG 
 + D2: Không có
@@ -103,7 +103,7 @@
 
 ### 3.1.4. Lấy ra tất cả độc giả
 #### 3.1.4.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/1ec82ace-1546-4d33-a52a-00d5261afa1c)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/dd8889b6-bd8c-4c06-ad15-713c34952a62)
 #### 3.1.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
@@ -122,7 +122,7 @@
 ### 3.2.1 Quản lý sách
 #### 3.2.1.1 Thêm sách
 ##### 3.2.1.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/382776fe-023e-442e-9076-d8b2d10f0917)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
 ##### 3.2.2.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách (các trường thuộc tính của table sách)
 + D2: Không có
@@ -141,7 +141,7 @@
 
 #### 3.2.1.2 Sửa thông tin sách
 ##### 3.2.1.2.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/c70a8026-1d01-44c8-9df0-f3e493217d9d)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/d4d01c27-81c6-4583-aba9-e824b0547d8a)
 ##### 3.2.1.2.2 Mô tả luồng dữ liệu:
 + D1: maSach + thông tin chỉnh sửa
 + D2: Không có
@@ -179,7 +179,7 @@
 
 #### 3.2.1.4 Lấy ra tất cả sách đã có
 ##### 3.2.1.4.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/5f47b8cb-a130-4f80-a824-21aa7ba2ebb8)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/735305e7-c13e-4a24-bbc8-cf3a939f08cf)
 ##### 3.2.1.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
