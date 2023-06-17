@@ -160,7 +160,7 @@
 
 #### 3.2.1.3 Xoá sách
 ##### 3.2.1.3.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/5e608d53-ba29-4d6a-997b-a51aec66eecb)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/fa6715db-e0e6-430e-8a1b-48f3741e432d)
 ##### 3.2.1.3.2 Mô tả luồng dữ liệu:
 + D1: maSach
 + D2: Không có
@@ -215,6 +215,10 @@
 
 ## 3.3 Quản lý người dùng
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/45c14d43-438c-4b55-baa3-6da412f116fe)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/27d3b2ce-f9a2-49f3-b51e-6bc2acec3322)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/0a4b45f3-942e-4018-aaa7-86f331cce849)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/f3d1a776-6070-4414-a9bd-667b66a1eb7e)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/1dd48be3-8a12-4f5f-b1a3-247ff0287a79)
 ### 3.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/a7479931-7bce-4d8a-8902-e65a1e3a85cd)
 ### 3.3.2 Mô tả luồng dữ liệu:
