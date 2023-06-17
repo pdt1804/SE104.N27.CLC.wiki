@@ -7,27 +7,27 @@
 - Đọc giả
    + Tra cứu thông tin và xem lịch sử mượn của bản thân.
 ## 1.2 Hiện trạng nghiệp vụ
-- Nghiệp vụ Tiếp nhận sách mới.
-- Nghiệp vụ Lập thẻ đọc giả.
+- Nghiệp vụ Quản lý sách
+- Nghiệp vụ Quản lý độc giả
 - Nghiệp vụ Cho mượn sách.
 - Nghiệp vụ Nhận trả sách
 - Nghiệp vụ Lập phiếu thu tiền phạt.
 - Nghiệp vụ Lập báo cáo thống kê.
 - Nghiệp vụ Quản lý nhân viên thư viện.
-- Nghiệp vụ Tra cứu sách
 ## 1.3 Hiện trạng tin học 
 - Thư viện trường có trang bị máy tính để bàn.
 - Đọc giả đều biết sử dụng máy tính.
 
 # 2. Danh sách các yêu cầu phần mềm
 ## 2.1 Yêu cầu nghiệp vụ
-- Lập thẻ đọc giả
-- Tiếp nhận sách mới
-- Tra cứu sách
+- Quản lý độc giả
+- Quản lý sách (tiếp nhận sách mới, tình trạng của sách)
 - Cho mượn sách
 - Nhận trả sách
 - Lập báo cáo
 - Lập phiếu thu (nếu có)
+- Quản lý người dùng
+- Quản lý các quy định
 ## 2.2 Yêu cầu chất lượng
 ## 2.3 Yêu cầu hệ thống
 |STT|Nghiệp vụ|Quản lý|Thủ thư|
@@ -253,8 +253,8 @@
 + B9: Đóng kết nối cơ sở dữ liệu
 + B10: Kết thúc
 
-## 3.5 Yêu cầu trả sách
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/1eccc93c-9d81-4739-8f5a-fc369f7c512d)
+## 3.5 Quản lý tham số
+![image](https://github.com/pdt1804/CNPM/assets/92604333/062509ce-da32-4f97-b1a1-6e16f7a75a28)
 ### 3.5.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/9ea94340-373b-456a-b14b-d2f5a0a58760)
 #### 3.5.2 Mô tả luồng dữ liệu
