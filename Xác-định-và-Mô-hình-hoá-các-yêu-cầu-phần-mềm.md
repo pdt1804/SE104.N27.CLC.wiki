@@ -239,6 +239,8 @@
 
 ## 3.4 Quản lý mượn trả sách
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0cd65855-d001-4187-afcf-d82436bdab4d)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/c0b3f878-0e00-4775-b31b-d73303d4d781)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/20de552b-d95e-4316-a900-25467075ffa4)
 ### 3.4.1 Lấy tất cả các đơn chờ xử lí
 #### 3.4.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/206daffd-7864-4fe0-a18c-182b7d646b2f)
@@ -279,6 +281,7 @@
 
 ## 3.5 Quản lý tham số
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/062509ce-da32-4f97-b1a1-6e16f7a75a28)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/68746bc3-6472-4dde-97dc-7d213867fb68)
 ### 3.5.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/9ea94340-373b-456a-b14b-d2f5a0a58760)
 #### 3.5.2 Mô tả luồng dữ liệu
