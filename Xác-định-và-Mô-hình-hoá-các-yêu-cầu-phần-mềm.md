@@ -193,10 +193,30 @@
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
+#### 3.2.1.5 Tìm kiếm sách
+##### 3.2.1.5.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a7479931-7bce-4d8a-8902-e65a1e3a85cd)
+### 3.2.1.5.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin sách cần tìm
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+### 3.2.1.5.3 Thuật toán
++ B1: Chọn loại thông tin cần tìm (Loại sách hay sách, tìm theo trường dữ liệu nào)
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
+
+
 ## 3.3 Quản lý người dùng
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/45c14d43-438c-4b55-baa3-6da412f116fe)
 ### 3.3.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/73617c48-9d41-4b73-b969-9ed4c1fa02b4)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a7479931-7bce-4d8a-8902-e65a1e3a85cd)
 ### 3.3.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách cần tìm
 + D2: Không có
