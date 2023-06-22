@@ -290,44 +290,43 @@
 
 ## 3.4 Quản lý mượn trả sách
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0cd65855-d001-4187-afcf-d82436bdab4d)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/c0b3f878-0e00-4775-b31b-d73303d4d781)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/20de552b-d95e-4316-a900-25467075ffa4)
-### 3.4.1 Lấy tất cả các đơn chờ xử lí
+### 3.4.1 Cho mượn sách
 #### 3.4.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/206daffd-7864-4fe0-a18c-182b7d646b2f)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/c0b3f878-0e00-4775-b31b-d73303d4d781)
 #### 3.4.1.2 Mô tả luồng dữ liệu:
-+ D1: Không có
++ D1: Nhập thông tin đơn mượn sách
 + D2: Không có
-+ D3: Lấy tất cả các đơn cần xử lí
-+ D4: Không có
++ D3: Không có
++ D4: Thêm đơn mượn sách xuống cơ sở dữ liệu
 + D5: Không có
-+ D6: D3
++ D6: Thông báo thêm thành công
 #### 3.4.1.3 Thuật toán
-+ B1: Mở kết nối cơ sở dữ liệu
-+ B2: Lấy tất cả đơn mượn đang chờ xử lí
-+ B3: Trả về tất cả dữ liệu ở B2
++ B1: Thủ thư nhập thông tin đơn mượn sách, cập nhật trạng thái là đang mượn, tiền phạt của đơn là 0 đồng
++ B2: Mở kết nối cơ sơ dữ liệu
++ B3: Thêm đơn mượn sách vào cơ sở dữ liệu
 + B4: Đóng kết nối cơ sở dữ liệu
-+ B5: Kết thúc
-### 3.4.2 Xử lí các đơn chờ xử lí
++ B5: Thông báo cho thủ thư thêm thành công
++ B6: Kết thúc
+### 3.4.2 Nhận trả sách
 #### 3.4.2.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/0288c854-91e9-4ca1-ac80-d45f3ef591a3)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/20de552b-d95e-4316-a900-25467075ffa4)
 #### 3.4.2.2 Mô tả luồng dữ liệu:
-+ D1: idUser, trangThai, maDon
++ D1: id đơn mượn sách
 + D2: Không có
-+ D3: DonMuonSach chứa maDon của D1
-+ D4: Cập nhật trạng thái cho đối tượng DonMuonSach ở D3 và cập nhật trạng thái user chứa idUser sang chờ lấy sách
++ D3: Lấy dữ liệu đơn mượn sách theo id ở D1
++ D4: Cập nhật trạng thái cho đối tượng DonMuonSach ở D3
 + D5: Không có
-+ D6: Thông báo thành công hay thất bại (thất bại khi trước đó đang mượn sách chưa trả)
++ D6: Thông báo trả sách thành công hoặc thất bại (do không tìm thấy id vừa nhập của đơn mượn sách trong cơ sở dữ liệu)
 #### 3.4.2.3 Thuật toán
-+ B1: Chọn đơn mượn sách muốn xử lí sau khi load danh sách đơn chờ xử lí
-+ B2: Bấm vào kiểm tra tài khoản mượn sách
-+ B3: Mở kết nối cơ sở dữ liệu
-+ B4: Kiểm tra xem trạng thái user, nếu trạng thái user là đang chờ xác nhận - chờ lấy sách - đang mượn sách, mượn thất bại và chuyển tới bước B8, nếu trạng thái là bình thường thì chuyển đến B5
-+ B5: Thông báo tài khoản có thể mượn sách, ấn vào button duyệt đơn để đến B6 và B7
-+ B6: Cập nhật trạng thái cho user sang chờ lấy sách
-+ B7: Cập nhật trạng thái cho đối tượng DonMuonSach đang xử lí sang đã duyệt và chuyển đến B9
-+ B8: Thông báo tài khoản chưa trả sách nên không được mượn thêm và bấm từ chối đơn
-+ B9: Đóng kết nối cơ sở dữ liệu
++ B1: Nhập id của đơn mượn sách muốn trả
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Lấy ra đơn mượn sách theo id ở B1, nếu id của đơn mượn sách không tồn tại chuyển tới B9
++ B4: Kiểm tra xem ngày trả hiện tại có trễ so với hạn trả hay không, nếu có cập nhật tiền phạt cho đơn mượn sách
++ B5: Thay đổi trạng thái của đơn mượn sách thành đã trả sách
++ B6: Cập nhật lại thông tin đơn mượn sách xuống cơ sở dữ liệu\
++ B7: Thông báo trả sách thành công
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Thông báo không tìm thấy đơn mượn sách với id ở B1
 + B10: Kết thúc
 
 ## 3.5 Quản lý tham số
