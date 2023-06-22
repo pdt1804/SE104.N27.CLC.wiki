@@ -194,49 +194,6 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 7. USECASE Quản lý nhân viên
-
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/310642e3-e84a-44f4-9bde-b96eae0729f2)
-
-#### 7.1 Thêm
-| Mô tả | Cho phép người dùng thêm nhân viên và phân quyền cho nhân viên | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhân viên <br> 2. Người dùng chọn thêm mới đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 7.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng nhân viên | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhân viên <br> 2. Chọn  đối tượng cần xóa <br> 3. Hệ thống hiển thị hộp thoại xác nhận xóa. <br> 4. Chọn nút "xóa". <br> 5. Thông báo thành công khi xác nhận xóa.| 
-| Dòng sự kiện phụ | Nếu xác nhận không xóa thì quay lại dòng sự kiện 3. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo xóa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 7.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng nhân viên | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhân viên <br> 2. Chọn  đối tượng cần sửa <br> 3. Thay đổi thông tin đối tượng. <br> 4. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 5. Thông báo thành công khi xác nhận sửa.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo sửa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 7.4 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng nhân viên| 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhân viên <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Không có |
-| Điểm mở rộng | Không có |
 
 ### Kết luận:
 Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
