@@ -348,18 +348,18 @@
 + B4: Lưu D4 xuống bộ nhớ phụ.
 + B5: Đóng kết nối cơ sở dữ liệu.
 + B6: Kết thúc.
-### 3.6 Thu tiền phạt (nếu có)
+## 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/00687773-1f25-4cac-9f33-1c085ad4c689)
 #### 3.6.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b838d297-421b-4a56-b294-c189f557cb73)
-#### 3.6.2 Mô tả luồng dữ liệu
+### 3.6.2 Mô tả luồng dữ liệu
 + D1: Mã độc giả, số tiền thu
 + D2: Không có
 + D3: Thông tin độc giả (Họ tên, tổng nợ hiện tại)
 + D4: D1 + Họ tên độc giả + Tổng nợ còn lại
 + D5: D4
 + D6: Không có 
-#### 3.6.3 Thuật toán
+### 3.6.3 Thuật toán
 + B1: Nhận D1 từ người dùng
 + B2: Kết nối cơ sở dữ liệu
 + B3: Đọc D3 từ bộ nhớ phụ
@@ -370,18 +370,18 @@
 + B8: Đóng kết nối cơ sở dữ liệu
 + B9: Kết thúc
 
-### 3.7 Thống kê báo cáo
+## 3.7 Thống kê báo cáo
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/57cdcc3b-1864-42b9-9b24-42dea51a7d07)
-#### 3.7.1 Sơ đồ luồng dữ liệu:
+### 3.7.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/4f38e72f-f40f-4bfb-9f94-50b0659dfd58)
-#### 3.7.2 Mô tả luồng dữ liệu:
+### 3.7.2 Mô tả luồng dữ liệu:
 + D1: Chọn loại báo cáo và thời gian
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
-#### 3.7.3 Thuật toán
+### 3.7.3 Thuật toán
 + B1: Chọn loại báo cáo và thời gian thống kê báo cáo
 + B2: Mở kết nối cơ sở dữ liệu
 + B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
