@@ -48,7 +48,7 @@
 #### 3.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/904e4503-f1e5-4da6-91f4-8a656601b7d9)
 #### 3.1.1.2 Mô tả luồng dữ liệu:
-+ D1: Nhập thông tin tài khoản (các trường thuộc tính của table user)
++ D1: Nhập thông tin đôc giả (các trường thuộc tính của table user)
 + D2: Không có
 + D3: idDG
 + D4: D1
@@ -215,27 +215,78 @@
 
 ## 3.3 Quản lý người dùng
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/45c14d43-438c-4b55-baa3-6da412f116fe)
+### 3.3.1 Thêm người dùng
+#### 3.3.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/27d3b2ce-f9a2-49f3-b51e-6bc2acec3322)
+#### 3.3.1.2 Mô tả luồng dữ liệu
++ D1: Nhập thông tin người dùng (các trường thuộc tính của table ND)
++ D2: Không có
++ D3: idND
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+#### 3.3.1.3 Thuật toán
++ B1: Nhập thông tin người dùng (nhập đủ các trường thuộc tính) từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy dữ liệu idND của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem idND có trùng với idND của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
++ B5: Nếu không trùng thì lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
+
+### 3.3.2 Sửa thông tin người dùng
+#### 3.3.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0a4b45f3-942e-4018-aaa7-86f331cce849)
+#### 3.3.2.2 Mô tả luồng dữ liệu:
++ D1: idND + thông tin chỉnh sửa
++ D2: Không có
++ D3: idND
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+#### 3.3.2.3 Thuật toán
++ B1: Nhập idND muốn chỉnh sửa và chỉnh sửa thông tin tài khoản (nhập đủ các trường thuộc tính) từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem idND đã nhập có trùng với idUser của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
++ B5: Nếu trùng thì cập nhật lại thông tin và lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
+### 3.3.3. Xoá người dùng
+#### 3.3.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/f3d1a776-6070-4414-a9bd-667b66a1eb7e)
+#### 3.3.3.2 Mô tả luồng dữ liệu:
++ D1: idND 
++ D2: Không có
++ D3: idND 
++ D4: Xoá ND chứa idND 
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+#### 3.3.3.3 Thuật toán
++ B1: Nhập idND xoá từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy tất cả các dữ liệu trong table DGcủa tất cả các thanh ghi trong table
++ B4: Kiểm tra xem idND đã nhập có trùng với idND của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
++ B5: Nếu trùng thì xoá thanh ghi và lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
+### 3.3.4 Tìm kiếm người dùng
+#### 3.3.4.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/1dd48be3-8a12-4f5f-b1a3-247ff0287a79)
-### 3.3.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/pdt1804/CNPM/assets/92604333/a7479931-7bce-4d8a-8902-e65a1e3a85cd)
-### 3.3.2 Mô tả luồng dữ liệu:
-+ D1: Nhập thông tin sách cần tìm
+#### 3.3.4.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin ND cần tìm
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
-### 3.3.3 Thuật toán
-+ B1: Chọn loại thông tin cần tìm (Loại sách hay sách, tìm theo trường dữ liệu nào)
-+ B2: Nhập thông tin cần tìm
-+ B3: Mở kết nối cơ sở dữ liệu
-+ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
-+ B5: Trả về tất cả dữ liệu ở B4
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Kết thúc
+### 3.3.4.3 Thuật toán
++ B1: Nhập thông tin cần tìm
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B4: Trả về tất cả dữ liệu ở B4
++ B5: Đóng kết nối cơ sở dữ liệu
++ B6: Kết thúc
 
 ## 3.4 Quản lý mượn trả sách
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0cd65855-d001-4187-afcf-d82436bdab4d)
