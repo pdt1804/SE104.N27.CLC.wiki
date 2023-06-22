@@ -161,4 +161,12 @@
 |7|tienphat|Tiền phạt mà đọc giả phải đóng nếu không trả sách đúng hạn|
 |8|QDKTTienthu| Có áp dụng quy định kiểm tra tiền thu không quá số nợ hay không|
 
+## 3. Phân tích một số vấn đề của cơ sở dữ liệu có thể gây khó hiểu
+### 3.1 Các bảng "Tựa sách", "Cuốn sách", "Sách"
+- Bảng "Tựa sách" sẽ đại diện cho nhan đề của sách
+  + Ví dụ: Muôn kiếp nhân sinh
+- Bảng "Sách" là các Tựa sách đã được thêm + thời gian xuất bản + tập mấy (nếu có). Bảng "Sách" sẽ giải quyết vấn đề với một Tựa sách có nhiều tập, thời gian tái bản khác nhau.
+  + Ví dụ: Với tựa sách "Muôn kiếp nhân sinh" thời gian xuất bản có thể là 2022 hoặc 2023; tập 1 hoặc tập 2.
+- Bảng "Cuốn sách". Vấn đề đặt ra khi tạo bảng "Sách" là số lượng. Khi nhập "Sách" với số lượng 20 quyển. Cùng một tên tựa sách, tên sách sẽ có 20 bản ghi được lưu trong "Cuốn sách". Điều này sẽ giải quyết vấn đề khi cho Mượn cập nhật tình trạng cho mượn 1 quyển mà cả 20 quyển đều bị cập nhật tình trạng "đang mượn".
+
 
