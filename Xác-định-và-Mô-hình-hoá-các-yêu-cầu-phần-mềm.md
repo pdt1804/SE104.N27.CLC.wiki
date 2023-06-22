@@ -351,7 +351,7 @@
 ### 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/00687773-1f25-4cac-9f33-1c085ad4c689)
 #### 3.6.1 Sơ đồ luồng dữ liệu
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/edeb3525-d122-485c-b657-44f4cc61c76e)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b838d297-421b-4a56-b294-c189f557cb73)
 #### 3.6.2 Mô tả luồng dữ liệu
 + D1: Mã độc giả, số tiền thu
 + D2: Không có
@@ -375,14 +375,14 @@
 #### 3.7.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/4f38e72f-f40f-4bfb-9f94-50b0659dfd58)
 #### 3.7.2 Mô tả luồng dữ liệu:
-+ D1: Nhập tiêu chí để thống kê (chọn khoảng thời gian 1 ngày, 7 ngày, 1 tháng, từ lúc phần mềm hoạt động đến nay) và chọn tiêu chí (sách tồn kho, tất cả các đơn đã mượn sách, doanh thu, các quyển sách được thuê nhiều nhất)
++ D1: Chọn loại báo cáo và thời gian
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
 #### 3.7.3 Thuật toán
-+ B1: Nhập tiêu chí để thống kê (chọn khoảng thời gian 1 ngày, 7 ngày, 1 tháng, từ lúc phần mềm hoạt động đến nay) và chọn tiêu chí (sách tồn kho, tất cả các đơn đã mượn sách, doanh thu, các quyển sách được thuê nhiều nhất)
++ B1: Chọn loại báo cáo và thời gian thống kê báo cáo
 + B2: Mở kết nối cơ sở dữ liệu
 + B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
 + B4: Trả về tất cả dữ liệu ở B3
