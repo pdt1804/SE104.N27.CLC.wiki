@@ -281,31 +281,22 @@
 
 ## 3.5 Quản lý tham số
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/062509ce-da32-4f97-b1a1-6e16f7a75a28)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/68746bc3-6472-4dde-97dc-7d213867fb68)
 ### 3.5.1 Sơ đồ luồng dữ liệu
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/9ea94340-373b-456a-b14b-d2f5a0a58760)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/68746bc3-6472-4dde-97dc-7d213867fb68)
 #### 3.5.2 Mô tả luồng dữ liệu
-+ D1: Mã sách được trả, ngày trả sách.
++ D1: Tham sô cần chỉnh sửa.
 + D2: Không có.
-+ D3: Thông tin phiếu mượn mới nhất ứng với mã sách được trả và tổng nợ cũ của độc giả.
-+ D4: D1 + D3 + Số ngày trễ + Tiền phạt + Tổng nợ mới của độc giả.
++ D3: Danh sách tham số
++ D4: D1
 + D5: D4
 + D6: Không có
 #### 3.5.3 Thuật toán
 + B1: Nhận D1 từ người dùng.
 + B2: Kết nối cơ sở dữ liệu.
 + B3: Đọc D3 từ bộ nhớ phụ.
-+ B4: Tính số ngày trả trễ, tính số tiền phạt, tính tổng nợ mới của độc giả.
-+ B5: Lưu D4 xuống bộ nhớ phụ.
-+ B6: Xuất D5 ra máy in.
-+ B7: Đóng kết nối cơ sở dữ liệu.
-+ B8: Kết thúc.
--	D1: Mã độc giả, số tiền thu
--	D2: Không có
--	D3: Thông tin độc giả (Họ tên, tổng nợ hiện tại)
--	D4: D1 + Họ tên độc giả + Tổng nợ còn lại
--	D5: D4
--	D6: Không có 
++ B4: Lưu D4 xuống bộ nhớ phụ.
++ B5: Đóng kết nối cơ sở dữ liệu.
++ B6: Kết thúc.
 ### 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/00687773-1f25-4cac-9f33-1c085ad4c689)
 #### 3.6.1 Sơ đồ luồng dữ liệu
