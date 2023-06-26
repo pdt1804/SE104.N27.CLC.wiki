@@ -60,18 +60,19 @@
 
 # 3. Mô hình hóa các yêu cầu phần mềm 
 ## 3.1 Quản lý độc giả 
+### 3.1.1 Quản lý độc giả 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/3e5d1946-904c-40e6-a85c-eaf4d1b1b6ca)
-### 3.1.1. Thêm độc giả
-#### 3.1.1.1 Sơ đồ luồng dữ liệu:
+#### 3.1.1.1 Thêm độc giả
+##### 3.1.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/904e4503-f1e5-4da6-91f4-8a656601b7d9)
-#### 3.1.1.2 Mô tả luồng dữ liệu:
+##### 3.1.1.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin đôc giả (các trường thuộc tính của table user)
 + D2: Không có
 + D3: idDG
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.1.1.3 Thuật toán
+##### 3.1.1.1.3 Thuật toán
 + B1: Nhập thông tin độc giả (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu idDG của tất cả các thanh ghi trong table
@@ -80,17 +81,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.2. Sửa thông tin độc giả
-#### 3.1.2.1 Sơ đồ luồng dữ liệu:
+#### 3.1.1.2. Sửa thông tin độc giả
+##### 3.1.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/20276538-b252-45b1-828a-df5d8e311677)
-#### 3.1.2.2 Mô tả luồng dữ liệu:
+##### 3.1.1.2.2 Mô tả luồng dữ liệu:
 + D1: idDG + thông tin chỉnh sửa
 + D2: Không có
 + D3: idDG
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.1.2.3 Thuật toán
+##### 3.1.1.2.3 Thuật toán
 + B1: Nhập idDG muốn chỉnh sửa và chỉnh sửa thông tin tài khoản (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table DG của tất cả các thanh ghi trong table
@@ -99,17 +100,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.3. Xoá độc giả
-#### 3.1.3.1 Sơ đồ luồng dữ liệu:
+#### 3.1.1.3. Xoá độc giả
+##### 3.1.1.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/107a679b-bef1-47d7-836d-37144c07b87f)
-#### 3.1.3.2 Mô tả luồng dữ liệu:
+##### 3.1.1.3.2 Mô tả luồng dữ liệu:
 + D1: idDG 
 + D2: Không có
 + D3: idDG 
 + D4: Xoá DG chứa idDG 
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.1.3.3 Thuật toán
+##### 3.1.1.3.3 Thuật toán
 + B1: Nhập idDG xoá từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table DGcủa tất cả các thanh ghi trong table
@@ -118,36 +119,39 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.1.4. Lấy ra tất cả độc giả
-#### 3.1.4.1 Sơ đồ luồng dữ liệu:
+#### 3.1.1.4. Lấy ra tất cả độc giả
+##### 3.1.1.4.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/dd8889b6-bd8c-4c06-ad15-713c34952a62)
-#### 3.1.4.2 Mô tả luồng dữ liệu:
+##### 3.1.1.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
 + D3: idDG , tenDG, Sđt, địa chỉ, trạng thái,.... (Các trường dữ liệu trong table) 
 + D4: Không có
 + D5: Không có
 + D6: Xuất ra tất cả các thanh ghi ở D3
-#### 3.1.4.3 Thuật toán
+##### 3.1.1.4.3 Thuật toán
 + B1: Thiết lập kết nối với cơ sở dữ liệu
 + B2: Lấy tất cả các dữ liệu trong table DG của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
+### 3.1.2 Quản lý loại độc giả 
+
 ## 3.2 Quản lý sách
-![image](https://github.com/pdt1804/CNPM/assets/92604333/2ed45743-6477-4d96-ae94-549ef9532df8)
 ### 3.2.1 Quản lý sách
-#### 3.2.1.1 Thêm sách
-##### 3.2.1.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/2ed45743-6477-4d96-ae94-549ef9532df8)
+#### 3.2.1.1 Quản lý sách
+##### 3.2.1.1.1 Thêm sách
+###### 3.2.1.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
-##### 3.2.2.1.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách (các trường thuộc tính của table sách)
 + D2: Không có
 + D3: maSach
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-##### 3.2.1.1.3 Thuật toán
+###### 3.2.1.1.1.3 Thuật toán
 + B1: Nhập thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
@@ -156,17 +160,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-#### 3.2.1.2 Sửa thông tin sách
-##### 3.2.1.2.1 Sơ đồ luồng dữ liệu:
+##### 3.2.1.1.2 Sửa thông tin sách
+###### 3.2.1.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/d4d01c27-81c6-4583-aba9-e824b0547d8a)
-##### 3.2.1.2.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.2.2 Mô tả luồng dữ liệu:
 + D1: maSach + thông tin chỉnh sửa
 + D2: Không có
 + D3: maSach 
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-##### 3.2.1.2.3 Thuật toán
+###### 3.2.1.1.2.3 Thuật toán
 + B1: Nhập maSach muốn chỉnh sửa và chỉnh sửa thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table Sach của tất cả các thanh ghi trong table
@@ -175,17 +179,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-#### 3.2.1.3 Xoá sách
-##### 3.2.1.3.1 Sơ đồ luồng dữ liệu:
+##### 3.2.1.1.3 Xoá sách
+###### 3.2.1.1.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/fa6715db-e0e6-430e-8a1b-48f3741e432d)
-##### 3.2.1.3.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.3.2 Mô tả luồng dữ liệu:
 + D1: maSach
 + D2: Không có
 + D3: maSach
 + D4: Xoá Sach chứa maSach
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-##### 3.2.1.3.3 Thuật toán
+###### 3.2.1.1.3.3 Thuật toán
 + B1: Nhập maSach xoá từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table Sach của tất cả các thanh ghi trong table
@@ -194,33 +198,33 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-#### 3.2.1.4 Lấy ra tất cả sách đã có
-##### 3.2.1.4.1 Sơ đồ luồng dữ liệu:
+##### 3.2.1.1.4 Lấy ra tất cả sách đã có
+###### 3.2.1.1.4.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/735305e7-c13e-4a24-bbc8-cf3a939f08cf)
-##### 3.2.1.4.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.4.2 Mô tả luồng dữ liệu:
 + D1: Không có
 + D2: Không có
 + D3: maSach, tenSach, maLoaiSach,.... (Các trường dữ liệu trong table) 
 + D4: Không có
 + D5: Không có
 + D6: Xuất ra tất cả các thanh ghi ở D3
-##### 3.2.1.4.3 Thuật toán
+###### 3.2.1.1.4.3 Thuật toán
 + B1: Thiết lập kết nối với cơ sở dữ liệu
 + B2: Lấy tất cả các dữ liệu trong table Sach của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
-#### 3.2.1.5 Tìm kiếm sách
-##### 3.2.1.5.1 Sơ đồ luồng dữ liệu:
+##### 3.2.1.1.5 Tìm kiếm sách
+###### 3.2.1.1.5.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/a7479931-7bce-4d8a-8902-e65a1e3a85cd)
-### 3.2.1.5.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.5.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách cần tìm
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
-### 3.2.1.5.3 Thuật toán
+###### 3.2.1.1.5.3 Thuật toán
 + B1: Chọn loại thông tin cần tìm (Loại sách hay sách, tìm theo trường dữ liệu nào)
 + B2: Nhập thông tin cần tìm
 + B3: Mở kết nối cơ sở dữ liệu
