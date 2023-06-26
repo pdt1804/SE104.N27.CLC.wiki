@@ -21,13 +21,30 @@
 # 2. Danh sách các yêu cầu phần mềm
 ## 2.1 Yêu cầu nghiệp vụ
 - Quản lý độc giả
-- Quản lý sách (tiếp nhận sách mới, tình trạng của sách)
-- Cho mượn sách
-- Nhận trả sách
-- Lập báo cáo
-- Lập phiếu thu (nếu có)
+  + Quản lý loại độc giả
+  + Quản lý độc giả
+- Quản lý sách
+  + Quản lý tựa sách
+  + Quản lý sách
+  + Quản lý cuốn sách
+  + Quản lý tác giả
+  + Quản lý thể loại sách
+  + Quản lý phiếu nhập sách
+- Quản lý phiếu mượn trả
+  + Cho mượn sách
+  + Nhận trả sách
+  + Lập phiếu thu
+- Quản lý báo cáo 
+  + Báo cáo sách trả trễ
+  + Báo cáo sách mượn theo thể loại
 - Quản lý người dùng
-- Quản lý các quy định
+  + Quản lý người dùng
+  + Quản lý nhóm người dùng
+- Quản lý các quy định của thư viện
+- Một số yêu cầu khác
+  + Đăng nhập vào ứng dụng.
+  + Thực hiện đổi mật khẩu sau khi đăng nhập thành công
+  + Quên mật khẩu
 ## 2.2 Yêu cầu chất lượng
 ## 2.3 Yêu cầu hệ thống
 |STT|Nghiệp vụ|Quản lý|Thủ thư|
