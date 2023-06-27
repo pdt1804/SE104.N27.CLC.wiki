@@ -232,16 +232,16 @@
 #### 3.2.1.1 Quản lý sách
 ##### 3.2.1.1.1 Thêm sách
 ###### 3.2.1.1.1.1 Thêm sách mới
-####### 3.2.1.1.1.1.1 Sơ đồ luồng dữ liệu:
+###### 3.2.1.1.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
-####### 3.2.1.1.1.1.2 Mô tả luồng dữ liệu:
+###### 3.2.1.1.1.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách (các trường thuộc tính của table sách)
 + D2: Không có
 + D3: maSach
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-####### 3.2.1.1.1.1.3 Thuật toán
+###### 3.2.1.1.1.1.3 Thuật toán
 + B1: Nhập thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
@@ -250,10 +250,22 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 ###### 3.2.1.1.1.2 Thêm sách đã có
-####### 3.2.1.1.1.2.1 Sơ đồ luồng dữ liệu
-####### 3.2.1.1.1.2.2 Mô tả luồng dữ liệu
-####### 3.2.1.1.1.2.3 Thuật toán
-
+###### 3.2.1.1.1.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
+###### 3.2.1.1.1.2.2 Mô tả luồng dữ liệu
++ D1: Nhập số lượng sách thêm.
++ D2: Không có
++ D3: maSach
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+###### 3.2.1.1.1.2.3 Thuật toán
++ B1: Nhập số lượng sách thêm vào từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
++ B4: Lưu xuống database
++ B5: Đóng kết nối cơ sở dữ liệu
++ B6: Thông báo thêm thành công/thất bại và kết thúc
 ##### 3.2.1.1.2 Sửa thông tin sách
 ###### 3.2.1.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/d4d01c27-81c6-4583-aba9-e824b0547d8a)
@@ -328,43 +340,191 @@
 + B7: Kết thúc
 
 ### 3.2.2 Quản lý Tựa sách
+![image](https://github.com/pdt1804/CNPM/assets/92604333/2717d6d6-4efb-4305-b151-50d86fe6f377)
 #### 3.2.2.1 Thêm Tựa sách mới
+##### 3.2.2.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/6cfdf013-2c15-4034-8473-25156b2e7fe5)
+##### 3.2.1.1.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin Tựa sách
++ D2: Không có
++ D3: maTuaSach
++ D4: D1
++ D5: Không có
++ D6: Thông báo thành công hay không thành công
+##### 3.2.1.1.3 Thuật toán
++ B1: Nhập thông tin tựa sách 
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy dữ liệu maTuaSach của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem maTuaSach có trùng với maTuaSach của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
++ B5: Nếu không trùng thì lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
 #### 3.2.2.2 Chỉnh sửa Tựa sách
+##### 3.2.2.2.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/f9083ba4-fc1c-40b1-a812-4e454ee4ee2b)
+##### 3.2.2.2.2 Mô tả luồng dữ liệu:
++ D1: maTuaSach + thông tin chỉnh sửa
++ D2: Không có
++ D3: maTuaSach 
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+##### 3.2.2.2.3 Thuật toán
++ B1: Nhập maTuaSach muốn chỉnh sửa và chỉnh sửa thông tin tựa sách 
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy tất cả các dữ liệu trong table TuaSach của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem maTuaSach đã nhập có trùng với maTuaSach của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
++ B5: Nếu trùng thì cập nhật lại thông tin và lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
 #### 3.2.2.3 Xóa Tựa sách
+##### 3.2.2.3.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/f1f4a20e-0f29-417a-8588-f011f0189143)
+##### 3.2.2.3.2 Mô tả luồng dữ liệu:
++ D1: matuaSach
++ D2: Không có
++ D3: maTuaSach
++ D4: Xoá TuaSach chứa maTuaSach
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+##### 3.2.2.3.3 Thuật toán
++ B1: Nhập maTuaSach xoá từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy tất cả các dữ liệu trong table Sach của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem maTuaSach đã nhập có trùng với maTuaSach của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
++ B5: Nếu trùng thì xoá thanh ghi và lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
 #### 3.2.2.4 Tìm kiếm tựa sách
+##### 3.2.2.4.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/ea77c5b6-922e-49ed-9212-d81213239cc6)
+##### 3.2.2.4.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin tựa sách cần tìm
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+##### 3.2.2.4.3 Thuật toán
++ B1: Chọn loại thông tin cần tìm
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
+#### 3.2.2.5 Lấy ra tất cả Tựa sách
+##### 3.2.2.5.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/e1f209f0-3b8b-4b59-9501-f1e176d0a1e0)
+##### 3.2.2.5.2 Mô tả luồng dữ liệu:
++ D1: Không có
++ D2: Không có
++ D3: maTuaSach, tenTuaSach,.... (Các trường dữ liệu trong table) 
++ D4: Không có
++ D5: Không có
++ D6: Xuất ra tất cả các thanh ghi ở D3
+##### 3.2.2.5.3 Thuật toán
++ B1: Thiết lập kết nối với cơ sở dữ liệu
++ B2: Lấy tất cả các dữ liệu trong table TuaSach của tất cả các thanh ghi trong table
++ B3: Đóng kết nối cơ sở dữ liệu
++ B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
 ### 3.2.3 Quản lý Cuốn sách
 #### 3.2.3.1 Tìm kiếm Cuốn sách
+##### 3.2.3.1.1 Sơ đồ luồng dữ liệu 
+![image](https://github.com/pdt1804/CNPM/assets/92604333/26c4fed4-38d8-4841-95d9-d82ac8673651)
+##### 3.2.3.1.2 Mô tả luồng dữ liệu 
++ D1: Nhập thông tin Cuốn sách cần tìm
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+##### 3.2.3.1.3 Thuật toán 
++ B1: Chọn loại thông tin cần tìm
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 
 ### 3.2.4 Quản lý Tác giả sách
+![image](https://github.com/pdt1804/CNPM/assets/92604333/0aa048a0-8510-4341-8ebf-65dd37f4bd0a)
 #### 3.2.4.1 Thêm Tác giả
+##### 3.2.4.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/c7d67cba-9ca9-42d7-a1b7-829e66c1b2d4)
+##### 3.2.4.1.2 Mô tả luồng dữ liệu
+##### 3.2.4.1.3 Thuật toán
 #### 3.2.4.2 Chỉnh sửa thông tin tác giả
+##### 3.2.4.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/72984405-8dc2-4081-a3da-29454e7af30b)
+##### 3.2.4.2.2 Mô tả luồng dữ liệu
+##### 3.2.4.2.3 Thuật toán
 #### 3.2.4.3 Xóa tác giả
+##### 3.2.4.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/536bc61a-fdb1-4bc4-b2c9-bcac8babd90e)
+##### 3.2.4.3.2 Mô tả luồng dữ liệu
+##### 3.2.4.3.3 Thuật toán
 #### 3.2.4.4 Tìm kiếm tác giả
+##### 3.2.4.4.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/1c3e3a0e-4898-47cb-8f65-142712356cff)
+##### 3.2.4.4.2 Mô tả luồng dữ liệu
+##### 3.2.4.4.3 Thuật toán
+#### 3.2.4.5 Lấy ra tất cả tác giả
+##### 3.2.4.5.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b58c3d6e-e80c-4343-b766-125d026c38e2)
+##### 3.2.4.5.2 Mô tả luồng dữ liệu
+##### 3.2.4.5.3 Thuật toán
 
 ### 3.2.5 Quản lý Thể loại sách
 #### 3.2.5.1 Thêm Thể loại
+##### 3.2.5.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/9a8e0ead-ef6c-47a2-9c53-22b8b24980f3)
+##### 3.2.5.1.2 Mô tả luồng dữ liệu
+##### 3.2.5.1.3 Thuật toán
 #### 3.2.5.2 Chỉnh sửa Thể loại
+##### 3.2.5.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/27bcd387-5b70-4fb6-b690-84b040e6e202)
+##### 3.2.5.2.2 Mô tả luồng dữ liệu
+##### 3.2.5.2.3 Thuật toán
 #### 3.2.5.3 Xóa Thể loại
+##### 3.2.5.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/ea6f54b0-6953-44cf-a366-6a76161f0831)
+##### 3.2.5.3.2 Mô tả luồng dữ liệu
+##### 3.2.5.3.3 Thuật toán
 #### 3.2.5.4 Tìm kiếm thể loại
+##### 3.2.5.4.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/31cf6a14-8b9c-4885-aabc-f6f503caa724)
+##### 3.2.5.4.2 Mô tả luồng dữ liệu
+##### 3.2.5.4.3 Thuật toán
 
 ### 3.2.6 Quản lý Phiếu nhập
-#### 3.2.6.1 Thêm Phiếu nhập sách (đã nếu ở phần sách)
+#### 3.2.6.1 Thêm Phiếu nhập sách
+##### 3.2.6.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/ba0d3eb5-f761-446a-a903-b7e1261ad17d)
+##### 3.2.6.1.2 Mô tả luồng dữ liệu
+##### 3.2.6.1.3 Thuật toán
 #### 3.2.6.2 Tìm kiếm Phiếu nhập sách
+##### 3.2.6.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/6dfe1973-52ea-4824-9858-5c942143dce9)
+##### 3.2.6.2.2 Mô tả luồng dữ liệu
+##### 3.2.6.2.3 Thuật toán
 
 ## 3.3 Quản lý người dùng
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/45c14d43-438c-4b55-baa3-6da412f116fe)
-### 3.3.1 Thêm người dùng
-#### 3.3.1.1 Sơ đồ luồng dữ liệu
+### 3.3.1 Quản lý người dùng
+#### 3.3.1.1 Thêm người dùng
+##### 3.3.1.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/27d3b2ce-f9a2-49f3-b51e-6bc2acec3322)
-#### 3.3.1.2 Mô tả luồng dữ liệu
+##### 3.3.1.1.2 Mô tả luồng dữ liệu
 + D1: Nhập thông tin người dùng (các trường thuộc tính của table ND)
 + D2: Không có
 + D3: idND
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.3.1.3 Thuật toán
+##### 3.3.1.1.3 Thuật toán
 + B1: Nhập thông tin người dùng (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu idND của tất cả các thanh ghi trong table
@@ -373,17 +533,17 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
-### 3.3.2 Sửa thông tin người dùng
-#### 3.3.2.1 Sơ đồ luồng dữ liệu:
+#### 3.3.1.2 Sửa thông tin người dùng
+##### 3.3.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0a4b45f3-942e-4018-aaa7-86f331cce849)
-#### 3.3.2.2 Mô tả luồng dữ liệu:
+##### 3.3.1.2.2 Mô tả luồng dữ liệu:
 + D1: idND + thông tin chỉnh sửa
 + D2: Không có
 + D3: idND
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.3.2.3 Thuật toán
+##### 3.3.1.2.3 Thuật toán
 + B1: Nhập idND muốn chỉnh sửa và chỉnh sửa thông tin tài khoản (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
@@ -391,17 +551,17 @@
 + B5: Nếu trùng thì cập nhật lại thông tin và lưu xuống database
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
-### 3.3.3. Xoá người dùng
-#### 3.3.3.1 Sơ đồ luồng dữ liệu:
+#### 3.3.1.3. Xoá người dùng
+##### 3.3.1.3.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/f3d1a776-6070-4414-a9bd-667b66a1eb7e)
-#### 3.3.3.2 Mô tả luồng dữ liệu:
+##### 3.3.1.3.2 Mô tả luồng dữ liệu:
 + D1: idND 
 + D2: Không có
 + D3: idND 
 + D4: Xoá ND chứa idND 
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-#### 3.3.3.3 Thuật toán
+##### 3.3.1.3.3 Thuật toán
 + B1: Nhập idND xoá từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table DGcủa tất cả các thanh ghi trong table
@@ -409,24 +569,47 @@
 + B5: Nếu trùng thì xoá thanh ghi và lưu xuống database
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
-### 3.3.4 Tìm kiếm người dùng
-#### 3.3.4.1 Sơ đồ luồng dữ liệu
+#### 3.3.1.4 Tìm kiếm người dùng
+##### 3.3.1.4.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/1dd48be3-8a12-4f5f-b1a3-247ff0287a79)
-#### 3.3.4.2 Mô tả luồng dữ liệu:
+##### 3.3.1.4.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin ND cần tìm
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
-### 3.3.4.3 Thuật toán
+##### 3.3.1.4.3 Thuật toán
 + B1: Nhập thông tin cần tìm
 + B2: Mở kết nối cơ sở dữ liệu
 + B3: Lấy tất cả dữ liệu thoả thông tin đã nhập
 + B4: Trả về tất cả dữ liệu ở B4
 + B5: Đóng kết nối cơ sở dữ liệu
 + B6: Kết thúc
+### 3.3.2 Quản lý nhóm người dùng
+#### 3.3.2.1 Thêm nhóm người dùng
+##### 3.3.2.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/c77847f7-4f5e-4496-8943-68de01f84362)
 
+##### 3.3.2.1.2 Mô tả luồng dữ liệu
+##### 3.3.2.1.3 Thuật toán
+#### 3.3.2.2 Sửa nhóm người dùng
+##### 3.3.2.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/89514436-3d44-4014-909a-32d943fcd134)
+
+##### 3.3.2.2.2 Mô tả luồng dữ liệu
+##### 3.3.2.2.3 Thuật toán
+#### 3.3.2.3 Xóa nhóm người dùng
+##### 3.3.2.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b5ffbbfe-1757-4512-aa31-e383325c0b98)
+
+##### 3.3.2.3.2 Mô tả luồng dữ liệu
+##### 3.3.2.3.3 Thuật toán
+#### 3.3.2.4 Tìm kiếm nhóm người dùng
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b46ee1b2-a70d-447c-b19d-8cf53ad4a77c)
+##### 3.3.2.4.1 Sơ đồ luồng dữ liệu
+##### 3.3.2.4.2 Mô tả luồng dữ liệu
+##### 3.3.2.4.3 Thuật toán
 ## 3.4 Quản lý mượn trả sách
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0cd65855-d001-4187-afcf-d82436bdab4d)
 ### 3.4.1 Cho mượn sách
@@ -468,6 +651,10 @@
 + B9: Thông báo không tìm thấy đơn mượn sách với id ở B1
 + B10: Kết thúc
 ### 3.4.3 Tìm kiếm Phiếu mượn/trả sách
+#### 3.4.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/8a730aa9-3da1-4b19-817e-1167df3ac511)
+#### 3.4.3.2 Mô tả luồng dữ liệu
+#### 3.4.3.3 Thuật toán
 
 ## 3.5 Quản lý tham số (Các tham số đã được setup mặc định và chỉ thực hiện chức năng chỉnh sửa)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/062509ce-da32-4f97-b1a1-6e16f7a75a28)
@@ -512,6 +699,7 @@
 + B9: Kết thúc
 ### 3.6.2 Tìm kiếm phiếu thu
 #### 3.6.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/ca3c5122-0f97-4b51-8cea-6ca1ef98fa80)
 #### 3.6.2.2 Mô tả luồng dữ liệu
 #### 3.6.2.3 Thuật toán
 
@@ -519,7 +707,7 @@
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/57cdcc3b-1864-42b9-9b24-42dea51a7d07)
 ### 3.7.1 Tạo báo cáo
 #### 3.7.1.1 Sơ đồ luồng dữ liệu:
-![image](https://github.com/ErikPham18/CNPM/assets/128351905/4f38e72f-f40f-4bfb-9f94-50b0659dfd58)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/88fd2b33-2110-466e-afe5-349dcef717d2)
 #### 3.7.1.2 Mô tả luồng dữ liệu:
 + D1: Chọn loại báo cáo và thời gian
 + D2: Không có
@@ -536,10 +724,22 @@
 + B7: Kết thúc
 ### 3.7.2 Xóa báo cáo
 #### 3.7.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/24b1a97d-1ae9-480e-9b43-ba2c88b2760a)
 #### 3.7.2.2 Mô tả dữ liệu
 #### 3.7.2.3 Thuật toán
 
 ## 3.8 Các yêu cầu khác của phần mềm
 ### 3.8.1 Đăng nhập vào phần mềm
+#### 3.8.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/84c37a01-4711-48af-a036-ff68f4f3a6f1)
+
+#### 3.8.1.2 Mô tả luồng dữ liệu
+#### 3.8.1.3 Thuật toán
 ### 3.8.2 Đổi mật khẩu
+#### 3.8.2.1 Sơ đồ luồng dữ liệu
+#### 3.8.2.2 Mô tả luồng dữ liệu
+#### 3.8.2.3 Thuật toán
 ### 3.8.3 Quên mật khẩu
+#### 3.8.3.1 Sơ đồ luồng dữ liệu
+#### 3.8.3.2 Mô tả luồng dữ liệu
+#### 3.8.3.3 Thuật toán
