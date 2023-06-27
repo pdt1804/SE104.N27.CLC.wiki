@@ -134,9 +134,97 @@
 + B2: Lấy tất cả các dữ liệu trong table DG của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
+#### 3.1.1.5. Tìm kiếm độc giả
+##### 3.1.1.5.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/bce044c6-7922-4eb3-857d-d81005f01d83)
+##### 3.1.1.5.2 Mô tả luồng dữ liệu
++ D1: Nhập thông tin độc giả cần tìm
++ D2: Không có
++ D3: Các dữ liệu thoả D1
++ D4: Không có
++ D5: Không có
++ D6: D3
+##### 3.1.1.5.3 Thuật toán
++ B1: Chọn loại thông tin cần tìm 
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 
 ### 3.1.2 Quản lý loại độc giả 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/6aadb3a9-151c-42e8-8a17-8167fbf5b8b0)
+#### 3.1.2.1 Thêm loại độc giả
+##### 3.1.2.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/7c9ca8e3-3b0b-481b-834f-1c265820cdef)
+##### 3.1.2.1.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin loại đôc giả 
++ D2: Không có
++ D3: idLDG
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+##### 3.1.2.1.3 Thuật toán
++ B1: Nhập thông tin loại độc giả  từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy dữ liệu idLDG của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem idLDG có trùng với idDG của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
++ B5: Nếu không trùng thì lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
+
+#### 3.1.2.2. Sửa thông tin loại độc giả
+##### 3.1.2.2.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/755e90d5-b4a8-425b-9c5f-d3cc06fb41e2)
+##### 3.1.2.2.2 Mô tả luồng dữ liệu:
++ D1: idLDG + thông tin chỉnh sửa
++ D2: Không có
++ D3: idLDG
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+##### 3.1.2.2.3 Thuật toán
++ B1: Nhập thông tin loại độc giả muốn chỉnh sửa
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Cập nhật thông tin loại độc giả
++ B4: Đóng kết nối cơ sở dữ liệu
++ B5: Thông báo thêm thành công/thất bại và kết thúc
+
+#### 3.1.2.3. Xoá loại độc giả
+##### 3.1.2.3.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/4afc4931-553e-43c6-9b16-4d2c9a9dc323)
+##### 3.1.2.3.2 Mô tả luồng dữ liệu:
++ D1: idLDG 
++ D2: Không có
++ D3: idLDG 
++ D4: Xoá DG chứa idDG 
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+##### 3.1.2.3.3 Thuật toán
++ B1: Chọn loại độc giả cần xóa
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy tất cả các dữ liệu trong table LDG của tất cả các thanh ghi trong table độc giả
++ B4: Kiểm tra xem idLDG có trùng với idLDG trong bảng độc giả hay không, nếu trùng thì chuyển sang B6
++ B5: Nếu không trùng thì xoá thanh ghi và lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
+
+#### 3.1.2.4. Lấy ra tất cả loại độc giả
+##### 3.1.2.4.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/e9452d5b-4657-4e0c-87d6-51643fdeb1dc)
+##### 3.1.2.4.2 Mô tả luồng dữ liệu:
++ D1: Không có
++ D2: Không có
++ D3: Các trường dữ liệu trong bảng loại độc giả
++ D4: Không có
++ D5: Không có
++ D6: Xuất ra tất cả các thanh ghi ở D3
+##### 3.1.2.4.3 Thuật toán
++ B1: Thiết lập kết nối với cơ sở dữ liệu
++ B2: Lấy tất cả các dữ liệu trong table LDG của tất cả các thanh ghi trong table
++ B3: Đóng kết nối cơ sở dữ liệu
++ B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
 ## 3.2 Quản lý sách
 ### 3.2.1 Quản lý sách
