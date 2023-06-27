@@ -231,16 +231,17 @@
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/2ed45743-6477-4d96-ae94-549ef9532df8)
 #### 3.2.1.1 Quản lý sách
 ##### 3.2.1.1.1 Thêm sách
-###### 3.2.1.1.1.1 Sơ đồ luồng dữ liệu:
+###### 3.2.1.1.1.1 Thêm sách mới
+####### 3.2.1.1.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
-###### 3.2.1.1.1.2 Mô tả luồng dữ liệu:
+####### 3.2.1.1.1.1.2 Mô tả luồng dữ liệu:
 + D1: Nhập thông tin sách (các trường thuộc tính của table sách)
 + D2: Không có
 + D3: maSach
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
-###### 3.2.1.1.1.3 Thuật toán
+####### 3.2.1.1.1.1.3 Thuật toán
 + B1: Nhập thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
@@ -248,6 +249,10 @@
 + B5: Nếu không trùng thì lưu xuống database
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
+###### 3.2.1.1.1.2 Thêm sách đã có
+####### 3.2.1.1.1.2.1 Sơ đồ luồng dữ liệu
+####### 3.2.1.1.1.2.2 Mô tả luồng dữ liệu
+####### 3.2.1.1.1.2.3 Thuật toán
 
 ##### 3.2.1.1.2 Sửa thông tin sách
 ###### 3.2.1.1.2.1 Sơ đồ luồng dữ liệu:
@@ -322,6 +327,30 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
+### 3.2.2 Quản lý Tựa sách
+#### 3.2.2.1 Thêm Tựa sách mới
+#### 3.2.2.2 Chỉnh sửa Tựa sách
+#### 3.2.2.3 Xóa Tựa sách
+#### 3.2.2.4 Tìm kiếm tựa sách
+
+### 3.2.3 Quản lý Cuốn sách
+#### 3.2.3.1 Tìm kiếm Cuốn sách
+
+### 3.2.4 Quản lý Tác giả sách
+#### 3.2.4.1 Thêm Tác giả
+#### 3.2.4.2 Chỉnh sửa thông tin tác giả
+#### 3.2.4.3 Xóa tác giả
+#### 3.2.4.4 Tìm kiếm tác giả
+
+### 3.2.5 Quản lý Thể loại sách
+#### 3.2.5.1 Thêm Thể loại
+#### 3.2.5.2 Chỉnh sửa Thể loại
+#### 3.2.5.3 Xóa Thể loại
+#### 3.2.5.4 Tìm kiếm thể loại
+
+### 3.2.6 Quản lý Phiếu nhập
+#### 3.2.6.1 Thêm Phiếu nhập sách (đã nếu ở phần sách)
+#### 3.2.6.2 Tìm kiếm Phiếu nhập sách
 
 ## 3.3 Quản lý người dùng
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/45c14d43-438c-4b55-baa3-6da412f116fe)
@@ -438,8 +467,9 @@
 + B8: Đóng kết nối cơ sở dữ liệu
 + B9: Thông báo không tìm thấy đơn mượn sách với id ở B1
 + B10: Kết thúc
+### 3.4.3 Tìm kiếm Phiếu mượn/trả sách
 
-## 3.5 Quản lý tham số
+## 3.5 Quản lý tham số (Các tham số đã được setup mặc định và chỉ thực hiện chức năng chỉnh sửa)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/062509ce-da32-4f97-b1a1-6e16f7a75a28)
 ### 3.5.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/68746bc3-6472-4dde-97dc-7d213867fb68)
@@ -457,18 +487,20 @@
 + B4: Lưu D4 xuống bộ nhớ phụ.
 + B5: Đóng kết nối cơ sở dữ liệu.
 + B6: Kết thúc.
+
 ## 3.6 Thu tiền phạt (nếu có)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/00687773-1f25-4cac-9f33-1c085ad4c689)
-#### 3.6.1 Sơ đồ luồng dữ liệu
+### 3.6.1 Thêm phiếu thu
+#### 3.6.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b838d297-421b-4a56-b294-c189f557cb73)
-### 3.6.2 Mô tả luồng dữ liệu
+#### 3.6.1.2 Mô tả luồng dữ liệu
 + D1: Mã độc giả, số tiền thu
 + D2: Không có
 + D3: Thông tin độc giả (Họ tên, tổng nợ hiện tại)
 + D4: D1 + Họ tên độc giả + Tổng nợ còn lại
 + D5: D4
 + D6: Không có 
-### 3.6.3 Thuật toán
+#### 3.6.1.3 Thuật toán
 + B1: Nhận D1 từ người dùng
 + B2: Kết nối cơ sở dữ liệu
 + B3: Đọc D3 từ bộ nhớ phụ
@@ -478,22 +510,36 @@
 + B7: Xuất D5 ra máy in
 + B8: Đóng kết nối cơ sở dữ liệu
 + B9: Kết thúc
+### 3.6.2 Tìm kiếm phiếu thu
+#### 3.6.2.1 Sơ đồ luồng dữ liệu
+#### 3.6.2.2 Mô tả luồng dữ liệu
+#### 3.6.2.3 Thuật toán
 
 ## 3.7 Thống kê báo cáo
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/57cdcc3b-1864-42b9-9b24-42dea51a7d07)
-### 3.7.1 Sơ đồ luồng dữ liệu:
+### 3.7.1 Tạo báo cáo
+#### 3.7.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/ErikPham18/CNPM/assets/128351905/4f38e72f-f40f-4bfb-9f94-50b0659dfd58)
-### 3.7.2 Mô tả luồng dữ liệu:
+#### 3.7.1.2 Mô tả luồng dữ liệu:
 + D1: Chọn loại báo cáo và thời gian
 + D2: Không có
 + D3: Các dữ liệu thoả D1
 + D4: Không có
 + D5: Không có
 + D6: D3
-### 3.7.3 Thuật toán
+#### 3.7.1.3 Thuật toán
 + B1: Chọn loại báo cáo và thời gian thống kê báo cáo
 + B2: Mở kết nối cơ sở dữ liệu
 + B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
 + B4: Trả về tất cả dữ liệu ở B3
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
+### 3.7.2 Xóa báo cáo
+#### 3.7.2.1 Sơ đồ luồng dữ liệu
+#### 3.7.2.2 Mô tả dữ liệu
+#### 3.7.2.3 Thuật toán
+
+## 3.8 Các yêu cầu khác của phần mềm
+### 3.8.1 Đăng nhập vào phần mềm
+### 3.8.2 Đổi mật khẩu
+### 3.8.3 Quên mật khẩu
