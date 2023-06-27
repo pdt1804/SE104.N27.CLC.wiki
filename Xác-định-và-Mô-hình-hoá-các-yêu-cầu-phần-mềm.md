@@ -737,9 +737,11 @@
 #### 3.8.1.3 Thuật toán
 ### 3.8.2 Đổi mật khẩu
 #### 3.8.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/6bb3f570-2566-4abd-bff7-a8bf9c13b7a2)
 #### 3.8.2.2 Mô tả luồng dữ liệu
 #### 3.8.2.3 Thuật toán
 ### 3.8.3 Quên mật khẩu
 #### 3.8.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/1afcf69f-2167-4e64-90d6-4ac1ceec8558)
 #### 3.8.3.2 Mô tả luồng dữ liệu
 #### 3.8.3.3 Thuật toán
