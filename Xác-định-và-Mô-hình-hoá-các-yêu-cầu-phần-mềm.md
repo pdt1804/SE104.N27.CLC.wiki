@@ -136,6 +136,7 @@
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 
 ### 3.1.2 Quản lý loại độc giả 
+![image](https://github.com/pdt1804/CNPM/assets/92604333/6aadb3a9-151c-42e8-8a17-8167fbf5b8b0)
 
 ## 3.2 Quản lý sách
 ### 3.2.1 Quản lý sách
