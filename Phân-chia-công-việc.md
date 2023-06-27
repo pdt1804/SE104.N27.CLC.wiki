@@ -1,15 +1,16 @@
 Thiên:
 + Tổng quan
-+ Milestones hoàn thành công việc
++ Thực hiện các File trong BUS, GUI
 
 Sơn:
-+ Thiết kế hệ thống
++ Mô hình hoá cách xử lí các yêu cầu phần mềm
 + Thiết kế cơ sở dữ liệu
++ Thực hiện các File trong DTO, DAL
 
 Quân:
-+ Thiết kế giao diện cho App quản lý sách (dành cho nhân viên và chủ cửa hàng)
++ Thiết kế giao diện cho ứng dụng "Quản lý thư viện"
 
 Thông
 + Giới thiệu về Wiki
-+ Yêu cầu phần mềm
-+ Mô hình hoá cách xử lí các yêu cầu
++ 
+
