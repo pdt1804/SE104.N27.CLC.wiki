@@ -99,7 +99,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 #### 3.3 Sửa
 | Mô tả | Cho phép người dùng chỉnh sửa một đối tượng danh sách sách, thể loại, tác giả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi xác nhận sửa.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi xác nhận sửa.| 
 | Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
@@ -109,7 +109,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 #### 3.4 Tìm kiếm
 | Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng danh sách sách, thể loại, tác giả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
