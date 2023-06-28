@@ -115,7 +115,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 4. USECASE QUẢN LÝ MƯỢN SÁCH
+### 4. USECASE Quản lý mượn trả sách
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/094fc6a5-cc59-4acf-aba4-d1971f63bb8c)
 
 #### 4.1 Thêm
@@ -171,7 +171,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 6. USECASE Quản lý phạt tiền
+### 6. USECASE Quản lý phiếu thu
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/a7f57464-5355-490c-b55d-f1f4f42083a7)
 
 #### 6.1 Thêm
@@ -194,6 +194,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
+### 6. USECASE Quản lý quy định
 
 ### Kết luận:
 Từ việc phân tích nghiệp vụ, yêu cầu cũng như xét đến nền tảng sử dụng của phần mềm. Kiến trúc hệ thống phụ hợp cho phần mềm là **Kiến trúc ba lớp**.
