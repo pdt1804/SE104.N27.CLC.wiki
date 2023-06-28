@@ -149,7 +149,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 5. Quản lý trả sách
+### 5. USECASE Quản lý báo cáo
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/a1545f26-2174-422d-87f9-cb5af933746f)
 
 #### 5.1 Thêm
@@ -178,7 +178,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 #### 6.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu phạt| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý đọc giả <br> 2. Người dùng chọn chức năng thêm phiếu phạt<br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng chọn đọc giả và nhập đầy đủ thông tin bắt buộc và chọn các sách cần trả. <br> 5.	Hệ thông tính toán tiền phạt kỳ này và kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng thêm phiếu thu<br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng chọn đọc giả và nhập đầy đủ thông tin bắt buộc và chọn các sách cần trả. <br> 5.	Hệ thông tính toán tiền phạt kỳ này và kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
@@ -188,12 +188,13 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 #### 6.2 Tìm kiếm
 | Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu phạt theo tên đọc giả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý đọc giả. <br> 2. Người dùng chọn tab phiếu phạt <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu. <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
+
 
 ### 6. USECASE Quản lý quy định
 
