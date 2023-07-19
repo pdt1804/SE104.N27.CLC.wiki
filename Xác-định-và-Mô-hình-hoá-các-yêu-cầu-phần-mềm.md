@@ -222,7 +222,7 @@
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
 #### 3.1.2.5. Tìm kiếm loại độc giả
 ##### 3.1.2.5.1 Sơ đồ luồng dữ liệu
-![image](https://github.com/pdt1804/CNPM/assets/92604333/bce044c6-7922-4eb3-857d-d81005f01d83)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/3bda8b65-6f0f-4bb1-a3bb-5cc67f45f6f9)
 ##### 3.1.2.5.2 Mô tả luồng dữ liệu
 + D1: Nhập thông tin loại độc giả cần tìm
 + D2: Không có
