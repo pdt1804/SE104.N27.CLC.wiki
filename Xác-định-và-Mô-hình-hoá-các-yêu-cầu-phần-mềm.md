@@ -1,3 +1,5 @@
+## Thuật toán liên quan tới các phiếu nhập/thu/báo cáo có chức năng in
+
 # 1. Khảo sát hiện trạng 
 ## 1.1 Hiện trạng tổ chức 
 - Quản lý thư viện: Chịu trách nhiệm quản lý thư viện về mọi mặt.
