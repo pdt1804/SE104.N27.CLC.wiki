@@ -153,6 +153,10 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
+#### 3.1.1.5 Sơ đồ thuật toán tổng quát
+![image](https://github.com/pdt1804/CNPM/assets/92604333/682899cd-1cfc-425e-8285-732756ae6238)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/ee96569e-d32b-49f1-ae0b-1ba83105b640)
+
 ### 3.1.2 Quản lý loại độc giả 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/6aadb3a9-151c-42e8-8a17-8167fbf5b8b0)
 #### 3.1.2.1 Thêm loại độc giả
