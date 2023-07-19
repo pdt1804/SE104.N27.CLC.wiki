@@ -17,7 +17,7 @@
 - Cho mượn sách
 - Nhận trả sách
 - Lập báo cáo
-- Lập phiếu thu (nếu có)
+- Lập phiếu thu
 - Quản lý người dùng
 - Quản lý các quy định
 
@@ -25,4 +25,4 @@ Ngoài ra còn một số chức năng khác phát sinh dựa trên yêu cầu b
 
 - Đăng nhập vào tài khoản (tự phân loại được loại tài khoản)
 
-- Tính năng quên mật khẩu, đổi mật khẩu. **(Quên mật khẩu đang triển khai)**
+- Tính năng quên mật khẩu, đổi mật khẩu.
