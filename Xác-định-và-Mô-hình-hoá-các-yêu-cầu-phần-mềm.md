@@ -1,4 +1,5 @@
 ## Thuật toán liên quan tới các phiếu nhập/thu/báo cáo có chức năng in
+## Thay đổi các diagram liên quan tới in phiếu
 
 # 1. Khảo sát hiện trạng 
 ## 1.1 Hiện trạng tổ chức 
