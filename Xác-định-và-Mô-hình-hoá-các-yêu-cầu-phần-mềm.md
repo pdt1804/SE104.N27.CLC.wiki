@@ -412,8 +412,8 @@
 
 ### 3.2.3 Quản lý Cuốn sách
 ### Biểu mẫu và sơ đồ thuật toán
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b0589a5a-5d74-4e88-94dc-c2d5d43037b4)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/bdcf8636-3ceb-4c34-a5cd-8a2f3b8b777f)
-
 #### 3.2.3.1 Tìm kiếm Cuốn sách
 ##### 3.2.3.1.1 Sơ đồ luồng dữ liệu 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/26c4fed4-38d8-4841-95d9-d82ac8673651)
@@ -528,7 +528,7 @@
 
 ### 3.2.5 Quản lý Thể loại sách
 ### Biểu mẫu và sơ đồ thuật toán
-
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b9153ff9-402d-4cde-a62b-c558ad5c7c85)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/e8fffed4-41d7-49a9-89ca-1a88dfbeb1d0)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/d160c9db-ea46-43ea-ae9b-2d44fd963c0a)
 #### 3.2.5.1 Thêm Thể loại
@@ -605,7 +605,7 @@
 
 ### 3.2.6 Quản lý Phiếu nhập
 ### Biểu mẫu và sơ đồ thuật toán
-
+![image](https://github.com/pdt1804/CNPM/assets/92604333/4145cd56-e24c-4bd7-97d3-d3fa78d42453)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/dfcef090-9656-4237-abcc-bed07c90d67f)
 #### 3.2.6.1 Thêm Phiếu nhập sách (Một phần của chức năng thêm sách mới và thêm sách đã có; sau khi thêm sách => thêm phiếu nhập)
 ##### 3.2.6.1.1 Sơ đồ luồng dữ liệu
@@ -726,7 +726,7 @@
 + B6: Kết thúc
 ### 3.3.2 Quản lý nhóm người dùng
 ### Biểu mẫu và Sơ đồ thuật toán
-
+![image](https://github.com/pdt1804/CNPM/assets/92604333/04ac8109-f406-44f2-b5d0-1742c52f0adc)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/fb6f8ba9-4d5a-40ed-8e42-f0ab602ca9a9)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/c5c5bdfe-dd82-462b-8c46-b7113628864c)
 #### 3.3.2.1 Thêm nhóm người dùng
@@ -990,7 +990,7 @@
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu idND của tất cả các thanh ghi trong table
 + B4: Kiểm tra xem cặp (username, password) có trùng với cặp (username, password) của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
-+ B5: Nếu trùng thì đăng nhập vào tài khoản người dùng.
++ B5: Nếu trùng thì đăng nhập vào tài khoản người dùng và hiển thị màn hình trang chủ tương ứng vai trò người dùng.
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
 
@@ -1007,13 +1007,18 @@
 + D5: Không có
 + D6: thông báo thành công hay không thành công
 #### 3.8.2.3 Thuật toán
-+ B1: Nhập mật khẩu cũ muốn thay đổi và mật khẩu mới từ người dùng
++ B1: Nhập thông tin tài khoản (username, password)
 + B2: Thiết lập kết nối với cơ sở dữ liệu
-+ B3: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
-+ B4: Kiểm tra xem mật khẩu cũ đã nhập có trùng với mật khẩu cũ của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
-+ B5: Nếu trùng thì cập nhật lại thông tin và lưu xuống database
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Thông báo thêm thành công/thất bại và kết thúc
++ B3: Lấy dữ liệu idND của tất cả các thanh ghi trong table
++ B4: Kiểm tra xem cặp (username, password) có trùng với cặp (username, password) của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B11
++ B5: Nếu trùng thì đăng nhập vào tài khoản người dùng và hiển thị màn hình trang chủ tương ứng vai trò người dùng.
++ B6: Chọn tính năng đổi mật khẩu
++ B7: Nhập mật khẩu cũ muốn thay đổi và mật khẩu mới từ người dùng
++ B8: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
++ B9: Kiểm tra tính đúng đắn của dữ liệu và xem mật khẩu cũ đã nhập có trùng với mật khẩu cũ của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B11
++ B10: Nếu trùng thì (đúng) cập nhật lại thông tin và lưu xuống database
++ B11: Đóng kết nối cơ sở dữ liệu
++ B12: Thông báo thêm thành công/thất bại và kết thúc
 
 ### 3.8.3 Quên mật khẩu
 #### 3.8.3.1 Sơ đồ luồng dữ liệu và sơ đồ thuật toán
@@ -1028,13 +1033,15 @@
 + D5: Không có
 + D6: thông báo thành công hay không thành công
 #### 3.8.3.3 Thuật toán
-+ B1: Nhập username và gmail
-+ B2: Thiết lập kết nối với cơ sở dữ liệu
-+ B3: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
-+ B4: Kiểm tra xem cặp (username và gmail) đã nhập có trùng với cặp (username và gmail) của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B8
-+ B5: Nếu trùng thì gửi mã xác nhận đến gmail
-+ B6: Nhập mật khẩu mới cho tài khoản
-+ B7: Cập nhật lại thông tin vào cơ sở dữ liệu
-+ B8: Đóng kết nối cơ sở dữ liệu
-+ B9: Thông báo thêm thành công/thất bại và kết thúc
++ B1: Chọn tính năng quên mật khẩu
++ B2: Nhập username và gmail
++ B3: Thiết lập kết nối với cơ sở dữ liệu
++ B4: Lấy tất cả các dữ liệu trong table ND của tất cả các thanh ghi trong table
++ B5: Kiểm tra xem cặp (username và gmail) đã nhập có trùng với cặp (username và gmail) của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B10
++ B6: Nếu trùng thì gửi mã xác nhận đến gmail
++ B7: Nhập mật khẩu mới cho tài khoản
++ B8: Kiểm tra tính đúng đắn của dữ liệu vừa nhập nếu sai chuyển đến B10
++ B9: Nếu đúng cập nhật lại thông tin vào cơ sở dữ liệu
++ B10: Đóng kết nối cơ sở dữ liệu
++ B11: Thông báo thêm thành công/thất bại và kết thúc
 
