@@ -153,7 +153,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
-#### 3.1.1.5 Sơ đồ thuật toán tổng quát
+#### 3.1.1.5 Activity Diagram
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/682899cd-1cfc-425e-8285-732756ae6238)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/ee96569e-d32b-49f1-ae0b-1ba83105b640)
 
@@ -229,6 +229,10 @@
 + B2: Lấy tất cả các dữ liệu trong table LDG của tất cả các thanh ghi trong table
 + B3: Đóng kết nối cơ sở dữ liệu
 + B4: Xuất ra màn hình tất cả thanh ghi đã lấy trong B2
+
+#### 3.1.2.5 Activity Diagram
+![image](https://github.com/pdt1804/CNPM/assets/92604333/e4d94f8d-2f4a-47e7-95c5-774b668e7392)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/320ea880-7968-4ac7-bd1b-9ec0db5d1476)
 
 ## 3.2 Quản lý sách
 ### 3.2.1 Quản lý sách
