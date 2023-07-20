@@ -157,95 +157,47 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 ### 2.3.UC Home dành cho tài khoản Độc giả
 
 ![image](https://github.com/pdt1804/CNPM/assets/121101254/9d21d20e-7726-4b05-ab6b-b40ecc459a94)
-
 #### 2.2.1.Menu Bar
 ##### Các thành phần và Element của Menu Bar:
-    * Button Thông tin tài khoản: Hiển thị UC Thông tin tài khoản lên UC Home, hiển thị thông tin chi tiết về thông tin cá nhân của người dùng (Mã độc giả, loại độc giả, tên...), button cho phép đổi mật khẩu, datagridview hiển thị danh sách các sách đã mượn (lịch sử mượn)
-    * Button Tra cứu sách: Hiển thị UC Tra cứu sách, cho phép người dùng tra cứu sách/ list sách theo tên sách, thể loại và tình trạng
-
-## 3.User Control Dashboard
+   * Button Thông tin tài khoản: Hiển thị UC Thông tin tài khoản lên UC Home, hiển thị thông tin chi tiết về thông tin cá nhân của người dùng (Mã độc giả, loại độc giả, tên...), button cho phép đổi mật khẩu, datagridview hiển thị danh sách các sách đã mượn (lịch sử mượn)
+   * Button Tra cứu sách: Hiển thị UC Tra cứu sách, cho phép người dùng tra cứu sách/ list sách theo tên sách, thể loại và tình trạng
+## 3.User Control Tài khoản
 ### Tổng quan
-- Hiển thị các thông tin quản lý cơ bản và các thông kê dưới dạng biểu đồ cho doanh thu, lợi nhuận cho thuê sách theo thời gian có thể tùy chỉnh
-- Cung cấp cái nhìn tổng quan về việc kinh doanh sách hiện tại và quá khứ, số sách đang cho thuê, số sách trong kho, cách sách được đặt nhiều nhất trong khoảng thời gian tháng
-- Các dữ liệu hiển thị trên trang Dashboard chỉ đơn giản là các con số thống kê tổng thể cho các mục đang xét, không có thông tin chi tiết, các chi tiết liên quan đến các số liệu hiển thị trên Dashboard có thể được kiểm tra và tính toán trên các UC khác
-- Giao diện và chức năng trên UC Dashboard đối với tài khoản Admin và Nhân viên tương đối giống nhau, các hiển thị chỉ có ở tài khoản admin sẽ có chú thích khi liệt kê dưới đây
+- Hiển thị các thông tin cơ bản của người dùng đăng nhập hiện tại và các thông tin về quyền quản lý của người dùng
+- Cung cấp cái nhìn tổng quan về thông tin người dùng và phạm vi quản lý của người đăng nhập
+- Các dữ liệu hiển thị trên trang Tài khoản chỉ đơn giản là các thống kê tổng thể cho các mục đang xét, các chi tiết hiển thị trên UC Tài khoản có thể được kiểm tra và sửa đổi trên các UC khác (với các phân quyền đặc biệt của từng nhóm người dùng)
+- Giao diện và chức năng trên UC Tài khoản đối với tài khoản Admin và Nhân viên giống nhau
 ### Các chức năng cụ thể
-#### 1.Số đơn trong ngày
-- Hiển thị tổng các đơn đặt mượn sách trong một ngày cụ thể, có thể tùy chỉnh ngày và ngày hiển thị mặc định là ngày hiện tại trên lịch
+#### 1.Thông tin cơ bản người dùng
+- Hiển thị thông tin cơ bản cuả người dùng đang đăng nhập
+- Cụm hiển thị này bao gồm các Element:
+  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
+  * PictureBox hiển thị ảnh người dùng
+  * Label Tên người dùng
+  * Label Chức vụ của người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/1f103be1-1c0c-49d2-966d-2b6e2bd01423)
+
+#### 2.Chi tiết người dùng
+- Hiển thị thông tin chi tiết quan trọng của người dùng đang đăng nhập
 - Cụm hiển thị này bao gồm các Element:
   * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
   * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
-  * Label chú thích thông số đang hiển thị "Số đơn trong ngày"
-  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+  * Label chú thích thông số đang hiển thị "Chi tiết người dùng"; mã người dùng; ngày sinh; chức vụ; tên đăng nhập
+  * Label hiển thị thông tin: Mã người dùng; ngày sinh; chức vụ; tên đăng nhập
+  * Button đổi mật khẩu: chyuển người dùng đến giao diện đổi mật khẩu 
 
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/60821dc5-e079-4d61-be73-f2666526cc4a)
+![image](https://github.com/pdt1804/CNPM/assets/121101254/98c2d2b9-87aa-41d0-8b12-934af68d207d)
 
-#### 2.Tổng doanh thu
-- Hiển thị tổng doanh thu từ việc cho thuê sách trong một khoảng thời gian cụ thể, có thể tùy chỉnh thời gian, mặc định sẽ hiển thị tổng doanh thu trong ngày hiện tại, thông tin hiển thị chỉ là con số cụ thể, không có chi tiết doanh thu
+#### 3.Các quyền quản lý
+- Hiển thị thông tin phạm vi các quyền quản lý mà tài khoản này có thể quản lý
 - Cụm hiển thị này bao gồm các Element:
   * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
   * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
-  * Label chú thích thông số đang hiển thị "Tổng doanh thu"
-  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+  * Label chú thích thông số đang hiển thị "Các quyền quản lý"
+  * List view hiển thị danh sách các quyền mà tài khoản được phép quản lý
 
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/045f5793-b7b1-4e92-a148-f08161a731da)
-
-#### 3.Tổng số sách đang cho thuê
-- Hiển thị tổng số sách đang được cho thuê trong một khoảng thời gian cụ thể, có thể tùy chỉnh theo mong muốn, thời gian hiển thị mặc định là ngày hiện tại theo lịch, nội dung hiển thị chỉ gồm con số, không có thống kê chi tiết
-- Cụm hiển thị này bao gồm các Element:
-  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
-  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
-  * Label chú thích thông số đang hiển thị "Tổng số sach đang thuê"
-  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số đơn trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
-
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/c60d230d-2596-482b-a4a7-0c79734e279d)
-
-#### 4.Cụm chỉnh thời gian
-- Cho phép người dùng chỉnh thời gian thành các khoảng mong muốn để xem được các thông số thống kê trong dashboard
-- Việc chỉnh thời gian làm thay đổi toàn bộ thông số hiển thị trên Dashboard
-- Thời gian hiển thị mặc định luôn là ngày hiện tại trong lịch
-- Cụm điều chỉnh này bao gồm các Element:
-  * DateTimePicker StartDay: dùng để chọn ngày bắt đầu mong muốn điều chỉnh, các điều chỉnh đi kèm tháng và năm tương ứng
-  * Label StartDay: được đặt phía trên DateTimePicker StartDay để ẩn đi element này nhằm tạo tính thẩm mỹ và màu sắc cho giao diện, thông tin hiển thị trên label thay đổi theo thông tin thời gian được chọn bởi DateTimePicker bên dưới
-  * DateTimePicker EndDay: dùng để chọn ngày kết thúc mong muốn điều chỉnh, các điều chỉnh đi kèm tháng và năm tương ứng
-  * Label EndDay: được đặt phía trên DateTimePicker EndDay để ẩn đi element này nhằm tạo tính thẩm mỹ và màu sắc cho giao diện, thông tin hiển thị trên label thay đổi theo thông tin thời gian được chọn bởi DateTimePicker bên dưới
-
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/f3c52cf3-402f-490e-aa55-58f2b8a38983)
-
-  * Button Hôm nay: điều chỉnh thời gian trở về ngày hiện tại trong lịch khi click vào
-  * Button Tuần trước: điều chỉnh thời gian thành khoảng thời gian của một tuần trước tính từ ngày hiện tại
-  * Button Tháng trước: điều chỉnh thời gian thành khoảng thời gian của một tháng trước tính từ ngày hiện tại
-  * Button Tháng này: điều chỉnh thời gian thành khoảng thời gian của tháng này tính từ ngày hiện tại
-- Các button trên tự dộng điều chỉnh ngày tháng khi nhấn vào, nên 2 trường điều chỉnh StartDay và EndDay sẽ không xuất hiện khi nhấn vào các button này
-  * Button Tùy chỉnh: khi nhấn vào button này, 2 trường StartDay và EndDay và button OK sẽ xuất hiện,cho phép người dùng tùy ý điều chỉnh thời gian
-  * Button OK: xác nhận việc tùy chỉnh thời gian đã hoàn tất và thay đổi toàn bộ thông số Dashboard theo thời gian đã chỉnh
-
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/f6dba8f2-7d90-43fa-af37-f4de07ac65c1)
-
-#### 5.Biểu đồ doanh thu
-- Hiển thị trạng thái biến động của doanh thu trong đoạn thời gian (theo giờ trong ngày, theo ngày trong tuần/tháng/khoảng thời gian > 24h)
-- Có thể tùy chỉnh hiển thị biến động theo thời gian mong muốn, mặc định là theo giờ trong ngày hiện tại 
-- Element chức năng   
-  * Chart Area (biểu đồ miền) doanh thu với dạng mặt phẳng tọa độ 2 trục, trục dọc hiển thị doanh thu bằng tiền (VNĐ), trục ngang hiển thị mốc thời gian (giờ/ngày)
-#### 6.Cụm hiển thị thông tin thống kê
-- Hiển thị thông tin tổng quan về tổng số khách hàng, tổng đơn vị cung cấp sách, tổng số sách cửa hàng đang sở hữu
-- Thông tin hiển thị là con số tổng thể, không có báo cáo chi tiết
-- Element chức năng   
-  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
-  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị, gồm 3 picturebox cho 3 trường thông tin
-  * Label chú thích thông số đang hiển thị "Tổng số khách hàng"
-  * Label chú thích "Tổng đơn vị cung cấp sách"
-  * Label chú thích "Tổng số sách"
-  * Label hiển thị Tổng số khách hàng: label này lấy dữ liệu về tổng số khách hàng trong ngày cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
-  * Label hiển thị Tổng đơn vị cung cấp sách: label này lấy dữ liệu về đơn vị cung cấp sách tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
-  * Label hiển thị Tổng số sách: label này lấy dữ liệu về tổng số sách cửa hàng đang sở hữu tính đến hiện tại thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
-#### 7.Tổng số nhân viên (Admin)
-- Hiển thị tổng số nhân viên của cửa hàng
-- Cụm hiển thị này bao gồm các Element:
-  * Panel tổng bao bên ngoài toàn bộ cụm element để giới hạn phạm vi hiển thị và tạo tính thẩm mỹ
-  * PictureBox hiển thị ảnh minh họa cho nội dung đang hiển thị
-  * Label chú thích thông số đang hiển thị "Tổng số nhân viên"
-  * Label hiển thị số đơn: label này lấy dữ liệu về tổng số nhân viên cụ thể thông qua proceduce thống kê trong cơ sở dữ liệu và hiển thị nó lên giao diện
+![image](https://github.com/pdt1804/CNPM/assets/121101254/18657a97-e824-4811-bd10-b0b67aaf6392)
 
 ## 4.User Control Quản lý sách
 ### 4.1.Tổng quan
