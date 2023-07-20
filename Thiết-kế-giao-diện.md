@@ -201,89 +201,213 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ## 4.User Control Quản lý sách
 ### 4.1.Tổng quan
-- Hiển thị các danh mục các sách cửa hàng đang sở hữu, được phân theo 3 chế độ hiển thị: Sách - Thể loại - Tác giả
-- Có thể thực hiện việc tìm kiếm sách theo tên sách, mã sách, thể loại và tác giả
-- Có thể thêm, xóa, sửa tất cả thông tin chi tiết của sách
+- Hiển thị list các thông tin cơ bản của các đối tượng,khi ấn vào từng dòng thông tin, thông tin chi tiết về đối tượng đang xét sẽ hiển thị, được phân theo 6 chế độ: Tựa Sách - Sách - Cuốn Sách - Thể loại - Tác giả - Phiếu Nhập sách
+- Có thể thực hiện việc tìm kiếm một đối tượng bất kì theo tên, mã, và các bộ lọc 
+- Có thể thêm, xóa, sửa tất cả thông tin chi tiết của các đối tượng
 ### 4.2.Các chức năng cụ thể
-#### 4.2.1.List thông tin sách 
-- List thông tin sách hiển thị tất cả các sách mà cửa hàng sở hữu dưới dạng hình ảnh bìa sách và tên sách cùng tên tác giả
-- Các thông tin chi tiết như mã sách, thể loại, tình trạng sách, tình trạng thuê sẽ xuất hiện ở UC Chi tiết sách khi người dùng click vào một bìa sách bất kỳ
-##### 1.1.UC Chi tiết sách
-  + Cung cấp thông tin chi tiết của một cuốn sách bất kì
-  + Xuất hiện khi người dùng ấn vào ảnh bìa sách trên List thông tin sách
+#### 4.2.1.Giao diện thông tin Tựa sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/206a2a12-fc10-4b90-a7b4-a7349dc7087e)
+
+- List thông tin tựa sách hiển thị tất cả các tựa sách mà cửa hàng sở hữu dưới dạng các dòng thông tin, thông tin cơ bản trên mỗi dòng trong list gồm:
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/2def4f44-3af0-4342-9880-16bf41678bf9)
+
+  + Mã tựa sách
+  + Tên tựa sách 
+  + Thể loại
+  + Tác giả
+  + Button Sửa thông tin tựa sách: hiển thị form sửa thông tin tựa sách khi click vào, form này dùng để sửa thông tin của tựa sách 
+![edit_icon](https://github.com/pdt1804/CNPM/assets/121101254/d8af7619-c048-4d3b-afc8-18b9c6bdf69d)
+
+  + Button Xóa thông tin tựa sách: xóa thông tin tựa sách hiện tại khỏi cơ sở dữ liệu khi click vào và cập nhật lại List thông tin tựa sách sau khi xóa 
+![delete](https://github.com/pdt1804/CNPM/assets/121101254/780f07d1-5738-49d0-9879-b04afaed143d)
+
+- Các thông tin chi tiết khác sẽ xuất hiện ở UC Thông tin tựa sách khi người dùng click vào một hàng bất kỳ
+
+##### 1.1.Form Thông tin tựa sách
+  + Cung cấp thông tin chi tiết của một tựa sách bất kì
+  + Xuất hiện khi người dùng ấn vào một hàng bất kì trên List thông tin sách
 - Các trường thông tin hiển thị và element 
 ###### Các trường hiển thị thông tin
 - Là tập hợp các element: 
-  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
   + Label chú thích tên trường thông tin đang hiển thị
-  + Label hiển thị thông tin (tên, mã sách...)
+  + Label hiển thị thông tin (tên, mã tựa sách, thể loại, danh sách tác giả)
 ###### Thông tin chi tiết
-  * Tên sách: hiển thị tên của sách được chọn trong list sách
-  * Mã sách: hiển thị thông tin mã sách, mã sách dùng để phân biệt các cuốn sách với nhau, mỗi sách có 1 mã khác nhau
+  * Tên tựa sách: hiển thị tên của sách được chọn trong list sách
+  * Mã tựa sách: hiển thị thông tin mã sách, mã sách dùng để phân biệt các cuốn sách với nhau, mỗi sách có 1 mã khác nhau
   * Thể loại: hiển thị thể loại mà sách thuộc về, mỗi sách có thể có 1 hoặc nhiều thể loại
-  * Tác giả: hiển thị tên tác giả/các tác giả đã viết ra sách
-  * Giá cho thuê: hiển thị giá cho thuê của sách
-  * Tình trạng cho thuê: hiển thị tình trạng sách đang cho thuê hay không
-  * PictureBox Ảnh bìa sách: hiển thị ảnh bìa của sách, được chọn từ thư mục trên máy
-  * Button xóa sách: xóa sách đang hiển thị khỏi cơ sở dữ liệu và thoát khỏi UC Thông tin chi tiết
+  * Nhóm Tác giả: hiển thị tên tác giả/các tác giả đã viết ra sách
+  * Button Sửa thông tin: mở form sửa thông tin tựa sách khi click vào, cho phép sửa thông tin của tựa sách
+  * Datagridview thông tin các sách: hiển thị thông tin các sách thuộc về tựa sách này, mỗi dòng bao gồm thông tin: mã sách, số lượng, còn lại, đơn giá, năm xuất bản, nhà xuất bản
 
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/581e17d7-6c50-4946-9f0c-7fb89a6561aa)
+![image](https://github.com/pdt1804/CNPM/assets/121101254/393966e7-3b5d-4951-82bd-990f55cb087a)
 
-##### 1.2.Panel hiển thị list sách
-- Hiển thị danh sách các sách cửa hàng đang có dạng ảnh bìa và tên sách, tác giả
-- Mỗi hàng hiển thị 5 bìa sách và có thể cuộn để theo dõi
-###### UC Sách:
- + Dùng để hiển thị bìa sách lên Panel hiển thị list sách
- + Bao gồm các element:
-   * PictureBox bìa sách: hiển thị ảnh bìa của sách lên giao diện, dạng hình chữ nhật đứng
-   * Label tên sách: hiển thị tên của sách
-   * Label Tác giả: hiển thị tên các tác giả viết sách
-##### 1.3.Chức năng thêm sách
-- Dùng để thêm 1 cuốn sách mới vào hệ thống 
-- Khi ấn vào button Thêm sách, UC Thêm sách sẽ xuất hiện cho phép thực hiện việc thêm các thông tin sách
-###### UC Thêm sách
-- Cho phép thực hiện việc thêm sách vào hệ thống 
-- Các trường thông tin sách cần nhập là các label chú thích tên trường và textbox để nhập thông tin, bao gồm:
-  * Mã sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi
-  * Tên sách: nhập tên sách
-  * Tác giả: tên các tác giả viết ra sách
+##### 1.2.Chức năng thêm tựa sách
+- Dùng để thêm 1 tựa sách mới vào hệ thống 
+- Khi ấn vào button Thêm tựa sách,Form Thêm tựa sách sẽ xuất hiện cho phép thực hiện việc thêm các thông tin tựa sách
+###### Form Thêm tựa sách
+- Cho phép thực hiện việc thêm tựa sách mới vào hệ thống 
+- Các trường thông tin tựa sách cần nhập là các label chú thích tên trường và textbox để nhập thông tin, bao gồm:
+  * Mã tựa sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi
+  * Tên tựa sách: nhập tên sách
   * Thể loại sách
-  * Ngày nhập: ngày nhập sách về cửa hàng
-  * Giá cho thuê: giá cho thuê sách (VNĐ) 
+  * Danh sách Tác giả: tên các tác giả viết ra sách, là 1 list gồm nhiều tác giả, được thêm vào bằng việc chọn tác giả được đề xuất trong combo box bên dưới [Combo box danh sách tác giả và button Thêm tác giả]
 - Các element chức năng:
-  * Button Ok: hoàn tất việc thêm sách và đóng UC
-  * Button Hủy: hủy việc thêm sách và đóng UC
-  
-#### 4.2.2.List thể loại sách
-- List thể loại sách hiển thị tất cả các thể loại của các sách mà cửa hàng sở hữu 
+  * Button Thêm: hoàn tất việc thêm sách và đóng UC
+  * Combo box Danh sách tác giả: hiển thị danh sách các tác giả tồn tại trong hệ thống
+  * Button Thêm tác giả: thêm tác giả vừa chọn từ combobox vào list các tác giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/ac1abfba-f105-45f9-9257-17ebd82b0f27)
+
+#### 4.2.2.Giao diện thông tin thể loại sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a72da017-e3a1-4809-9a6f-d865045b1358)
+
+- Hiển thị tất cả các thể loại của các sách mà cửa hàng sở hữu 
 - Các sách có thể có nhiều thể loại và 2 thể loại khác nhau có thể có chung một sách
 ##### DatagridView hiển thị thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/6baee94c-31db-458f-8ba4-c8194b776552)
+
 ###### Chức năng
 - Hiển thị thông tin thể loại sách dưới dạng danh sách các hàng, các thông tin về thể loại bao gồm:
   + Mã thể loại: dùng phân biệt các thể loại với nhau, mỗi thể loại có 1 mã khác nhau
   + Tên thể loại sách: có nhiều thể loại sách khác nhau theo nhiều lĩnh vực và mục đích sử dụng (kinh tế, khoa học, tiểu thuyết, truyện tranh...)
   + Số lượng sách: số sách thuộc về thể loại đó
-  + Button chỉnh sửa (Edit): hiển thị UC Chi tiết thể loại, cho phép người dùng sửa thông tin thể loại sách
-###### UC Chi tiết thể loại
+  + Button Xóa (DEL):cho phép người dùng xóa thông tin thể loại sách đang chọn
+- Khi nhấn vào một hàng bất kỳ trên list, Form chi tiết thể loại sẽ xuất hiện, cho phép cập nhật các thông tin thể loại sách
+###### Form Chi tiết thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/c606bc81-95f5-417c-8926-c18f5fb90e9c)
+
 - Hiển thị thông tin chi tiết thể loại sách và cho phép người dùng chỉnh sửa các thông tin thể loại
 - Bao gồm các trường:
   * Mã thể loại: mã thể loại là trường được tạo tự động bởi hệ thống, không thể tự chỉnh sửa
   * Tên thể loại: cho phép đọc và chỉnh sửa tên thể loại trên textbox
-  * Số lượng sách: hiển thị số lượng sách thuộc thể loại đang chọn, số lượng được tính toán tự động bởi ứng dụng khi một cuốn sách mới được thêm vào, không thể chỉnh sửa
-  * Button Ok: hoàn tất việc chỉnh sửa thể loại sách và đóng UC
-  * Button Hủy: hủy việc chỉnh sửa tên thể loại và đóng UC
+  (* Số lượng sách: hiển thị số lượng sách thuộc thể loại đang chọn, số lượng được tính toán tự động bởi ứng dụng khi một cuốn sách mới được thêm vào, không thể chỉnh sửa)
+  * Button Cập nhật: hoàn tất việc chỉnh sửa thể loại sách và đóng UC
+  * Button Close: hủy việc chỉnh sửa tên thể loại và đóng UC
 ##### Chức năng thêm thể loại
 - Cho phép thêm các thể loại mới
-- khi nhấn vào button thêm thể loại, UC Thêm thể loại sẽ xuất hiện
-###### UC Thêm thể loại
+- khi nhấn vào button thêm thể loại, Form Thêm thể loại sẽ xuất hiện
+###### Form Thêm thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/fe609b85-16e6-490b-a6d2-a1ca595f198d)
+
 - Các trường thông tin cần nhập là nhóm label mô tả tên trường thông tin và textbox nhập thông tin, bao gồm:
-  * Mã thể loại sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi
+  (* Mã thể loại sách: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi)
   * Tên thể loại: cho phép nhập tên thể loại
-  * Mô tả: mô tả về thể loại đang thêm (nếu có)
 - Element chức năng:
-  * Button Ok: hoàn tất việc thêm thể loại sách và đóng UC
-  * Button Hủy: hủy việc thêm thể loại và đóng UC
-#### 4.2.3.Thanh tìm kiếm
+  * Button Thêm: hoàn tất việc thêm thể loại sách và đóng UC
+  * Button Close: hủy việc thêm thể loại và đóng UC
+
+#### 4.2.3.Giao diện thông tin Sách
+- List thông tin sách hiển thị tất cả các sách mà cửa hàng sở hữu dưới dạng các dòng thông tin, thông tin cơ bản trên mỗi dòng trong list gồm:
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/dd2975fd-f82d-402d-81fb-cbb66e12bf0f)
+
+  + Mã sách
+  + Mã tựa sách 
+  + Tựa sách
+  + Năm xuất bản
+  + Nhà xuất bản
+  + Số lượng (Tổng số cuốn sách mà mã sách này bao hàm)
+  + Còn lại (Số cuốn sách mang mã sách này còn lại trong kho)
+- Các thông tin chi tiết khác sẽ xuất hiện ở UC Thông tin sách khi người dùng click vào một hàng bất kỳ
+##### 1.1.Chức năng nhập sách
+- Dùng để nhập sách mới vào hệ thống 
+- Khi ấn vào button Nhập sách đã có,Form Phiếu nhập sách sẽ xuất hiện cho phép thực hiện việc Nhập bổ sung một số lượng sách đã có vào kho
+- Khi ấn vào button Nhập sách mới,Form Phiếu nhập sách sẽ xuất hiện cho phép thực hiện việc Nhập một số lượng sách mới vào kho
+###### Form Phiếu nhập sách mới
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/08607dec-692a-4d24-a1e0-c626e539273d)
+
+- Cho phép thực hiện việc Nhập một số lượng sách mới vào kho
+- Các trường thông tin về sách cần nhập là các label chú thích tên trường và textbox để nhập thông tin, bao gồm:
++ Thông tin sách 
+  * Mã tựa sách: được tạo tự động bởi hệ thống, không thể chỉnh sửa hay thay đổi
+  * Tên tựa sách: tên tựa sách được tạo trong form nhập tựa sách nên chỉ hiển thị trường tên trong form này, không thể chỉnh sửa
+  * Năm xuất bản của sách
+  * Nhà xuất bản
+  * Đơn giá sách (VNĐ)
++ Thông tin nhập 
+  * Số lượng nhập 
+  * Tổng thành tiền (VNĐ)
+- Các element chức năng:
+  * Button Thêm: hoàn tất việc thêm Sách và ghi nhận xuống datagridview bên dưới
+  * DataGridView hiển thị thông tin sách vừa mới thêm ở trên
+  * Button Lưu: Lưu phiếu nhập sách này vào hệ thống 
+
+###### Form Phiếu nhập sách đã có
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/abbaa2b2-e995-4b8a-ac90-f8ef8ed57d4d)
+
+- Cho phép thực hiện việc Nhập một số lượng sách đã có (nhập thêm các cuốn sách có chung mã sách đã lưu) vào kho
+- Các trường thông tin về sách cần nhập là các label chú thích tên trường và textbox để nhập thông tin, bao gồm:
+
++ Thông tin nhập 
+  * Số lượng nhập 
+  * Tổng thành tiền (VNĐ)
+- Các element chức năng:
+  * Button Thêm: hoàn tất việc thêm Sách và ghi nhận xuống datagridview bên trên
+  * DataGridView hiển thị thông tin sách vừa mới thêm ở dưới
+  * Button Lưu: Lưu phiếu nhập sách này vào hệ thống 
+  * Combo box mã sách nhập: hiển thị danh sách các mã sách đang có trong hệ thống, người dùng chọn mã sách đang có, chọn số lượng và bấm thêm
+
+#### 4.2.4.Giao diện thông tin Cuốn Sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/8925d49a-03af-41da-97b6-fa2bde006c1c)
+
+- List thông tin Cuốn sách hiển thị tất cả các cuốn sách thuộc 1 mã sách bất kì, thông tin cơ bản trên mỗi dòng trong list gồm:
+  + Mã Cuốn sách
+  + Mã sách
+  + Tựa sách 
+  + Tình trạng cuốn sách
+
+#### 4.2.5.Giao diện thông tin Tác giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/03332c7d-8763-4b5f-8c02-a95c3e336ad7)
+
+- Hiển thị tất cả các tác giả của các sách mà cửa hàng sở hữu 
+- Các sách có thể có nhiều tác giả và 2 tác giả khác nhau có thể đồng sáng tác một sách
+##### DatagridView hiển thị thông tin tác giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/4461b7d2-4849-4e3b-bdcf-0e8d361ea06a)
+
+###### Chức năng
+- Hiển thị thông tin tác giả sách dưới dạng danh sách các hàng, các thông tin về tác giả bao gồm:
+  + Mã tác giả: dùng phân biệt các tác giả với nhau, mỗi tác giả có 1 mã khác nhau
+  + Tên tác giả
+  + Button Xóa (DEL):cho phép người dùng xóa thông tin tác giả đang chọn
+- Khi nhấn vào một hàng bất kỳ trên list, Form Sửa Thông tin tác giả sẽ xuất hiện, cho phép cập nhật các thông tin tác giả
+
+###### Form sửa thông tin tác giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/ab792303-f2cf-43a2-b65c-34e252e61fe6)
+
+
+- Hiển thị thông tin tác giả và cho phép người dùng chỉnh sửa tên tác giả
+- Bao gồm các trường:
+  * Mã tác giả: là trường được tạo tự động bởi hệ thống, không thể tự chỉnh sửa
+  * Tên tác giả: cho phép đọc và chỉnh sửa tên tác giả trên textbox
+  * Button Cập nhật: hoàn tất việc chỉnh sửa thể loại sách và đóng UC
+  * Button Close: hủy việc chỉnh sửa tên thể loại và đóng UC
+##### Chức năng thêm tác giả
+- Cho phép thêm tác giả mới vào hệ thống
+- khi nhấn vào button thêm tác giả, Form Thêm tác giả sẽ xuất hiện
+###### Form Thêm tác giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/8e47ad69-170c-45ae-aa86-cf0590ad3f64)
+
+- Các trường thông tin cần nhập là nhóm label mô tả tên trường thông tin và textbox nhập thông tin, bao gồm:
+  (* Mã tác giả: được tạo tự động bởi hệ thống khi UC này xuất hiện, không thể chỉnh sửa hay thay đổi)
+  * Tên tác giả: cho phép nhập tên tác giả mới
+- Element chức năng:
+  * Button Thêm: hoàn tất việc thêm tác giả sách và đóng form
+  * Button Close: hủy việc thêm và đóng form
+
+#### 4.2.7.Thanh tìm kiếm
 - cho phép tìm sách cụ thể theo tên, mã sách hoặc thể loại
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách hoặc thể loại cần tìm vào trường này để thực hiện tìm kiếm
