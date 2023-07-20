@@ -317,8 +317,8 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 - Các thông tin chi tiết khác sẽ xuất hiện ở UC Thông tin sách khi người dùng click vào một hàng bất kỳ
 ##### 1.1.Chức năng nhập sách
 - Dùng để nhập sách mới vào hệ thống 
-- Khi ấn vào button Nhập sách đã có,Form Phiếu nhập sách sẽ xuất hiện cho phép thực hiện việc Nhập bổ sung một số lượng sách đã có vào kho
-- Khi ấn vào button Nhập sách mới,Form Phiếu nhập sách sẽ xuất hiện cho phép thực hiện việc Nhập một số lượng sách mới vào kho
+- Khi ấn vào button Nhập sách đã có,Form Phiếu nhập sách (đã có) sẽ xuất hiện cho phép thực hiện việc Nhập bổ sung một số lượng sách đã có vào kho
+- Khi ấn vào button Nhập sách mới,Form Phiếu nhập sách (mới) sẽ xuất hiện cho phép thực hiện việc Nhập một số lượng sách mới vào kho
 ###### Form Phiếu nhập sách mới
 
 ![image](https://github.com/pdt1804/CNPM/assets/121101254/08607dec-692a-4d24-a1e0-c626e539273d)
@@ -407,11 +407,44 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Button Thêm: hoàn tất việc thêm tác giả sách và đóng form
   * Button Close: hủy việc thêm và đóng form
 
+#### 4.2.6.Giao diện thông tin Phiếu nhập sách 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/dcdce738-a996-4dd3-bef1-a63de9ed1b91)
+
+- Hiển thị thông tin các phiếu nhập hàng sách mà cửa hàng đã lập 
+##### DatagridView hiển thị thông tin phiếu nhập sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/cdad15eb-9359-4dab-9fae-ec4f908bee7f)
+
+###### Chức năng
+- Hiển thị thông tin phiếu nhập sách dưới dạng danh sách các hàng, các thông tin về phiếu nhập sách bao gồm:
+  + Số phiếu: dùng phân biệt các phiếu nhập với nhau, mỗi phiếu nhập sách có 1 mã khác nhau
+  + Tổng tiền nhập trên phiếu
+  + Ngày nhập sách
+  + Button Xóa (DEL):cho phép người dùng xóa thông tin thể loại đang chọn
+
 #### 4.2.7.Thanh tìm kiếm
-- cho phép tìm sách cụ thể theo tên, mã sách hoặc thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a34cf61a-35c9-493a-a1e0-879452bf59b8)
+
+- Cho phép tìm 1 đối tượng cụ thể (tựa sách, sách, thể loại, phiếu nhập...) cụ thể theo tên hoặc mã của đối tượng trên giao diện đang xét
 - Các trường và Element bao gồm:
-  * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách hoặc thể loại cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
+  * Textbox nhập mã/tên đối tượng cần tìm: nhập mã hoặc tên đối tượng hoặc thể loại cần tìm vào trường này để thực hiện tìm kiếm
+  * Button tìm kiếm: xác nhận nhập xong và bắt đầu tìm kiếm trong List các đối tượng bên dưới, nếu đúng tên hoặc có đối tượng trong hệ thống, List bên dưới sẽ chỉ hiển thị duy nhất các đối tượng mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có đối tượng đang tìm/mã sai, button này có thể có hoặc không tùy vào giao diện cụ thể, nếu không có nút này, hệ thống sẽ tự động tìm kiếm dựa trên thông tin nhập vào textbox tìm kiếm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/f09dffbc-d4df-4bc6-832e-477c4790c533)
+
+#### 4.2.8.Thanh lọc theo nội dung đề xuất
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/359bcf89-691d-45a3-afdf-f5bd0c19a163)
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/cfefccad-87a9-478f-b534-4bfc90726ad6)
+
+- Cho phép tìm các đối tượng (tựa sách, sách, thể loại, phiếu nhập...) cụ thể theo tên đề xuất của hệ thống trên giao diện đang xét
+- Các trường và Element bao gồm:
+  * Combobox đề xuất tên đối tượng liên quan: list các tên đối tượng hoặc thể loại đang tốn tại trong cơ sở dữ liệu hoặc tình trạng đối tượng nếu lọc theo tình trạng
+  * Textbox nhập ngày tháng năm trong trường hợp lọc theo ngày tháng
+  * Button Lọc: xác nhận nhập/chọn xong và bắt đầu tìm kiếm trong List các đối tượng bên dưới, nếu đúng tên hoặc có đối tượng trong hệ thống, List bên dưới sẽ chỉ hiển thị duy nhất các đối tượng mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống 
 
 ## 5.User Control Quản lý thuê sách 
 - UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
