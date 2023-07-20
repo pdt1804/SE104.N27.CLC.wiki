@@ -914,8 +914,8 @@
 + B3: Đọc D3 từ bộ nhớ phụ
 + B4: Nếu số tiền thu lớn hơn số tiền nợ hiện tại (D3), đến B8
 + B5: Tính tổng nợ còn lại
-+ B6: Lưu D4 vào bộ nhớ phụ
-+ B7: Xuất D5 ra máy in
++ B6: Lưu D4 vào bộ nhớ
++ B7: Xuất D5 ra máy in nếu người dùng đồng ý, nếu không chuyển đến B8
 + B8: Đóng kết nối cơ sở dữ liệu
 + B9: Kết thúc
 ### 3.6.2 Tìm kiếm phiếu thu
@@ -960,6 +960,7 @@
 + B2: Mở kết nối cơ sở dữ liệu
 + B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
 + B4: Trả về tất cả dữ liệu ở B3
++ B5: Xuất phiếu báo cáo nếu người dùng cần, nếu không chuyển đến B6
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 ### 3.7.2 Xóa báo cáo (Chỉ áp dụng với báo cáo mượn theo thể loại)
