@@ -813,34 +813,50 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 - Cho phép thêm một nhóm người dùng mới cũng như giới hạn các quyền truy cập các chức năng của nhóm mới 
 
-## 10.User Control Cài đặt
+## 10.User Control Thay đổi quy định (Admin)
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/21c128f5-d636-4f48-8689-ee11e7993532)
+
 ### 10.1.Tổng quan
-- Cho phép người dùng tùy chỉnh các thiết lập ứng dụng và trên tài khoản cá nhân như đổi mật khẩu, cập nhật thông tin cá nhân...
-- Các thay đổi trên UC này sẽ được áp dụng từ lần đăng nhập tiếp theo
-- Ứng dụng chỉ thay đổi đối với từng tài khoản, không phải tất cả
-### 10.2.Cập nhật thông tin cá nhân 
-#### Các trường thông tin cá nhân của người dùng 
-  * Mã nhân viên/Admin 
-  * Tên nhân viên/Admin
-  * Chức vụ của nhân viên
-  * Email đăng ký: dùng để đổi mật khẩu khi cần
-  * Số điện thoại người dùng
-  * Ảnh đại diện người dùng
-#### Các element chức năng
-  * Button chọn ảnh: chọn ảnh đại diện cho người dùng bằng cách mở FileDialog để truy cập thư mục ảnh trên máy
-  * Button cập nhật thông tin: kiểm tra các trường thông tin vừa nhập đã hợp lệ chưa, nếu hợp lệ, lập tức cập nhật thông tin người dùng và cửa sổ thông báo cập nhật thành công sẽ xuất hiện, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
-### 10.3.Đổi mật khẩu
-- Cho phép việc đổi mật khẩu cho tài khoản người dúng
-#### Các trường thông tin
-  * User name: nhập user name hiện tại 
-  * Mật khẩu: nhập mật khẩu hiện tại
-#### Element chức năng
-  * Button Đổi mật khẩu: kiểm tra các thông tin vừa nhập là đúng hay sai, nếu đúng sẽ chuyển người dùng đến Form Lấy mã xác nhận để gửi mã xác nhận đổi mật khẩu, nếu không hợp lệ, cửa sổ báo lỗi thông tin sẽ xuất hiện và yêu cầu nhập lại
+- Cho phép người dùng tùy chỉnh các quy định, điều khoản liên quan đến độc giả và quy định về việc mượn trả sách trong thư viện
+- Chỉ xuất hiện khi người dùng đăng nhập với tư các quản lý (Admin)
+- Các trường thông tin bao gồm các element:
+  * Panel giới hạn vùng hiển thị thông tin
+  * Các label chú thích thông tin quy định
+  * Các NumericUpDown cho phép điều chỉnh các thông số 
+  * Checkbox  
+### 10.2.Quy định về độc giả
+- Bao gồm các trường quy định
+  * Thời hạn hiệu lực của thẻ độc giả (tháng)
+  * Tuổi tối thiểu và tối đa của độc gỉa được phép đăng ký thành viên
 
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/707e16ef-9bc2-4613-85ca-136189cc2627)
+### 10.3.Quy định về sách và mượn trả
+- Bao gồm các trường quy định về việc mượn trả sách
+  * Số ngày mượn tối đa (thời hạn trả sau n ngày)
+  * Đơn giá phạt trả trễ (VNĐ/Ngày)
+  * Số sách tối đa có thể mượn 
+  * Khoảng cách năm xuất bản tối đa có thể nhận sách
+  * Check số tiền thu không vượt quá số tiền nợ
+- Button lưu thay đổi: lưu các thay đổi về quy định trên xuống logic của ứng dụng để thực hiện việc kiểm tra điều kiện khi thêm - xóa - sửa các thông tin liên quan sau này
 
+## 11.UC Home khi tài khoản truy cập là độc giả
 
-#### Form lấy mã xác nhận
+![image](https://github.com/pdt1804/CNPM/assets/121101254/5e47db48-280c-40f1-8f70-71daa9d23ee1)
+
+- Đối với tài khoản đăng nhập ứng dụng dưới tư cách độc giả, giao diện của Home sẽ rất đơn giản, chỉ gồm 2 UC tính năng là Hiển thị thông tin tài khoản người dùng và tính năng tra cứu sách theo mã và tên 
+
+### 11.1.UC thông tin độc giả
+- Giống hệt với Form Thông tin độc giả trong UC Quản lý độc giả, hiển thị các thông tin chi tiết về độc giả cũng như list các sách độc giả đã mượn cùng button đổi mật khẩu
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/efb6cbd1-6490-4c4a-b6a3-0a70ed775c91)
+
+### 11.2.UC Tra cứu sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/3457a669-724f-4177-925e-1bce8f12e4b3)
+
+- Cho phép độc giả tra cứu thông tin sách tên sách và mã sách, ngoài ra có thể lọc tìm kiếm sách theo tình trạng còn/hết và lọc tìm kiếm theo thể loại sách 
+
+## Form lấy mã xác nhận
 - Form này xuất hiện khi người dùng nhấn vào button Đổi mật khẩu, nhằm xác nhận người đang cố đổi mật khẩu tài khoản là chủ thực sự của tài khoản, bằng cách tạo và gửi mã xác nhận vào email đã dùng để đăng ký tài khoản
 - Các trường và Element chức năng trong Form này bao gồm:
    * Trường Nhập Email: yêu cầu người dùng nhập email đã dùng để đăng ký tài khoản trước đây
@@ -849,8 +865,6 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email 
    * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Cài đặt
 - Sau khi hoàn tất nhập mã xác nhận, người dùng sẽ được chuyển đến UC Đổi mật khẩu
-
-![image](https://github.com/ErikPham18/CNPM/assets/121101254/9d675c17-e8cf-43a0-80fe-6bfe5d4ae905)
 
 #### Sơ đồ liên kết các màn hình:
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/5aede727-976b-413e-b23a-12dc14146804)
