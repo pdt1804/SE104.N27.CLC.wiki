@@ -606,7 +606,7 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ![image](https://github.com/pdt1804/CNPM/assets/121101254/4576a946-5cf0-48bf-9062-9f021bd8a459)
 
-- Thông tin chi tiết về việc mượn trả sach, bao gồm
+- Thông tin chi tiết về việc mượn trả sách, bao gồm
   * Datetimepicker ngày mượn sách: lựa chọn ngày mượn sách
   * Ngày trả sách: hiển thị ngày trả sách được tính toán tự động theo quy định, chỉ có thể thay đổi quy định ngày trả trong UC Thay đổi quy định
   * Số ngày trả trễ tính từ hạn trả
@@ -621,48 +621,55 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 - Cho phép lọc tìm kiếm các phiếu theo tình trạng đã trả/ chưa trả/ all, bao gồm:
   * Combobox chọn tình trạng 
-  * Button lọc tình trạng, chọn ra các phiếu khớp với tình trạng đucợ chọn trong combobox
+  * Button lọc tình trạng, chọn ra các phiếu khớp với tình trạng được chọn trong combobox
 
-## 7.User Control Quản lý khách hàng
-- UC này cho phép người dùng quản lý thông tin chi tiết về khách hàng đã và đang thuê sách
-- Đồng thời KHÔNG cho phép việc thêm mới khách hàng, sửa hoặc xóa thông tin khách hàng, việc thêm mới hay không được thực hiện trực tiếp bởi khách hàng tại thời điểm khách đăng ký tài khoản/chỉnh sửa thông tin trên Web Book Rental 
-### 7.1.List thông tin khách hàng 
-- List thông tin khách hàng hiển thị tất cả các khách hàng dưới dạng ảnh đại diện và tên khách hàng
-- Các thông tin chi tiết như mã khách hàng, email, sđt sẽ được hiển thị bởi UC chi tiết khách hàng khi click vào ảnh đại diện trên List khách hàng
-- KHÔNG cho phép xóa / chỉnh sửa thông tin khách hàng
-##### 7.1.1.UC Chi tiết khách hàng
-  + Cung cấp thông tin chi tiết của một khách hàng bất kì
-  + Xuất hiện khi người dùng ấn vào ảnh đại diện trên List thông tin khách hàng
-- Các trường thông tin hiển thị và element 
-###### Các trường hiển thị thông tin
-- Là tập hợp các element: 
-  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
-  + Label chú thích tên trường thông tin đang hiển thị
-  + Label hiển thị thông tin (tên, mã khách hàng...)
-###### Thông tin chi tiết khách hàng
-  * Tên khách: hiển thị tên của khách hàng được chọn trong list,mỗi khách có 1 mã khác nhau
-  * User name: nickname của khách hàng đặt, khác với tên đầy đủ
-  * Giới tính: nam/nữ
-  * Địa chỉ cụ thể của khách hàng để phục vụ việc chuyển sách
-  * Số CMND/CCCD của khách hàng nhằm đảm bảo sự tin cậy trong việc cho thuê sách
-  * Email: Email khách hàng đã dùng để đăng ký tài khoản 
-  * Mật khẩu: mật khẩu của tài khoản khách hàng đã đăng ký
-  * Tình trạng thuê: hiển thị tình trạng khách có đang thuê sách hay không
-  * Số lần thuê sách: hiển thị số lần khách đã thuê sách từ trước đến nay (chi tiết từng lần có thể tra cứu trong UC Lịch sử thuê)
-  * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của khách, ảnh được lưu vào cơ sở dữ liệu khi khách chọn ảnh đăng kí tài khoản trên web
-  * Button Back: thoát UC Thông tin chi tiết
-##### 7.1.2.Thanh tìm kiếm khách hàng
-- Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
+## 7.User Control Phiếu thu tiền phạt
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/ee7160c6-33f0-4218-a202-3f70c8e50a2b)
+
+- UC này hiển thị danh sách phiếu thu tiền phạt do độc giả trả sách trễ thời hạn mà thư viện đã lập tính đến hiện tại 
+
+### 7.1.Thanh tìm kiếm phiếu thu
+- Dùng để tìm kiếm phiếu thu phạt theo mã số phiếu, mã độc giả
 - Các trường và Element bao gồm:
-  * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có khách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
-##### 7.1.2.List thông tin khách hàng
-- Là 1 Panel hiển thị danh sách các tài khoản khách hàng theo hàng, mỗi hàng là thông tin của 1 tài khoản khách hàng
-- Các thông tin hiển thị bao gồm ảnh đại diện và tên khách hàng (Nickname/username)
-- Thông tin khách hàng là 1 UC bao gồm các trường:
-  * PictureBox ảnh đại diện
-  * Label user name
- - Khi click vào ảnh đại diện, UC thông tin chi tiết khách hàng sẽ xuất hiện
+  * Textbox nhập: nhập mã số phiếu, mã độc giả cần tìm vào trường này để thực hiện tìm kiếm, 
+  * Button tìm kiếm: khi bấm vào, thực hiện kiểm tra nếu đúng tên/mã số hoặc có phiếu, List bên dưới sẽ hiển thị thông tin phiếu thu phạt người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/c61929b8-6d78-4e3a-af75-2f347c545703)
+
+### 7.2.List các phiếu thu phạt
+- Hiển thị thông tin các phiếu thu phạt
+- Các trường thông tin hiển thị bao gồm:
+  * Số phiếu thu (mã số phiếu)
+  * Mã độc giả cần thu
+  * Số tiền thu phạt
+  * Ngày lập phiếu
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/30342665-21fa-4891-bd4c-2a86dca25524)
+
+### 7.3.Chức năng thêm phiếu mới
+- cho phép thêm phiếu thu phạt mới khi có độc giả trả trễ sách
+- Form Thêm phiếu thu phạt xuất hiện khi người dùng click vào button thêm phiếu thu trên UC Quản lý Phiếu thu 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/c76836bc-0711-4bb6-85ec-5da2e73566c8)
+
+#### Các trường thông tin
+- Lựa chọn thông tin độc giả cần thu phạt, bao gồm các trường:
+  * Mã độc giả: mã này được chọn bằng combobox các mã độc giả đang tồn tại trong hệ thống
+  * Tên độc giả và Tổng nợ hiện tại: tự động cập nhật sau khi người dùng chọn mã độc giả
+  * Tổng số nợ hiện tại
+  * Số tiền cần thu phạt
+  * Tổng nợ mới sau khi cộng tiền phạt
+  * Ngày lập phiếu thu phạt
+- Button Lưu thông tin phiếu
+
+### 7.4.Thanh lọc phiếu theo ngày - tháng - năm lập
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/12116aba-d9f2-4737-912c-0775d71f3b43)
+
+- Cho phép lọc tìm kiếm các phiếu theo ngày lập phiếu, bao gồm:
+  * các textbox nhập ngày - tháng - năm cần lọc
+  * Button lọc theo ngày lập, chọn ra các phiếu khớp với ngày nhập
 
 ## 8.User Control Quản lý nhân viên (Admin)
 ### 8.1.Tổng quan
