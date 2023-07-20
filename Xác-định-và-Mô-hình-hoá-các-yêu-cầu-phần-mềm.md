@@ -1,6 +1,3 @@
-## Thuật toán liên quan tới các phiếu nhập/thu/báo cáo có chức năng in
-## Thay đổi các diagram liên quan tới in phiếu
-
 # 1. Khảo sát hiện trạng 
 ## 1.1 Hiện trạng tổ chức 
 - Quản lý thư viện: Chịu trách nhiệm quản lý thư viện về mọi mặt.
@@ -613,7 +610,7 @@
 ### 3.2.6 Quản lý Phiếu nhập
 ### Biểu mẫu và sơ đồ thuật toán
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/4145cd56-e24c-4bd7-97d3-d3fa78d42453)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/dfcef090-9656-4237-abcc-bed07c90d67f)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/97d8921c-1d32-4884-9538-ad0ccbdbdf95)
 #### 3.2.6.1 Thêm Phiếu nhập sách (Một phần của chức năng thêm sách mới và thêm sách đã có; sau khi thêm sách => thêm phiếu nhập)
 ##### 3.2.6.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/ba0d3eb5-f761-446a-a903-b7e1261ad17d)
@@ -652,7 +649,24 @@
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
-
+#### 3.2.6.3 Xuất Phiếu nhập sách
+##### 3.2.6.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/d3cbfc38-29df-4c20-9dd3-ac5010c420fe)
+##### 3.2.6.3.2 Mô tả luồng dữ liệu
++ D1: Nhập thông tin Phiếu nhập cần xuất
++ D2: Không có
++ D3: Truy xuất dữ liệu từ D1
++ D4: D3
++ D5: D4
++ D6: D5
+##### 3.2.6.3.2 Thuật toán
++ B1: Chọn phiếu nhập cần xuất phiếu
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Thêm tất cả thông tin tìm được vào mẫu báo cáo
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 ## 3.3 Quản lý người dùng
 ### 3.3.1 Quản lý người dùng
 ### Biểu mẫu và Sơ đồ thuật toán
@@ -810,11 +824,13 @@
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B6: Kết thúc
+
+
 ## 3.4 Quản lý mượn trả sách
 ### Biểu mẫu và sơ đồ thuật toán
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/0cd65855-d001-4187-afcf-d82436bdab4d)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/5bc60493-d7b2-476b-b4d0-7cb8e33e4775)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/1052bbd9-232b-4f19-9a48-8307ccbdb5be)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/2d8a5da9-8fe6-49d1-8424-20a901000409)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/77e2d61b-59ee-49db-b2f5-e3182667dcc7)
 ### 3.4.1 Cho mượn sách
 #### 3.4.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/c0b3f878-0e00-4775-b31b-d73303d4d781)
@@ -871,6 +887,24 @@
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
+### 3.4.4 Xuất Phiếu  mượn trả
+#### 3.4.4.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/d3cbfc38-29df-4c20-9dd3-ac5010c420fe)
+#### 3.4.4.2 Mô tả luồng dữ liệu
++ D1: Thông tin Phiếu mượn trả cần xuất
++ D2: Không có
++ D3: Truy xuất dữ liệu từ D1
++ D4: D3
++ D5: D4
++ D6: D5
+#### 3.4.4.3 Thuật toán
++ B1: Chọn phiếu mượn trả cần xuất phiếu
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Thêm tất cả thông tin tìm được vào mẫu báo cáo
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 
 ## 3.5 Quản lý tham số (Các tham số đã được setup mặc định và chỉ thực hiện chức năng chỉnh sửa)
 ### Biểu mẫu và sơ đồ thuật toán
@@ -896,8 +930,8 @@
 ## 3.6 Thu tiền phạt
 ### Biểu mẫu và Sơ đồ thuật toán
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/00687773-1f25-4cac-9f33-1c085ad4c689)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/ec58b534-06ed-4fa9-87d3-0cb6a2dd764f)
-![image](https://github.com/pdt1804/CNPM/assets/92604333/f13a99cc-a900-4c6d-973a-a2c6ffd16df4)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/0c3184f2-51bc-4927-9426-945a1dba2b52)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a2f0dbfe-c7bb-48d5-a7f7-1d2db7c71930)
 ### 3.6.1 Thêm phiếu thu
 #### 3.6.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b838d297-421b-4a56-b294-c189f557cb73)
@@ -936,15 +970,33 @@
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
-
+### 3.6.3 Xuất Phiếu thu
+#### 3.6.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/d3cbfc38-29df-4c20-9dd3-ac5010c420fe)
+#### 3.6.3.2 Mô tả luồng dữ liệu
++ D1: Thông tin Phiếu thu cần xuất
++ D2: Không có
++ D3: Truy xuất dữ liệu từ D1
++ D4: D3
++ D5: D4
++ D6: D5
+#### 3.6.3.3 Thuật toán
++ B1: Chọn phiếu thu cần xuất phiếu
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Thêm tất cả thông tin tìm được vào mẫu báo cáo
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 ## 3.7 Thống kê báo cáo
 ### Báo cáo mượn theo thể loại (Thêm/Xóa) và Báo cáo sách trả trễ (Thêm)
 ### Biểu mẫu và sơ đồ thuật toán
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/57cdcc3b-1864-42b9-9b24-42dea51a7d07)
 #### Báo cáo lượt mượn theo thể loại
-![image](https://github.com/pdt1804/CNPM/assets/92604333/1e5f6033-2c3b-4c72-a0c6-9dc8b8eadbc6)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/db646f05-6643-4a9c-a9d2-6d01191bd722)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/236eb533-6572-43e5-b953-d7a0649f05f9)
 #### Báo cáo sách trả trễ
-![image](https://github.com/pdt1804/CNPM/assets/92604333/8b39f8af-676a-45d9-b2c2-ffcae26acc1e)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/86c5e5ac-a53d-4adf-9a54-c24b51a1726a)
 ### 3.7.1 Tạo báo cáo
 #### 3.7.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/88fd2b33-2110-466e-afe5-349dcef717d2)
@@ -981,6 +1033,25 @@
 + B5: Nếu trùng thì xoá thanh ghi và lưu xuống database
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Thông báo thêm thành công/thất bại và kết thúc
+
+### 3.7.3 Xuất Phiếu báo cáo
+#### 3.7.3.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/d3cbfc38-29df-4c20-9dd3-ac5010c420fe)
+#### 3.7.3.2 Mô tả luồng dữ liệu
++ D1: Thông tin Phiếu báo cáo cần xuất
++ D2: Không có
++ D3: Truy xuất dữ liệu từ D1
++ D4: D3
++ D5: D4
++ D6: D5
+#### 3.7.4.3 Thuật toán
++ B1: Chọn phiếu báo cáo cần xuất phiếu
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Thêm tất cả thông tin tìm được vào mẫu báo cáo
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Kết thúc
 
 ## 3.8 Các yêu cầu chức năng khác của phần mềm dựa vào các nghiệp vụ trên.
 ### 3.8.1 Đăng nhập vào phần mềm
