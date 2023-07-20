@@ -1,11 +1,14 @@
-# A. UI dành cho ứng dụng quản lý thư viện
+# UI dành cho ứng dụng quản lý thư viện
 
 Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
-Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin)
+Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin) và độc giả 
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
 - Bao gồm 2 UC :
-  * UC Đăng nhập (Login) (Dành cho cả Admin và nhân viên)
+  * UC Đăng nhập (Login) (Dành cho cả Admin, nhân viên, và độc giả)
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/566dfce4-a961-4407-8790-b3ac4a22c5f5)
+
   * UC Đăng ký tài khoản (Register) 
     + Dành cho Nhân viên
     + Dành cho chủ cửa hàng (Admin)
@@ -22,6 +25,9 @@
 Các trường dành cho người dùng nhập thông tin cần thiết bao gồm các textbox cùng với các label hướng dẫn thông tin cần/nếu có tương ứng, các label được lồng vào các textbox, khi người dùng click vào textbox tương ứng, label hướng dẫn sẽ tự động bị ẩn đi để người dùng nhập các thông tin được yêu cầu
 
 #### 1.1.1.Đối với UC đăng nhập
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/8e72dd61-aa32-47bb-96a2-055ffb34c45c)
+
 - Trường thông tin đăng nhập bao gồm 2 trường:
    * Tên tài khoản hoặc email đăng ký: trường này cho phép nhập tên tài khoản/email đã dùng để đăng ký tài khoản người dùng ở lần đăng ký trước, đây là trường bắt buộc nhập, nếu người dùng cố tình không nhập thông tin vào trường này, viền của textbox sẽ chuyển thành màu đỏ và một kí hiệu tam giác đỏ xuất hiện bên phải trong textbox khi người dùng chuyển qua trường thứ hai/click ra ngoài nhằm nhắc nhở người dùng đây là trường bắt buộc nhập thông tin
 
@@ -32,17 +38,18 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
 #### 1.1.2.Đối với UC đăng ký tài khoản
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a5e8bcbb-be0b-408d-acfc-c4eab0e48c9a)
+
 - UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
    * Họ và tên: trường này yêu cầu người dùng nhập tên đầy đủ của nhân viên, theo thứ tự Họ + tên đệm(nếu có) + tên, đây là trường bắt buộc nhập
-   * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc  
+   * Chức vụ: yêu cầu người dùng chọn chức vụ của thành viên mới
    * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập, không bắt buộc, nếu trường tên đăng nhập bị bỏ trống, hệ thống sẽ lấy số điện thoại làm tên đăng nhập mặc định
    * Địa chỉ email: trường này yêu cầu người dùng nhập địa chỉ email. Địa chỉ email này sẽ được sử dụng để liên lạc và gửi thông tin liên quan đến công việc cho nhân viên, đồng thời email này cũng là email khôi để gửi mã xác nhận đổi mật khẩu sau này, đây là trường bắt buộc nhập
    * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc 
-   * Địa chỉ: trường này yêu cầu nhập địa chỉ nhà riêng của nhân viên, đây là trường bắt buộc
    * Giới tính: trường giới tính là hai checkbox "Nam" và "Nữ", người dùng lựa chọn checkbox đúng với giới tính, nội dung ghi vào cơ sở dữ liệu là nội dung của checkbox tương ứng, đây là trường bắt buộc chọn
    * Số chứng minh nhân dân/CCCD: yêu cầu nhập số chứng minh nhân dân hoặc số căn cước công dân của nhân viên để xác định danh tính và đăng ký các dịch vụ liên quan, đây là trường bắt buộc 
    * Mật khẩu: trường này yêu cầu nhập mật khẩu sử dụng để đăng nhập vào hệ thống về sau. Mật khẩu này nên được bảo mật và chỉ được biết đến bởi nhân viên.Mật khẩu phải bao gồm chữ thường, chữ hoa và số, nếu người dùng nhập mật khẩu thiếu các phần bao gồm kia, viền textbox sẽ đổi thành màu đỏ, các chú thích về việc đặt mật khẩu sẽ đi kèm với label nằm lồng trong trường đặt mật khẩu, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*" 
-   * Xác nhận mật khẩu: trường này yêu cầu nhập lại mật khẩu để xác nhận rằng người dùng đã nhập đúng mật khẩu mong muốn, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*" , trường này là bắt buộc
 - Các trường mang tính bắt buộc yêu cầu người dùng phải nhập thông tin vào, nếu người dùng cố tình để trống, viền của textbox sẽ chuyển đỏ để thông báo hoặc 1 cửa sổ thông báo cần nhập sẽ hiện ra
 - Đối với UC đăng ký tài khoản Admin (Chủ cửa hàng) sẽ chỉ có thể đăng ký 1 lần (chỉ có 1 chủ cửa hàng tại 1 thời điểm), khi nhấn đăng ký tài khoản với vai trò admin trên form Register, hệ thống sẽ kiểm tra database, nếu đã có 1 tài khoản Admin tồn tại trong hệ thống, form đăng ký admin sẽ không hiện lên đồng thời cửa sổ thông báo Admin đã tồn tại sẽ xuất hiện để thông báo, nếu chưa có tài khoản Admin trong hệ thống, thì form yêu cầu nhập mã xác thực (được khởi tạo bởi hệ thống và được gửi đến email Admin) sẽ xuất hiện, nếu nhập đúng mã thì form đăng ký tài khoản Amin sẽ xuất hiện, nếu sai mã cửa sổ báo lỗi mã xác thực sai sẽ xuất hiện và yêu cầu nhập lại
 
