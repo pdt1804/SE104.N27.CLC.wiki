@@ -542,11 +542,11 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Tên loại độc giả mới
   * Button Lưu thông tin 
 
-### 5.2.Chức năng Refresh
+### 5.3.Chức năng Refresh
 ![image](https://github.com/pdt1804/CNPM/assets/121101254/72960241-7898-4893-903d-92c15c2deb0e)
 
 - Là một button thực hiện việc tải lại thông tin trên Datagridview, nhằm cập nhật lại thông tin tính đến hiện tại
-### 5.3.Thanh tìm kiếm
+### 5.4.Thanh tìm kiếm
 - cho phép tìm kiếm thông tin độc giả hoặc loại độc giả
 - Các trường và Element bao gồm:
   * Textbox nhập mã/tên đối tượng: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
@@ -554,31 +554,74 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ![image](https://github.com/pdt1804/CNPM/assets/121101254/aa2c5c37-3dfd-4d25-a6db-bea393a4f251)
 
-## 6.User Control Lịch sử mượn sách
-- UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ và hiện tại, bao gồm cả thông tin về sách đã trả và sách chưa trả. 
+## 6.User Control Phiếu mượn trả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/92b6f0a0-00f4-4591-9d73-f5b5b1b3872e)
+
+- UC này hiển thị danh sách phiếu mượn sách và trả sách mà thư viện đã lập tính đến hiện tại 
+
 ### 6.1.Thanh tìm kiếm 
-- Dùng để tìm kiếm khách hàng theo tên và mã khách hàng đang thuê sách
+- Dùng để tìm kiếm phiếu mượn trả theo mã số phiếu, mã cuốn sách, mã độc giả
 - Các trường và Element bao gồm:
-  * Textbox nhập mã/tên khách: nhập mã khách hàng hoặc tên khách hàng cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 khách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có khách đang tìm/mã sai
-### 6.2.Chi tiết lịch sử mượn sách
-- Hiển thị chi tiết lịch sử mượn trả sách của khách hàng được chọn ra bằng thanh tìm kiếm bên trên
+  * Textbox nhập: nhập mã số phiếu, mã cuốn sách, mã độc giả cần tìm vào trường này để thực hiện tìm kiếm, nếu đúng tên/mã số hoặc có phiếu, List bên dưới sẽ hiển thị thông tin phiếu mượn trả người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống 
+
+### 6.2.List các phiếu mượn trả
+- Hiển thị thông tin các phiếu mượn trả sách của khách hàng 
 - Các trường thông tin hiển thị bao gồm:
-#### 6.2.1.Thông tin khách hàng đang tra lịch sử
-- Xuất hiện phía dưới thanh tìm kiếm sau khi có kết quả tìm kiếm
-- Hiển thị thông tin khách hàng cần tra cứu lịch sử, nội dung bao gồm các lable thông tin:
-  * Mã khách hàng cần tra lịch sử
-  * Tên khách hàng cần tra lịch sử
-#### 6.2.2.List lịch sử mượn sách
-- Hiển thị lịch sử mượn sách, trạng thái mượn, thời gian mượn sách và các thông tin khác
-- Là một DatagridView bao gồm các trường thông tin hiển thị ở mỗi dòng:
-  * Ngày mượn: ngày khách hàng bắt đầu đăng ký mượn sách
-  * Ngày trả: ngày khách hàng tới trả sách, không phải là hạn trả sách
-  * Mã sách mà khách hàng đã mượn
-  * Tên sách mà khách hàng đã mượn
-  * Giá thuê sách
-  * Tình trạng phạt trả muộn: có/không phạt 
-  * Tình trạng cho thuê: đã trả sách hay vẫn đang thuê
+  * Số phiếu mượn (mã số phiếu)
+  * Mã cuốn sách
+  * Tên sách mượn 
+  * Mã độc giả đang mượn
+  * Ngày mượn SÁCH 
+  * Hạn trả sách theo quy định
+  * Ngày khách trả sách thực tế
+  * Số tiền phạt khi trả trễ
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/c4c0080e-6504-4a58-b6c5-ad3a87042ec3)
+
+### 6.3.Chức năng thêm phiếu mới
+- cho phép thêm phiếu mượn trả mới khi có độc giả mượn sách
+- Form Thêm phiếu mượn trả xuất hiện khi người dùng click vào button thêm phiếu mượn trả trên UC Quản lý Phiếu mượn trả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/2e7417ba-601b-4525-9efd-a73183336df6)
+
+#### Các trường thông tin
+##### Thông tin cuốn sách
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/7ac137c8-952b-43a4-be78-1c02c4b60a59)
+
+- Lựa chọn thông tin cuốn sách độc giả muốn mượn, bao gồm các trường:
+  * Mã cuốn sách: mã này được chọn bằng combobox các mã cuốn sách đang tồn tại trong hệ thống
+  * Tên cuốn sách và thể loại: tự động cập nhật sau khi người dùng chọn mã cuốn sách 
+
+##### Thông tin độc giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/acd38a0d-70c5-4772-bcd8-90527b140f1c)
+
+- Lựa chọn thông tin độc giả muốn mượn sách, bao gồm các trường:
+  * Mã độc giả: mã này được chọn bằng combobox các mã độc giả đang tồn tại trong hệ thống
+  * Tên độc giả và Tổng nợ hiện tại: tự động cập nhật sau khi người dùng chọn mã độc giả
+
+##### Chi tiết mượn trả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/4576a946-5cf0-48bf-9062-9f021bd8a459)
+
+- Thông tin chi tiết về việc mượn trả sach, bao gồm
+  * Datetimepicker ngày mượn sách: lựa chọn ngày mượn sách
+  * Ngày trả sách: hiển thị ngày trả sách được tính toán tự động theo quy định, chỉ có thể thay đổi quy định ngày trả trong UC Thay đổi quy định
+  * Số ngày trả trễ tính từ hạn trả
+  * Đơn giá tiền phạt
+  * Tiền phạt cho lần thuê này
+  * Tổng nợ mới sau khi cập nhật
+- Button Lưu thông tin phiếu
+
+### 6.4.Thanh lọc phiếu theo tình trạng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/f732bc1e-ce3b-4e9c-ae05-f02b4c7b5e60)
+
+- Cho phép lọc tìm kiếm các phiếu theo tình trạng đã trả/ chưa trả/ all, bao gồm:
+  * Combobox chọn tình trạng 
+  * Button lọc tình trạng, chọn ra các phiếu khớp với tình trạng đucợ chọn trong combobox
 
 ## 7.User Control Quản lý khách hàng
 - UC này cho phép người dùng quản lý thông tin chi tiết về khách hàng đã và đang thuê sách
