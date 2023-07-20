@@ -43,12 +43,11 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 
 - UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
    * Họ và tên: trường này yêu cầu người dùng nhập tên đầy đủ của nhân viên, theo thứ tự Họ + tên đệm(nếu có) + tên, đây là trường bắt buộc nhập
+   * Ngày sinh: trường này yêu cầu người dùng chọn ngày tháng năm sinh
    * Chức vụ: yêu cầu người dùng chọn chức vụ của thành viên mới
-   * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập, không bắt buộc, nếu trường tên đăng nhập bị bỏ trống, hệ thống sẽ lấy số điện thoại làm tên đăng nhập mặc định
+   * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập
    * Địa chỉ email: trường này yêu cầu người dùng nhập địa chỉ email. Địa chỉ email này sẽ được sử dụng để liên lạc và gửi thông tin liên quan đến công việc cho nhân viên, đồng thời email này cũng là email khôi để gửi mã xác nhận đổi mật khẩu sau này, đây là trường bắt buộc nhập
-   * Điện thoại: trường này yêu cầu nhập số điện thoại của nhân viên nhằm liên lạc trong trường hợp cần thiết, trường này là bắt buộc 
    * Giới tính: trường giới tính là hai checkbox "Nam" và "Nữ", người dùng lựa chọn checkbox đúng với giới tính, nội dung ghi vào cơ sở dữ liệu là nội dung của checkbox tương ứng, đây là trường bắt buộc chọn
-   * Số chứng minh nhân dân/CCCD: yêu cầu nhập số chứng minh nhân dân hoặc số căn cước công dân của nhân viên để xác định danh tính và đăng ký các dịch vụ liên quan, đây là trường bắt buộc 
    * Mật khẩu: trường này yêu cầu nhập mật khẩu sử dụng để đăng nhập vào hệ thống về sau. Mật khẩu này nên được bảo mật và chỉ được biết đến bởi nhân viên.Mật khẩu phải bao gồm chữ thường, chữ hoa và số, nếu người dùng nhập mật khẩu thiếu các phần bao gồm kia, viền textbox sẽ đổi thành màu đỏ, các chú thích về việc đặt mật khẩu sẽ đi kèm với label nằm lồng trong trường đặt mật khẩu, các nội dung người dùng nhập vào trường này sẽ tự động được chuyển thành ký hiệu "*" 
 - Các trường mang tính bắt buộc yêu cầu người dùng phải nhập thông tin vào, nếu người dùng cố tình để trống, viền của textbox sẽ chuyển đỏ để thông báo hoặc 1 cửa sổ thông báo cần nhập sẽ hiện ra
 - Đối với UC đăng ký tài khoản Admin (Chủ cửa hàng) sẽ chỉ có thể đăng ký 1 lần (chỉ có 1 chủ cửa hàng tại 1 thời điểm), khi nhấn đăng ký tài khoản với vai trò admin trên form Register, hệ thống sẽ kiểm tra database, nếu đã có 1 tài khoản Admin tồn tại trong hệ thống, form đăng ký admin sẽ không hiện lên đồng thời cửa sổ thông báo Admin đã tồn tại sẽ xuất hiện để thông báo, nếu chưa có tài khoản Admin trong hệ thống, thì form yêu cầu nhập mã xác thực (được khởi tạo bởi hệ thống và được gửi đến email Admin) sẽ xuất hiện, nếu nhập đúng mã thì form đăng ký tài khoản Amin sẽ xuất hiện, nếu sai mã cửa sổ báo lỗi mã xác thực sai sẽ xuất hiện và yêu cầu nhập lại
@@ -62,8 +61,6 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
    * Button Đăng nhập: Buttton này sẽ chuyển người dùng đến Trang chủ của ứng dụng khi click vào trong trường hợp mọi thông tin trong 2 trường Email và Password là chính xác với dữ liệu lưu tại Database, trong trường hợp một trong hai trường trên bị sai, khi nhấn vào button này một cửa sổ thông báo người dùng đã nhập sai thông tin đăng nhập sẽ hiện ra
    * LinkLabel Quản trị viên: LinkLabel này sẽ chuyển người dùng đến UC Login dành cho Admin khi click vào (trong trường hợp người đăng nhập là quản trị viên/chủ cửa hàng)
    * Button Thoát: Buttton sẽ thực hiện đóng ứng dụng khi người dùng click vào 
-   * Button Đăng ký: khi click vào, button này sẽ chuyển người dùng đến UC Đăng ký tài khoản (mặc định sẽ chuyển tới UC đăng ký tài khoản nhân viên)
-
 ##### 1.2.1.2.Đối với UC Login dành cho Admin
    * Các Element chức năng trong UC này giống với các Element trong UC Login dành cho nhân viên, bao gồm: Button Hiện mật khẩu, Button Đăng nhập, Button Thoát, Button Đăng ký, LinkLabel Quên mật khẩu
    * LinkLabel Nhân viên: LinkLabel này sẽ chuyển người dùng trở lại UC Login dành cho nhân viên
@@ -74,9 +71,9 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường mật khẩu và xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
    * Button Chọn ảnh: Button này khi nhấn vào sẽ mở FileDialog của máy tính giúp người dùng truy cập vào các thư mục và chọn 1 file ảnh dùng làm ảnh đại diện cho tài khoản đang đăng ký
    * PictureBox hiển thị ảnh đại diện: pictureBox này sẽ hiển thị ảnh được người dùng chọn từ thư mục trên máy tính, ảnh này sẽ được sử dụng như ảnh đại diện dành cho nhân viên
-   * Button Đăng ký: Sau khi hoàn tất việc nhập các thông tin bắt buộc và thêm ảnh thành công, ấn vào button này sẽ thực hiện việc lưu tài khản người dùng xuống cơ sở dữ liệu
+   * Button Lưu: Sau khi hoàn tất việc nhập các thông tin bắt buộc và thêm ảnh thành công, ấn vào button này sẽ thực hiện việc lưu tài khản người dùng xuống cơ sở dữ liệu
 hoàn tất việc đăng ký tài khoản mới, trong trường hợp một trong các trường thông tin bắt buộc vẫn còn bị bỏ trống, khi nhấn vào button này sẽ hiện ra cửa sổ báo lỗi chưa nhập đủ thông tin
-   * Button Hủy: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản và chuyển người dùng về UC Login
+   * Button thoat·: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản và chuyển người dùng về UC Login
 
 ##### 1.2.2.2.UC Register dành cho Admin
 ###### Form Xác nhận ủy quyền
@@ -91,19 +88,24 @@ Form xác nhận ủy quyền xuất hiện khi người dùng bấm vào nút �
    * Button Chọn ảnh: Button này khi nhấn vào sẽ mở FileDialog của máy tính giúp người dùng truy cập vào các thư mục và chọn 1 file ảnh dùng làm ảnh đại diện cho tài khoản đang đăng ký
    * PictureBox hiển thị ảnh đại diện: pictureBox này sẽ hiển thị ảnh được người dùng chọn từ thư mục trên máy tính, ảnh này sẽ được sử dụng như ảnh đại diện dành cho nhân viên
    * Button Đăng ký: Sau khi hoàn tất việc nhập các thông tin bắt buộc và thêm ảnh thành công, ấn vào button này sẽ thực hiện việc lưu tài khản người dùng xuống cơ sở dữ liệu, hoàn tất việc đăng ký tài khoản mới, trong trường hợp một trong các trường thông tin bắt buộc vẫn còn bị bỏ trống, khi nhấn vào button này sẽ hiện ra cửa sổ báo lỗi chưa nhập đủ thông tin
-   * Button Hủy: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản và chuyển người dùng về UC Login
+   * Button Hủy: Hủy việc đăng ký tài khoản mới đồng thời tắt UC Đăng ký tài khoản 
 
-### 1.3.UC Đổi mật khẩu
+### 1.3.UC Đổi mật khẩu (đã quên)
 UC Đổi mật khẩu được tạo nhằm giúp người dùng đổi lại mật khẩu mới trong trường hợp người dùng đã quên mất mật khẩu hiện tại
 #### Form lấy mã xác nhận
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/57014166-888f-4c26-bd35-13bc2dcabfdf)
+
 Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật khẩu, nhằm xác nhận người đang cố đăng nhập vào tài khoản là chủ thực sự của tài khoản, bằng cách tạo và gửi mã xác nhận vào email đã dùng để đăng ký tài khoản
 - Các trường và Element chức năng trong Form này bao gồm:
    * Trường Nhập Email: yêu cầu người dùng nhập email đã dùng để đăng ký tài khoản trước đây
-   * Trường Mã xác nhận: trường này yêu cầu người dùng nhập mã xác nhận, mã xác nhận được tạo ngẫu nhiên và được gửi đến Email đăng ký của nhân viên
-   * Button Xác nhận: Trước tiên kiểm tra Email người dùng nhập có khớp với một trong các Email được lưu trong cơ sở dữ liệu không, nếu sai thì cửa sổ thông báo Email không tồn tại sẽ xuất hiện và yêu cầu nhập lại, nếu đúng sẽ tiếp tục xác nhận mã được nhập vào là đúng/sai, nếu đúng sẽ chuyển người dùng đến UC Đổi mật khẩu, nếu sai cửa sổ thông báo bạn đã nhập sai mã sẽ xuất hiện yêu cầu người dùng nhập lại
-   * Button gửi lại mã: Trong trường hợp người dùng không nhận được mã xác nhận được gửi tới email, khi nhấn vào button này, hệ thống sẽ tạo một mã xác nhận mới đồng thời hủy hiệu lực của mã xác nhận cũ và gửi lại vào email 
+   * Tên đăng nhập: trường này yêu cầu nhập tên đăng nhập
+   * Button Lấy mã xác nhận: Trước tiên kiểm tra Email người dùng nhập có khớp với một trong các Email được lưu trong cơ sở dữ liệu không, nếu sai thì cửa sổ thông báo Email không tồn tại sẽ xuất hiện và yêu cầu nhập lại, nếu đúng sẽ tiếp tục xác nhận mã được nhập vào là đúng/sai, nếu đúng sẽ chuyển người dùng đến UC Đổi mật khẩu, nếu sai cửa sổ thông báo bạn đã nhập sai mã sẽ xuất hiện yêu cầu người dùng nhập lại
    * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Login 
 #### Các Element chức năng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/bc9b0771-3260-495c-937d-85623f5133a5)
+
    * Trường Nhập mật khẩu mới: yêu cầu người dùng nhập mật khẩu mới, tối thiểu 8 ký tự, các kí tự được nhập vào trường này sẽ tự động chuyển thành dấu "*" nhằm bảo mật thông tin
    * Trường Xác nhận mật khẩu: yêu cầu người dùng nhập lại mật khẩu vừa nhập ở trên để chắc chắn đây là mật khẩu mong muốn của người dùng
    * Button Hiện mật khẩu: Button này giúp người dùng có thể xem được nội dung đang nhập trong ô mật khẩu, bằng cách chuyển các kí hiệu "*" khi người dùng nhập nội dung vào ô thành các kí tự chữ/sô/kí hiệu, button nằm bên phải trường Nhập mật khẩu mới và Xác nhận mật khẩu, hình vuông và có kí hiệu con mắt
@@ -111,6 +113,9 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Hủy: hủy yêu cầu đổi mật khẩu, đóng UC Đổi mật khẩu và đưa người dùng về UC Login
 
 ## 2.User Control Home 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a45049ae-2aa3-44bf-a35b-02f45813220e)
+
 - User Control Home đóng vai trò là bộ khung của app, nơi đặt Menu bar chứa các button điều hướng người dùng đến User Control tính năng tướng ứng và vùng hiển thị giao diện của các User Control đảm nhiệm các chức năng của app 
 - Được chia thành 2 phần bởi 2 Panel
    + Panel bên phải được thiết kế thành thanh menu của App, giúp dễ dàng điều hướng người dùng đến giao diện tính năng mong muốn cũng như quay lại các giao diện trước đây 
@@ -120,15 +125,15 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 ### 2.1.UC Home dành cho tài khoản nhân viên
 #### 2.1.1.Menu Bar
 ##### Các thành phần và Element của Menu Bar:
-   * Logo ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thanh menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app, khi người dùng click vào picturebox này, panel bên phải sẽ chuyển về giao diện màn hình chờ (màn hình khóa) của app
-   * Button Dashboard: button này sẽ hiển thị giao diện của UC Dashboard ở panel bên phải của UC Home khi người dùng click vào, UC này hiển thị các thông tin quản lý cơ bản như: các nhà cung cấp sách, doanh thu và lợi nhuận (chỉ hiển thị số, không chi tiết), số lượng sách đang mượn và các biểu đồ thống kê doanh thu theo thời gian 
-   * Button Quản lý sách: button này sẽ hiển thị giao diện của UC Quản lý sách lên Home, UC này hiển thị các danh mục sách được phân chia thành từng loại sách khác nhau như tiểu thuyết, truyện tranh, sách kinh tế, sách văn học... khi người dùng nhấp vào từng danh mục sẽ hiển thị danh sách các quyển sách thuộc loại đó.
-   * Button Quản lý thuê sách: button này sẽ hiển thị giao diện của UC Quản lý thuê sách lên Home, UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn...
-   * Button Lịch sử mượn sách: button này sẽ hiển thị giao diện của UC Lịch sử mượn sách, UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ, bao gồm cả thông tin về sách đã trả và sách chưa trả.
-   * Button Quản lý khách hàng: button này sẽ hiển thị giao diện của UC Quản ký khách hàng, UC này cho phép người dùng quản lý thông tin về khách hàng của mình, bao gồm tên khách hàng, địa chỉ, số điện thoại, email và lịch sử số lần mượn sách.
-   * Button Cài đặt: button này sẽ hiển thị giao diện của UC Cài đặt, UC này cho phép người dùng tùy chỉnh các thiết lập ứng dụng như đổi mật khẩu, cập nhật thông tin cá nhân
-   * Button Chấm công: button này sẽ hiển thị giao diện của UC Chấm công, UC này hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên
-   * Button Trợ giúp/Hỗ trợ: button này sẽ hiển thị giao diện của UC Trợ giúp/Hỗ trợ, UC này cung cấp các thông tin hỗ trợ và hướng dẫn sử dụng ứng dụng cho nhân viên, bao gồm cả hướng dẫn quản lý sách, đơn hàng, khách hàng và các thông tin về việc thống kê và phân tích dữ liệu kinh doanh.
+   * Logo và tên ứng dụng: logo ứng dụng là 1 picturebox hiển thị ảnh được dùng làm logo thương hiệu của ứng dụng, được đặt phía trên cùng của thanh menu (phía trên bên trái trong UC Home), ngoài việc hiển thị logo của app
+   * Button Tài khoản: button này sẽ hiển thị giao diện của UC Thông tin tài khoản ở panel bên phải của UC Home khi người dùng click vào, UC này hiển thị các thông tin quản lý cơ bản của người dùng đang đăng nhập hiện tại như: ảnh người dùng, tên người dùng, vai trò đăng nhập, chi tiết người dùng và danh sách quyền quản lý
+   * Button Quản lý sách: button này sẽ hiển thị giao diện của UC Quản lý sách lên Home, UC này hiển thị các danh mục:Tựa Sách-Sách-Cuốn sách-Tác giả-Thể Loại-Phiếu nhập, mỗi trường sẽ hiển thị các thông tin khác nhau dưới dạng danh sách
+   * Button Quản lý Độc giả: button này sẽ hiển thị giao diện của UC Quản ký Độc giả, UC này cho phép người dùng quản lý thông tin về khách hàng của mình, bao gồm tên khách hàng, địa chỉ, số điện thoại, email, số nợ đang có và lịch sử số lần mượn sách cũng như quản lý loại độc giả (Giảng viên, sinh viên...), ngoài ra cho phép thêm xóa sửa độc giả và loại độc giả
+   * Button Phiếu mượn trả: button này sẽ hiển thị giao diện của UC Phiếu mượn trả lên Home, UC này hiển thị thông tin chi tiết về các các phiếu mượn trả sách mà người dùng đang mượn, ngoài ra cho phép thêm phiếu, sửa phiếu, tìm kiếm và lọc theo tình trạng (đã trả/chưa)
+   * Button Phiếu thu: button này sẽ hiển thị giao diện của UC Phiếu thu, UC này hiển thị danh sách các phiếu thu tiền mượn sách/ tiền phạt của khách hàng cụ thể, ngoài ra cho phép thêm xóa sửa phiếu và lọc phiếu
+   * Button Báo cáo thống kê: button này sẽ hiển thị giao diện của UC Báo cáo thống kê, UC này hiển thị thông tin thống kê số lượng và tỉ lệ mượn sách theo thể loại sách và thống kê thông tin các sách trả trễ theo thời gia có thể tùy chỉnh, ngoài ra cho phép in các báo cáo này 
+   * Button Người dùng: button này sẽ hiển thị giao diện của UCNgười dùng, UC này hiển thị thông tin các người dùng hiện tại trong hệ thống, bao gồm các thông tin chi tiết của từng người dùng, kể cả Admin, cho phép thêm mới người dùng (quyền quản trị viên) sửa và xóa và tìm kiếm người dùng cụ, ngoài ra còn quản lý loại người dùng (Admin, thủ thư, độc giả), cho phép thêm, xóa sửa, phân quyền cho các nhóm người dùng cụ thể
+   * Button Thay đổi quy định: button này sẽ hiển thị giao diện của UC Thay đổi quy định, UC này cho phép thiết lập các quy định liên quan đến độc giả (thời hạn thẻ, tuổi quy định) và việc mượn và trả sách (số ngày mượn tối đa, số tiền phạt trả trễ, tổng sách có thể mượn tối đa...)
    * Button Thoát: button thực hiện việc thoát UC Home nhưng không đóng ứng dụng mà chỉ kết thúc và lưu phiên làm việc của nhân viên trên ứng dụng và chuyển trở lại giao diện Đăng nhập
 ##### 2.2.Panel hiển thị các User Control chức năng
 - Hiển thị giao diện của các User Control thực hiện các chức năng tương ứng được liệt kê trong thanh menu, bằng cách này người dùng có thể dễ dàng sử dụng các tính năng trên User Control muốn chọn và chuyển qua các User Control khác khi cần bằng cách bấm vào button tính năng tương ứng trên thanh menu của app, bởi vì thanh menu và User Control tính năng luôn nằm cùng lúc trên User Control Home
