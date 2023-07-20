@@ -671,6 +671,42 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * các textbox nhập ngày - tháng - năm cần lọc
   * Button lọc theo ngày lập, chọn ra các phiếu khớp với ngày nhập
 
+## 8.User Control Báo cáo Thống kê
+- UC này hiển thị thông tin thống kê chi tiết về số lượt mượn sách mà tỉ lệ mượn sách theo thể loại sách và thống kê theo sách trả trễ 
+### 8.1.Giao diện Thống kê Mượn theo thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/6d0cc0ea-1552-4430-911d-3a504d6e94fa)
+
+- Gồm 1 datagridview hiển thị thống kê số lượt mượn, tỉ lệ mượn của từng thể loại theo hàng, mỗi hàng là thông tin thống kê của 1 thể loại, button tạo báo cáo (in) độc, Button xóa báo cáo, Datetimepicker lựa chọn ngày phạm vi của thống kê và label hiển thị thông tin tổng số lượt mượn
+- Các thông tin hiển thị trên gridview bao gồm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/4f099c65-7d02-4416-895c-e769f76b128b)
+
+  * Mã thể loại đang xét
+  * Tên thể loại
+  * Số lượt mượn (theo thời gian tùy chỉnh)
+  * Tỉ lệ mượn 
+#### Giao diện in báo cáo thống kê theo Thể loại
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/ebf92689-0989-48c2-9247-2410cebd0bf9)
+
+- Cho phép in thông tin báo cáo thống kê của tất cả các thể loại hiện có , các thông tin là tất cả các trường thông tin hiện có trong UC Báo cáo thống kê phần Giao diện thống kê Mượn theo thể loại sách
+
+### 8.2.Giao diện Thống kê theo sách trả trễ
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/5158ef2b-8b69-421f-accb-4795a728451e)
+
+- Gồm 1 datagridview hiển thị thống kê các cuốn sách trả trễ theo hàng, mỗi hàng là thông tin trả trễ của 1 cuốn sách, button tạo báo cáo và datetimepicker chọn ngày
+- Các thông tin hiển thị trên gridview bao gồm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a702c148-73fc-4ab8-9937-19b89af7b9dd)
+
+  * Số thứ tự
+  * Mã Cuốn sách
+  * Tên Cuốn sách
+  * Ngày mượn sách
+  * Số ngày trả trễ
+
 ## 8.User Control Quản lý nhân viên (Admin)
 ### 8.1.Tổng quan
 - UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
