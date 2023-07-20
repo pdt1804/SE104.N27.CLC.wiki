@@ -39,7 +39,7 @@
   + Báo cáo sách mượn theo thể loại: Thêm/Xóa/In báo cáo
 - Quản lý người dùng
   + Quản lý người dùng: Thêm/Xóa/Sửa/Tìm kiếm
-  + Quản lý nhóm người dùng: Thêm/Xóa/Sửa/Tìm kiếm
+  + Quản lý nhóm người dùng: Thêm/Xóa/Sửa/Tìm kiếm/Phân quyền cho nhóm người dùng
 - Quản lý các quy định của thư viện: Sửa
 - Một số yêu cầu khác
   + Đăng nhập vào ứng dụng.
@@ -748,21 +748,21 @@
 + B6: Kết thúc
 ### 3.3.2 Quản lý nhóm người dùng
 ### Biểu mẫu và Sơ đồ thuật toán
-![image](https://github.com/pdt1804/CNPM/assets/92604333/04ac8109-f406-44f2-b5d0-1742c52f0adc)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/30607660-1557-4e03-bdae-98723c6a5921)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/fb6f8ba9-4d5a-40ed-8e42-f0ab602ca9a9)
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/c5c5bdfe-dd82-462b-8c46-b7113628864c)
 #### 3.3.2.1 Thêm nhóm người dùng
 ##### 3.3.2.1.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/c77847f7-4f5e-4496-8943-68de01f84362)
 ##### 3.3.2.1.2 Mô tả luồng dữ liệu
-+ D1: Nhập thông tin nhóm người dùng (các trường thuộc tính của table ND)
++ D1: Nhập thông tin nhóm người dùng và chọn chức năng cho nhóm (các trường thuộc tính của table ND)
 + D2: Không có
 + D3: idNND
 + D4: D1
 + D5: Không có
 + D6: thông báo thành công hay không thành công
 ##### 3.3.2.1.3 Thuật toán
-+ B1: Nhập thông tin nhóm người dùng (nhập đủ các trường thuộc tính) từ người dùng
++ B1: Nhập thông tin nhóm người dùng và chức năng cho nhóm (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu idNND của tất cả các thanh ghi trong table
 + B4: Kiểm tra tính đúng đắn của dữ liệu và xem idNND có trùng với idNND của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
@@ -781,7 +781,7 @@
 + D5: Không có
 + D6: thông báo thành công hay không thành công
 ##### 3.3.2.2.3 Thuật toán
-+ B1: Nhập idNND muốn chỉnh sửa và chỉnh sửa thông tin tài khoản (nhập đủ các trường thuộc tính) từ người dùng
++ B1: Nhập idNND muốn chỉnh sửa và chỉnh sửa thông tin cần thiết (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy tất cả các dữ liệu trong table NND của tất cả các thanh ghi trong table
 + B4: Kiểm tra tính đúng đắn của dữ liệu và xem idNND đã nhập có trùng với idNND của các thanh ghi đã lấy trong database hay không, nếu không trùng chuyển tới B6
@@ -824,7 +824,43 @@
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B6: Kết thúc
-
+#### 3.3.2.5 Phân quyền cho nhóm người dùng
+##### 3.3.2.5.1 Phân quyền dựa trên nhóm người dùng có sẵn
+###### 3.3.2.5.1.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/f2297a6a-95a2-4b6b-8dc3-6c2317b6e35a)
+###### 3.3.2.5.1.2 Mô tả luồng dữ liệu
++ D1: Chọn nhóm người dùng và chức năng
++ D2: Không có
++ D3: idNND + idChucnang
++ D4: D3
++ D5: D4
++ D6: Không có
+###### 3.3.2.5.1.3 Thuật toán
++ B1: Chọn nhóm người dùng có sẵn và chọn chức năng
++ B2: Mở kết nối cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Phân quyền cho nhóm người dùng và lưu dữ liệu xuống database
++ B5: Trả về tất cả dữ liệu ở B4
++ B6: Đóng kết nối cơ sở dữ liệu
++ B6: Kết thúc
+##### 3.3.2.5.2 Phân quyền dựa cho nhóm người dùng mới 
+###### 3.3.2.5.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/931bcc16-a4dc-4cae-a434-a676005111f5)
+###### 3.3.2.5.2.2 Mô tả luồng dữ liệu
++ D1: Nhập thông tin nhóm người dùng và chọn chức năng cho nhóm (các trường thuộc tính của table ND)
++ D2: Không có
++ D3: idNND
++ D4: D1
++ D5: Không có
++ D6: thông báo thành công hay không thành công
+###### 3.3.2.5.2.3 Thuật toán
++ B1: Nhập thông tin nhóm người dùng và chức năng cho nhóm (nhập đủ các trường thuộc tính) từ người dùng
++ B2: Thiết lập kết nối với cơ sở dữ liệu
++ B3: Lấy dữ liệu idNND của tất cả các thanh ghi trong table
++ B4: Kiểm tra tính đúng đắn của dữ liệu và xem idNND có trùng với idNND của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
++ B5: Nếu không trùng thì lưu xuống database
++ B6: Đóng kết nối cơ sở dữ liệu
++ B7: Thông báo thêm thành công/thất bại và kết thúc
 
 ## 3.4 Quản lý mượn trả sách
 ### Biểu mẫu và sơ đồ thuật toán
