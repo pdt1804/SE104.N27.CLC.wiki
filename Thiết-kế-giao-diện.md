@@ -446,33 +446,113 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Textbox nhập ngày tháng năm trong trường hợp lọc theo ngày tháng
   * Button Lọc: xác nhận nhập/chọn xong và bắt đầu tìm kiếm trong List các đối tượng bên dưới, nếu đúng tên hoặc có đối tượng trong hệ thống, List bên dưới sẽ chỉ hiển thị duy nhất các đối tượng mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống 
 
-## 5.User Control Quản lý thuê sách 
-- UC này hiển thị thông tin về các cuốn sách mà người dùng đang mượn như tên sách, ngày mượn, hạn trả sách, số tiền cọc và số tiền phải trả khi trả sách muộn... 
-### 5.1.List Sách đang cho thuê
-- Là 1 Panel hiển thị danh sách các sách hiện đang được cho thuê theo hàng, mỗi hàng là thông tin của 1 sách đang cho thuê
-- Các thông tin hiển thị bao gồm ảnh bìa sách và tên sách đang được thuê
-- Thông tin sách là 1 UC bao gồm các trường:
-  * PictureBox ảnh bìa sách
-  * Label tên sách
-  * Label tên tác giả
-#### UC Chi tiết sách đang thuê
-- Hiển thị các thông tin chi tiết của cuốn sách đang cho thuê, các thông tin bao gồm:
-  * PictureBox ảnh bìa sách
-  * Mã sách: mã của sách đang cho thuê
-  * Tên sách: tên của sách đang cho thuê
-  * Giá thuê
-  * Ngày thuê: ngày mà khách hàng đến thuê sách
-  * Hạn trả sách: hạn khách phải hoản trả sách cho cửa hàng
-  * Mã khách thuê: Mã của khách hàng đang thuê
-  * Tên khách thuê
-- Button close: đóng UC Chi tiết và quay trở lại giao diện UC quản lý sách
+## 5.User Control Quản lý Độc giả
+
+- UC này hiển thị thông tin về các độc giả và loại độc giả của thư viện 
+### 5.1.Giao diện Quản lý Độc giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/530e3ff3-1476-4fd3-8cfe-e878b7ad6f29)
+
+- Gồm 1 datagridview hiển thị danh sách các độc giả của thư viện theo hàng, mỗi hàng là thông tin của 1 độc giả, button thêm độc giả, textbox tìm kiếm độc giả theo mã/tên và button refresh để load lại gridview độc giả
+- Các thông tin hiển thị trên gridview bao gồm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/a090f646-10f2-4989-bcc3-d74ed01dc89b)
+
+  * Mã độc giả
+  * Tên độc giả
+  * Loại độc giả
+  * Số Sách đang mượn
+  * Ngày hết hạn mượn sách
+  * Tổng nợ tính đến hiện tại
+  * Button Edit: khi bấm vào sẽ hiện form Edit độc giả, cho phép sửa thông tin độc giả hiện tại
+  * Button Delete: khi bấm vào sẽ xóa độc giả đang chọn
+- Ngoài ra khi bấm vào một dòng bất kỳ trên gridview thông tin độc giả, form Info độc giả sẽ xuất hiện, cung cấp các thông tin chi tiết về độc giả hiện tại 
+#### Form Info Độc giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/58d213f5-8b8f-4985-8844-6325b7d62c37)
+
+- Hiển thị các thông tin chi tiết của độc giả đang chọn, xuất hiện khi người dùng click vào 1 dòng thông tin độc giả trên gridview, các thông tin bao gồm:
+##### Phần Thông tin độc giả
+  * Mã độc giả: mã của độc giả đang chọn
+  * Họ Tên độc giả
+  * Loại độc giả: sinh viên, giáo viên...
+  * Ngày sinh
+  * Địa chỉ
+  * Email đăng ký độc giả
+  * Ngày lập thẻ: ngày mà độc giar đăng ký thẻ thành viên
+  * Ngày hết hạn của thẻ độc giả
+  * Tổng nợ hiện tại của độc giả
+- Button sửa thông tin: khi nhấn vào sẽ mở form Edit thông tin độc giả
+##### Phần thông tin Các sách độc giả đã mượn: 
+- Là 1 datagridview hiển thị thông tin các sách độc giả đã mượn, bao gồm:
+  * Số phiếu mượn
+  * Mã cuốn sách cụ thể độc giả đã mượn
+  * Tên cuốn sách
+  * Ngày mượn sách
+  * Hạn trả sách 
+  * Ngày độc giả trả sách thực tế
+  * Số tiền phạt cho việc trả trễ
+- Button close: đóng UC Chi tiết và quay trở lại giao diện UC quản lý độc giả
+
+#### Form Sửa thông tin độc giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/1f0ad0b2-b503-4502-a019-6b915f490b84)
+
+- Cho phép người dùng chỉnh sửa thông tin mà độc giả đã đăng ký
+- Việc chỉnh sửa tuy là quyền của thủ thư, tuy nhiên chỉ thực hiện chỉnh sửa khi có yêu cầu thay đổi thông tin từ độc giả cụ thể và được cung cấp đaày đủ thông tin cần thiết
+#### Các trường thông tin chỉnh sửa
+- Gồm các label chú thích tên nội dung thông tin của trường thông tin cần nhập và textbox để nhập nội dung, nếu là nội dung không thể tự chỉnh sửa sẽ là label hiển thị thông tin nội dung 
+  * Mã độc giả: đây là trường được tạo tự động bởi hệ thống khi người dùng đăng ký mới, không thể tự ý chỉnh sửa
+  * Họ Tên độc giả: cho phép chỉnh sửa họ tên độc giả
+  * Ngày sinh: là datetimepicker cho phép chỉnh suẳ ngày sinh
+  * Loại độc giả: là combobox cho phép chuyển đổi loại độc giả
+  * Địa chỉ của độc giả
+  * Email của độc giả: đây là trường bắt buộc nhập để reset mật khẩu sau này
+  * Ngày lập thẻ và ngày hết hạn thẻ: đây là 2 trường được ghi nhận và tính toán tự động khi độc giả đăng ký tài khoản, không thể sửa
+- Button lưu: kiểm tra các trường thông tin đã đầy đủ chưa, nếu chưa lập tức thông báo người dùng thông tin bị thiếu, ngược lại lưu thông tin thay đổi và đóng form
+
+### 5.2.Giao diện Quản lý Loại Độc giả
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/24a240c8-3143-4c5b-8854-1502975bee21)
+
+- Gồm 1 datagridview hiển thị danh sách các loại độc giả của thư viện theo hàng, mỗi hàng là thông tin của 1 loại độc giả, button thêm loại độc giả, textbox tìm kiếm loại độc giả theo mã/tên và button refresh để load lại gridview loại độc giả
+- Các thông tin hiển thị trên gridview bao gồm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/f78e9c5f-5b91-46e2-a689-e0efcfc96883)
+
+  * Mã loại độc giả
+  * Tên loại độc giả
+  * Button delete loại độc giả
+- Ngoài ra khi click vào một hàng thông tin trên grid, form Chỉnh sửa thông tin loại độc giả sẽ xuất hiện, cho phép sửa tên loại độc giả 
+#### 5.2.1.Form Sửa loại độc giả 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/00a0623c-b51c-487b-882a-2e5a75751a85)
+
+- Cho phép sửa tên loại độc giả, bao gồm các thành phần:
+  * Mã loại độc giả được tạo tự động, không thể sửa
+  * Tên loại độc giả có thể sửa
+  * Button Lưu thông tin chỉnh sửa
+
+#### 5.2.1.Form Thêm loại độc giả 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/27895919-2ff2-4e7b-bc60-4da5206cb6a0)
+
+- Cho phép thêm loại độc giả mới, bao gồm các thành phần:
+  (* Mã loại độc giả được tạo tự động)
+  * Tên loại độc giả mới
+  * Button Lưu thông tin 
+
 ### 5.2.Chức năng Refresh
-- Là một button thực hiện việc tải lại List Sách đang cho thuê, nhằm cập nhật lại thông tin các sách đang cho thuê tính đến hiện tại
+![image](https://github.com/pdt1804/CNPM/assets/121101254/72960241-7898-4893-903d-92c15c2deb0e)
+
+- Là một button thực hiện việc tải lại thông tin trên Datagridview, nhằm cập nhật lại thông tin tính đến hiện tại
 ### 5.3.Thanh tìm kiếm
-- cho phép tìm sách đang được cho thuê (các sách chưa được thuê sẽ không hiển thị dù có nhập đúng mã hoặc tên sách lưu trên hệ thống
+- cho phép tìm kiếm thông tin độc giả hoặc loại độc giả
 - Các trường và Element bao gồm:
-  * Textbox nhập mã/tên sách: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List các sách đang cho thuê, nếu đúng tên hoặc có sách, List bên dưới sẽ chỉ hiển thị duy nhất 1 sách mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có sách đang tìm/mã sai
+  * Textbox nhập mã/tên đối tượng: nhập mã sách hoặc tên sách cần tìm vào trường này để thực hiện tìm kiếm
+  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm trong List , nếu đúng tên , List bên dưới sẽ hiển thị đối tượng mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống, button này có thể có hoặc không, nếu không có thì hệ thống sẽ tự động tìm kiếm dựa trên thông tin nhập vào textbox tìm kiếm
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/aa2c5c37-3dfd-4d25-a6db-bea393a4f251)
 
 ## 6.User Control Lịch sử mượn sách
 - UC này hiển thị danh sách các sách mà khách hàng cụ thể đã mượn trong quá khứ và hiện tại, bao gồm cả thông tin về sách đã trả và sách chưa trả. 
