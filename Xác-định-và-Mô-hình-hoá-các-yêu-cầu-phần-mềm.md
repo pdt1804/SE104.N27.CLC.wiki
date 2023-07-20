@@ -32,14 +32,14 @@
   + Quản lý cuốn sách: Tìm kiếm
   + Quản lý tác giả: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý thể loại sách: Thêm/Xóa/Sửa/Tìm kiếm
-  + Quản lý phiếu nhập sách: Thêm/Tìm kiếm
+  + Quản lý phiếu nhập sách: Thêm/Tìm kiếm/In phiếu nhập sách
 - Quản lý phiếu mượn trả
   + Cho mượn sách: Thêm phiếu mượn/Thay đổi trạng thái phiếu
   + Nhận trả sách: Thay đổi trạng thái phiếu mượn
-  + Lập phiếu thu: Thêm phiếu thu 
+  + Lập phiếu thu: Thêm phiếu thu/In phiếu thu 
 - Quản lý báo cáo 
-  + Báo cáo sách trả trễ: Thêm
-  + Báo cáo sách mượn theo thể loại: Thêm/Xóa
+  + Báo cáo sách trả trễ: Thêm/In báo cáo
+  + Báo cáo sách mượn theo thể loại: Thêm/Xóa/In báo cáo
 - Quản lý người dùng
   + Quản lý người dùng: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý nhóm người dùng: Thêm/Xóa/Sửa/Tìm kiếm
@@ -263,10 +263,12 @@
 + B1: Nhập thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
-+ B4: Kiểm tra tính đúng đắn của dữ liệu vừa nhập, nếu sai chuyển xuống B6
++ B4: Kiểm tra tính đúng đắn của dữ liệu vừa nhập, nếu sai chuyển xuống B8
 + B5: Nếu không trùng thì lưu dữ liệu xuống database
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Thông báo thêm thành công/thất bại và kết thúc
++ B6: Kiểm tra người dùng có muốn in phiếu, nếu không chuyển xuống B8
++ B7: Nếu có in phiếu nhập sách
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Thông báo thêm thành công/thất bại và kết thúc
 ###### 3.2.1.1.1.2 Thêm sách đã có
 ###### 3.2.1.1.1.2.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/b0bca807-2ec3-4518-83ef-99e1a859c255)
@@ -281,10 +283,12 @@
 + B1: Chọn sách đã có và nhập số lượng sách cần thêm
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
-+ B4: Kiểm tra tính đúng đắn của dữ liệu vừa nhập, nếu sai chuyển đến B6
-+ B5: Nếu đúng lưu dữ liệu vừa nhập xuống database
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Thông báo thêm thành công/thất bại và kết thúc
++ B4: Kiểm tra tính đúng đắn của dữ liệu vừa nhập, nếu sai chuyển xuống B8
++ B5: Nếu không trùng thì lưu dữ liệu xuống database
++ B6: Kiểm tra người dùng có muốn in phiếu, nếu không chuyển xuống B8
++ B7: Nếu có in phiếu nhập sách
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Thông báo thêm thành công/thất bại và kết thúc
 ##### 3.2.1.1.2 Lấy ra tất cả sách đã có (Yêu cầu về hiển thị)
 ###### 3.2.1.1.2.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/735305e7-c13e-4a24-bbc8-cf3a939f08cf)
@@ -624,11 +628,12 @@
 + B1: Nhập thông tin sách (nhập đủ các trường thuộc tính) từ người dùng
 + B2: Thiết lập kết nối với cơ sở dữ liệu
 + B3: Lấy dữ liệu maSach của tất cả các thanh ghi trong table
-+ B4: Kiểm tra tính đúng đắn của dữ liệu và xem maSach có trùng với maSach của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B6
++ B4: Kiểm tra tính đúng đắn của dữ liệu và xem maSach có trùng với maSach của các thanh ghi đã lấy trong database hay không, nếu trùng chuyển tới B8
 + B5: Nếu không trùng thì lưu sách và phiếu nhập xuống database 
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Thông báo thêm thành công/thất bại và kết thúc
-
++ B6: Kiểm tra người dùng có muốn in phiếu, nếu không chuyển xuống B8
++ B7: Nếu có in phiếu nhập sách
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Thông báo thêm thành công/thất bại và kết thúc
 #### 3.2.6.2 Tìm kiếm Phiếu nhập sách
 ##### 3.2.6.2.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/6dfe1973-52ea-4824-9858-5c942143dce9)
