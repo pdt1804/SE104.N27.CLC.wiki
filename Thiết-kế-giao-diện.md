@@ -707,92 +707,111 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
   * Ngày mượn sách
   * Số ngày trả trễ
 
-## 8.User Control Quản lý nhân viên (Admin)
-### 8.1.Tổng quan
-- UC này cho phép người dùng quản lý thông tin về nhân viên của mình, bao gồm tên nhân viên, địa chỉ, số điện thoại, email, lịch sử đăng nhập, lịch làm việc và số ngày nghỉ phép...
-- Cho phép việc xóa nhân viên khỏi hệ thống 
-- Không cho phép việc thêm/sửa thông tin nhân viên, việc thêm/sửa thông tin của từng nhân viên chỉ có thể thực hiện khi đăng ký/đăng nhập với tư cách nhân viên và đến UC Cài đặt
-- Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách quản trị viên
-### 8.2.List thông tin nhân viên
-- List thông tin nhân viên hiển thị tất cả các khách hàng dưới dạng ảnh đại diện và tên nhân viên
-- Các thông tin chi tiết như mã nhân viên, email, sđt sẽ được hiển thị bởi UC chi tiết nhân viên khi click vào ảnh đại diện trên List nhân viên
-- KHÔNG cho phép chỉnh sửa thông tin nhân viên
-##### 8.2.1.UC Chi tiết nhân viên
-  + Cung cấp thông tin chi tiết của một nhân viên bất kì
-  + Xuất hiện khi người dùng ấn vào ảnh đại diện trên List thông tin nhân viên
-- Các trường thông tin hiển thị và element 
-###### Các trường hiển thị thông tin
-- Là tập hợp các element: 
-  + Panel bao bên ngoài toàn bộ element của 1 trường nhằm giới hạn phạm vi và tạo tính thẩm mỹ 
-  + Label chú thích tên trường thông tin đang hiển thị
-  + Label hiển thị thông tin (tên, mã nhân viên...)
-###### Thông tin chi tiết nhân viên
-  * Tên nhân viên: hiển thị tên của nhân viên được chọn trong list,mỗi nhân viên có 1 mã khác nhau
-  * User name: nickname của nhân viên đặt, khác với tên đầy đủ
-  * Giới tính: nam/nữ
-  * Địa chỉ cụ thể của nhân viên
-  * Số CMND/CCCD của nhân viên để định danh và đăng ký các dịch vụ phúc lợi
-  * Email: Email nhân viên đã dùng để đăng ký tài khoản 
-  * Mật khẩu: mật khẩu của tài khoản nhân viên đã đăng ký
-  * PictureBox Ảnh đại diện: hiển thị ảnh đại diện của nhân viên, ảnh được lưu vào cơ sở dữ liệu khi nhân viên chọn ảnh đăng kí tài khoản
-  * Button xóa: xóa tài khoản nhân viên khỏi hệ thống
-  * Button Back: thoát UC Thông tin chi tiết
-##### 8.2.2.Thanh tìm kiếm nhân viên
-- Dùng để tìm kiếm nhân viên theo tên và mã nhân viên
-- Các trường và Element bao gồm:
-  * Textbox nhập mã/tên nhân viên: nhập mã hân viênn hoặc tên nhân viên cần tìm vào trường này để thực hiện tìm kiếm
-  * Button OK: xác nhận nhập xong và bắt đầu tìm kiếm, nếu đúng tên hoặc có nhân viên, List bên dưới sẽ chỉ hiển thị duy nhất thông tin 1 nhân viên mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống và thông báo không có nhân viên đang tìm/mã sai
-##### 8.2.3.List thông tin nhân viên
-- Là 1 Panel hiển thị danh sách các tài khoản nhân viên theo hàng, mỗi hàng là thông tin của 1 tài khoản nhân viên
-- Các thông tin hiển thị bao gồm ảnh đại diện và tên nhân viên (Nickname/username)
-- Thông tin nhân viên là 1 UC bao gồm các trường:
-  * PictureBox ảnh đại diện
-  * Label user name
-  * LinkLabel Tổng quan làm việc: hiển thị UC tổng quan làm việc của nhân viên tương ứng
- - Khi click vào ảnh đại diện, UC thông tin chi tiết nhân viên sẽ xuất hiện
-### 8.3.UC Tổng quan làm việc
-#### Vai trò
-- Cho phép theo dõi thông tin làm việc của nhân, bao gồm lịch sử đăng nhập, lịch làm việc...nhằm mục đích chấm công
-- Đây là thống kê ghi nhận bởi ứng dụng, KHÔNG thể sửa hoặc xóa thông tin
-- Xuất hiện khi click vào label Tổng quan làm việc của từng nhân viên hiển thị trên list thông tin nhân viên
-#### Các trường thông tin
-##### 1.Cụm hiển thị thông tin
-- Là tập hợp các trường thông tin gồm các label chú thích thông tin và label hiển thị thông thông tin tương ứng
-  + Bao gồm các trường:
-    * Mã nhân viên
-    * Tên nhân viên 
-    * Bảng lịch làm việc trong tuần
-    * Tổng ngày làm việc trong tháng hiện tại 
-    * Số ngày nghỉ phép
-##### 2.Lịch sử đăng nhập
-- Hiển thị lịch sử đăng nhập ứng dụng chi tiết theo ngày giờ bằng DatagridView
-- Các thông tin hiển thị bao gồm:
-  * Ngày đăng nhập 
-  * Thời điểm đăng nhập (trong ngày)
-  * Thời gian làm việc trên tài khoản (theo giờ trong ngày)
-  * Thời điểm thoát ứng dụng
-
-## 9.User Control Chấm công (Nhân viên) 
+## 9.User Control Quản lý Người dùng (Admin)
 ### 9.1.Tổng quan
-- Hiển thị các thông tin người dùng về thời gian đăng nhập app, thời gian làm việc trên app trong ngày, lịch làm việc trong tuần và thống kê về số ngày làm việc của người dùng theo tuần trở lên 
-- Giúp nhân viên theo dõi thời gian làm việc của mình trên app 
-- Các thông số được thống kê trong UC này được ghi lại tự dộng bởi hệ thống, KHÔNG thể xóa/chỉnh sửa
-- Khi người dùng đăng nhâp/thoát phiên làm việc, hệ thống sẽ tự động lưu lại thông tin phiên làm việc và hiển thị các thay đổi tại UC này
-- Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách nhân viên
-### 9.2.Các thông tin hiển thị
-#### 9.2.1.Lịch sử đăng nhập
-- Hiển thị lịch sử đăng nhập ứng dụng chi tiết của người dùng theo ngày giờ bằng DatagridView
-- Các thông tin hiển thị bao gồm:
-  * Ngày đăng nhập 
-  * Thời điểm đăng nhập (trong ngày)
-  * Thời gian làm việc trên tài khoản (theo giờ trong ngày)
-  * Thời điểm thoát ứng dụng
-#### 9.2.2.Cụm hiển thị thông tin
-- Là tập hợp các trường thông tin gồm các label chú thích thông tin và label hiển thị thông thông tin tương ứng
-  + Bao gồm các trường:
-    * Bảng lịch làm việc trong tuần
-    * Tổng ngày làm việc trong tháng hiện tại 
-    * Số ngày nghỉ phép trong tháng
+- UC này cho phép Admin quản lý thông tin tài khoản nhân viên của mình và độc giả, bao gồm quản lý theo tài khoản người dùng và nhóm người dùng
+- Cho phép việc thêm/xóa/sửa thông tin tài khoản nhân viên hoặc độc giả trên hệ thống 
+- Là UC chỉ xuất hiện giao diện Home khi người dùng đăng nhập với tư cách quản trị viên
+
+### 9.2.Giao diện quản lý người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/3e7138f3-ae5b-49e9-820a-849d09060cc1)
+
+- Datagridview thông tin Người dùng hiển thị tất cả các tài khoản hiện có trong hệ thống của cả nhân viên và độc giả, bao gồm các cột thông tin cơ bản quan trọng 
+  * Mã người dùng 
+  * Tên người dùng
+  * Chức vụ (vai trò người dùng tương ứng các quyền quản lý)
+  * Tên đăng nhập
+  * Nhóm người dùng bao gồm quản lý, thủ thư hoặc độc giả
+  * Button Chỉnh sửa thông tin người dùng: khi click vào button này, form chỉnh sửa thông tin tài khoản người dùng sẽ xuất hiện
+  * Tick box chọn: cho phép tick vào 1 hoặc nhiều tài khoản để thực hiện việc xóa người dùng bằng button Xóa người dùng ở trên
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/d0ed169a-39db-46f3-aa9e-a079830cee45)
+
+
+- Các thông tin chi tiết như email, sđt, ngày sinh...sẽ được hiển thị bởi Form thông tin người dùng khi click vào một hàng bất kì trên List tài khoản người dùng
+
+##### 9.2.1.Form Thông tin người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/bb8a53c8-a794-400c-a182-3adc96f56a02)
+
+  + Cung cấp thông tin chi tiết của một người dùng bất kì
+  + Xuất hiện khi người dùng ấn vào một dòng bất kì trên List thông tin tài khoản người dùng
+- Các trường thông tin hiển thị và element 
++ Thông tin chi tiết nhân viên
+  * Mã người dùng: hiển thị mã người dùng được chọn trong list,mỗi người dùng có 1 mã khác nhau và được tạo tự động bởi hệ thống khi đăng ký/ tạo tài khoản người dùng mới
+  * User name: nickname của nhân viên đặt, khác với tên đầy đủ
+  * Nhóm người dùng mà tài khoản này thuộc về
+  * Họ tên người dùng
+  * Ngày sinh
+  * Chức vụ của người dùng đang xét
+  * Tên đăng nhập vào hệ thống
+- Button sửa thông tin: khi ấn vào sẽ hiện form Sửa thông tin người dùng
+
+##### 9.2.2.Thanh tìm kiếm 
+- Dùng để tìm kiếm thông tin người dùng hoặc nhóm người dùng theo tên và mã 
+- Các trường và Element bao gồm:
+  * Textbox nhập mã/tên người dùng/nhóm người dùng: nhập mã hoặc tên người dùng/nhóm người dùng cần tìm vào trường này để thực hiện tìm kiếm, hệ thống sẽ tự động tìm kiếm theo thông tin nhập vào nếu đúng tên hoặc có người dùng, List bên dưới sẽ hiển thị thông tin tài khoản mà người dùng đang tìm, nếu không có/ sai mã, list bên dưới sẽ trống
+ 
+##### 9.2.3.Form Thêm người dùng mới
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/594c72e4-a78b-4c75-b565-5f472f2de210)
+
+- Cho phép tạo và thêm 1 tài khoản người dùng mới vào hệ thống
+- Thông tin người dùng bao gồm các trường:
+  * Họ tên người dùng
+  * Nhóm người dùng mà tài khoản này thuộc về (Admin/thủ thư/độc giả)
+  * Ngày sinh
+  * Chức vụ 
+  * Tên đăng nhập
+  * Mật khẩu
+- Button Lưu thông tin người dùng
+
+##### 9.2.4.Form Sửa thông tin người dùng
+- Cho phép sửa thông tin người dùng được chọn cũng như cho phép đặt lại mật khẩu người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/b2f8b88b-4159-4901-bee2-639e36f23d0f)
+
+- Các trường thông tin gồm:
+  * Họ tên người dùng: cho phép chỉnh sửa họ tên
+  * Nhóm người dùng: là thiết lập lúc đăng ký/ tạo người dùng mới, không thể sửa đổi
+  * Ngày sinh
+  * Email
+  * Chức vụ hiện tại
+- Button Reset mật khẩu: chuyển người dùng đến giao diện đổi mật khẩu cho tài khoản đang chọn
+- Button Lưu: lưu các thông tin thay đổi 
+
+### 9.3.Giao diện quản lý nhóm người dùng 
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/9eb1e9c8-0142-45a0-b038-c522ca8b7f0c)
+
+- Giống hệt thiết kế của giao diện quản lý người dùng, nhưng là để quản lý , thêm - xóa - sửa nhóm người dùng của hệ thống, mỗi nhóm người dùng sẽ có những quyền hạn truy cập và quản lý riêng
+- Các trường thông tin trong DataGridView nhóm người dùng bao gồm:
+  * Mã nhóm người dùng
+  * Tên nhóm người dùng
+  * Button Edit mở form Sửa nhóm người dùng
+  * Button Del xóa nhóm người dùng đang chọn
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/aa9b0b78-18d6-4dc4-bc6e-bc892824d35a)
+
+##### 9.3.1.Form thông tin nhóm người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/e3769373-038c-41bd-b295-3d215066d483)
+
+- Hiển thị thông tin nhóm người dùng, bao gồm: mã nhóm, tên nhóm, list các quyền truy cập và quản lý các chức năng của app 
+
+##### 9.3.2.Form Sửa thông tin nhóm người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/f56e7d46-850a-4f7d-9da6-6c9cb4b52717)
+
+- Cho phép sửa thông tin tên nhóm người dùng và phân quyền các chức năng mà nhóm người dùng này có thể truy cập và quản lý, chính là các chức năng trên thanh menu của UC Home
+- Button lưu cho phép lưu các thay đổi 
+
+##### 9.3.3.Form Thêm nhóm người dùng
+
+![image](https://github.com/pdt1804/CNPM/assets/121101254/d369e40c-a00f-40f4-9efb-659171fa10b8)
+
+- Cho phép thêm một nhóm người dùng mới cũng như giới hạn các quyền truy cập các chức năng của nhóm mới 
 
 ## 10.User Control Cài đặt
 ### 10.1.Tổng quan
