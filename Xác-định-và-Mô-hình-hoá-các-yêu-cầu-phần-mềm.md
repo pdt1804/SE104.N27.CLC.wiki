@@ -19,7 +19,19 @@
 - Đọc giả đều biết sử dụng máy tính.
 
 # 2. Danh sách các yêu cầu phần mềm
-## 2.1 Yêu cầu nghiệp vụ
+## 2.1 Yêu cầu với từng đối tượng sử dụng
+### 2.1.1 Đối với độc giả
+#### Mỗi độc giả chỉ được mượn một số lượng sách nhất định (ràng buộc được thêm ở tính năng thêm phiếu mượn/trả) và trong khoảng thời gian nhất định
++ Việc truy cập dữ liệu phải được thực hiện một cách nhanh chóng, chính xác. Các thao tác phải thuận lợi, đơn giản. Độc giả có thể tra cứu sách trong thư viện cũng như xem được các phiếu mượn của bản thân.
++ Giao diện giữa người dùng và máy phải được thiết kế thân thiện, gọn và có tính thống nhất.
+### 2.2.2 Đối với người làm trong thư viện
++  Đảm bảo việc quản lý thông tin là chính xác và đầy đủ. 
++  Việc mượn trả tài liệu trở nên dễ dàng hơn, bỏ bớt được các khâu viết phiếu, tra cứu thủ công chậm chạp như trước kia. 
++  Giúp tiết kiệm được nhiều thời gian hơn cho cả độc giả và người quản lý trong các hoạt động mang tính thủ tục. 
++  Việc quản lý quá trình mượn trả sách trở nên dễ dàng hơn, người quản lý chỉ cần sử dụng một máy tính có kết nối vào cơ sở dữ liệu là có thể lấy ra các thông tin cần thiết. 
+### Từ các tiện lợi và các yêu cầu trên. Phần mềm quản lý thư viện được xây dựng bao gồm các nghiệp vụ bên dưới.
+## 2.2 Yêu cầu nghiệp vụ
+### 2.2.1 Đối với người làm trong thư viện
 - Quản lý độc giả
   + Quản lý loại độc giả: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý độc giả: Thêm/Xóa/Sửa/Tìm kiếm
@@ -41,11 +53,14 @@
   + Quản lý người dùng: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý nhóm người dùng: Thêm/Xóa/Sửa/Tìm kiếm/Phân quyền cho nhóm người dùng
 - Quản lý các quy định của thư viện: Sửa
-- Một số yêu cầu khác
-  + Đăng nhập vào ứng dụng.
-  + Thực hiện đổi mật khẩu sau khi đăng nhập thành công
-  + Quên mật khẩu
-## 2.2 Các sơ đồ thuật toán được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/18Nb5ow4eOlCZzXFN1Rl_bVmb7KcuCkvF)
+### 2.2.2 Đối với độc giả (Chỉ ở mức độ xem không có bất kỳ quyền thêm/xóa/sửa)
+- Quản lý phiếu mượn cá nhân (yêu cầu hiển thị các phiếu mượn)
+- Tra cứu sách trong thư viện
+### 2.2.3 Các yêu cầu chung
+- Đăng nhập vào ứng dụng.
+- Thực hiện đổi mật khẩu sau khi đăng nhập thành công
+- Quên mật khẩu
+## 2.3 Các sơ đồ thuật toán được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/18Nb5ow4eOlCZzXFN1Rl_bVmb7KcuCkvF)
 # 3. Mô hình hóa các yêu cầu phần mềm 
 ## 3.1 Quản lý độc giả 
 ### 3.1.1 Quản lý độc giả 
@@ -1089,7 +1104,7 @@
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
 
-## 3.8 Các yêu cầu chức năng khác của phần mềm dựa vào các nghiệp vụ trên.
+## 3.8 Các chức năng chung
 ### 3.8.1 Đăng nhập vào phần mềm
 #### 3.8.1.1 Sơ đồ luồng dữ liệu và sơ đồ thuật toán
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/84c37a01-4711-48af-a036-ff68f4f3a6f1)
@@ -1160,4 +1175,43 @@
 + B9: Nếu đúng cập nhật lại thông tin vào cơ sở dữ liệu
 + B10: Đóng kết nối cơ sở dữ liệu
 + B11: Thông báo thêm thành công/thất bại và kết thúc
+
+## 3.9 Các nghiệp vụ dành riêng cho độc giả
+### 3.9.1 Tra cứu sách
+#### 3.9.1.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/72d3d32c-fe46-4293-bf83-18d4b5593a5f)
+#### 3.9.1.2 Mô tả luồng dữ liệu:
++ D1: Nhập thông tin sách cần tìm
++ D2: Không có
++ D3: D1
++ D4: Các thông tin thỏa D3
++ D5: D4
++ D6: D5
+#### 3.9.1.2 Thuật toán
++ B1: Chọn loại thông tin cần tìm (Loại sách hay sách, tìm theo trường dữ liệu nào)
++ B2: Nhập thông tin cần tìm
++ B3: Mở kết nối cơ sở dữ liệu
++ B4: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B7
++ B5: Lấy tất cả dữ liệu thoả thông tin đã nhập
++ B6: Trả về tất cả dữ liệu ở B5
++ B7: Đóng kết nối cơ sở dữ liệu
++ B8: Kết thúc
+### 3.9.2 Quản lý phiếu mượn cá nhân (Xem các phiếu mượn - yêu cầu hiển thị)
+#### 3.9.2.1 Sơ đồ luồng dữ liệu
+![image](https://github.com/pdt1804/CNPM/assets/92604333/53c1e8b6-1110-4a37-ab10-a497108260c6)
+#### 3.9.2.2 Mô tả luồng dữ liệu
++ D1: idDG
++ D2: Không có
++ D3: danh sách phiếu mượn
++ D4: D3 + D1
++ D5: D4
++ D6: D5
+#### 3.9.2.3 Thuật toán
++ B1: Nhập thông tin tài khoản
++ B2: Mở kết nối với cơ sở dữ liệu
++ B3: Kiểm tra tính đúng đắn của dữ liệu, nếu sai chuyển đến B6
++ B4: Đăng nhập vào hệ thống với vai trò độc giả
++ B5: Lấy ra tất cả các phiếu mượn của độc giả vừa đăng nhập
++ B6: Đóng kết nối với cơ sở dữ liệu
++ B7: Kết thúc
 
