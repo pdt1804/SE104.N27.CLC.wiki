@@ -350,7 +350,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu mượn <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là độc giả đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
