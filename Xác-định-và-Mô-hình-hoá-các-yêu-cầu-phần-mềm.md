@@ -1271,3 +1271,14 @@ Hệ thống mặc định chia người làm trong thư viện thành hai nhóm
 + B6: Đóng kết nối với cơ sở dữ liệu
 + B7: Kết thúc
 
+## 3.10 Một số quy định
+Tài liệu cho chức năng thay đổi quy định của phần mềm 
+|STT|Nội dung quy định|
+|-|-|
+|QĐ1|Tuổi độc giả từ 18 đến 55. Thẻ có giá trị 6 tháng|
+|QĐ2|Chỉ nhận các sách xuất bản trong vòng 8 năm|
+|QĐ3|Số sách mượn tối đa là 5, Số ngày mượn tối đa là 7|
+|QĐ4|Đơn giá phạt 1000 vnd/ngày|
+|QĐ5|Kiểm tra số tiền thu (Số tiền thu có nhiều hơn số tiền nợ?)|
+|QĐ6|Thay đổi danh sách nhóm người dùng|
+|QĐ7|Người dùng thuộc nhóm người dùng Quản lý có thể thêm, xóa chức năng cho phép của các nhóm người dùng|
