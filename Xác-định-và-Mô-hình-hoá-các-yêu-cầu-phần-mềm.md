@@ -39,7 +39,7 @@
 - Quản lý sách
   + Quản lý tựa sách: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý sách: Thêm sách mới/ Thêm sách đã có/ Tìm kiếm
-  + Quản lý cuốn sách: Tìm kiếm
+  + Quản lý cuốn sách: Tìm kiếm/ **Nghiệp vụ thêm cuốn sách sẽ được tích hợp vào trong nghiệp vụ thêm sách**
   + Quản lý tác giả: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý thể loại sách: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý phiếu nhập sách: Thêm/Tìm kiếm/In phiếu nhập sách
