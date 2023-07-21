@@ -322,7 +322,8 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 ![quản lý phiếu mượn trả_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/b1af5547-35b8-41c5-bdcb-6eb28b7ed7b8)
 
-#### 4.1 Thêm
+### 4.1 Phiếu Mượn
+##### 4.1.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu mượn | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng mượn <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
