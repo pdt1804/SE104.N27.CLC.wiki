@@ -9,9 +9,8 @@
 ## 1.2 Hiện trạng nghiệp vụ
 - Nghiệp vụ Quản lý sách
 - Nghiệp vụ Quản lý độc giả
-- Nghiệp vụ Cho mượn sách.
-- Nghiệp vụ Nhận trả sách
-- Nghiệp vụ Lập phiếu thu tiền phạt.
+- Nghiệp vụ Quản lý mượn trả sách
+- Nghiệp vụ Quản lý phiếu thu
 - Nghiệp vụ Lập báo cáo thống kê.
 - Nghiệp vụ Quản lý nhân viên thư viện.
 ## 1.3 Hiện trạng tin học 
@@ -32,6 +31,8 @@
 ### Từ các yêu cầu trên. Thông qua các phân tích và tìm hiểu rút ra một số yêu cầu như sau
 ## 2.2 Yêu cầu nghiệp vụ
 ### 2.2.1 Đối với người làm trong thư viện
+![image](https://github.com/pdt1804/CNPM/assets/92604333/958d9fbb-5eb3-466d-baac-f516d107c968)
+
 - Quản lý độc giả
   + Quản lý loại độc giả: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý độc giả: Thêm/Xóa/Sửa/Tìm kiếm
@@ -60,7 +61,34 @@
 - Đăng nhập vào ứng dụng.
 - Thực hiện đổi mật khẩu sau khi đăng nhập thành công
 - Quên mật khẩu
-## 2.3 Các sơ đồ thuật toán được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/18Nb5ow4eOlCZzXFN1Rl_bVmb7KcuCkvF)
+## 2.3 Yêu cầu chất lượng
+### 2.3.1 Yêu cầu tiến hóa
+- Thay đổi quy định số tuổi tối thiểu - tối đa của độc giả
+- Thay đổi thời gian sử dụng thẻ độc giả
+- Thay đổi quy định tính tiền phạt
+- Thay đổi khoảng cách năm xuất bản
+- Thay đổi số lượng sách mượn tối đa và số ngày mượn tối đa
+- Thay đổi quy định lập phiếu thu tiền phạt (Có thu quá số tiền nợ hay không?)
+- Thay đổi danh sách các nhóm người dùng cũng như phân quyền cho từng nhóm.
+### 2.3.2 Yêu cầu tương thích
+- Lập phiếu thu tiền phạt
+- Lập phiếu nhập sách (nghiệp vụ thêm sách)
+- Lập phiếu báo cáo.
+
+**Xuất ra tập tin PDF và có thể in** 
+## 2.4 Yêu cầu hệ thống
+### 2.4.1 Yêu cầu bảo mật
+Hệ thống mặc định chia người làm trong thư viện thành hai nhóm người dùng: quản lý và thủ thư. Mỗi nhóm người dùng sẽ có các quyền hạn sau
+![image](https://github.com/pdt1804/CNPM/assets/92604333/1175a45d-0824-4ff3-b991-8c720a6ab838)
+### 2.4.2 Yêu cầu an toàn
+- Nghiệp vụ xóa: Tựa sách, độc giả, loại độc giả, người dùng, nhóm người dùng
+- Không cho phép xóa đầu sách: Còn đang chứa phiếu mượn
+- Không cho phép xóa độc giả và loại độc giả còn chứa các đối tượng đang tham chiếu
+- Không cho phép xóa nhóm người dùng đang có người dùng
+- Không cho phép xóa người dùng với vai trò độc giả và  không xóa người dùng "admin"
+- Không cho phép phân quyền và quản lý người dùng đối với các nhóm người dùng không được cấp quyền
+
+## 2.5 Các sơ đồ thuật toán được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/18Nb5ow4eOlCZzXFN1Rl_bVmb7KcuCkvF)
 # 3. Mô hình hóa các yêu cầu phần mềm 
 ## 3.1 Quản lý độc giả 
 ### 3.1.1 Quản lý độc giả 
@@ -1049,23 +1077,49 @@
 #### Báo cáo sách trả trễ
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/86c5e5ac-a53d-4adf-9a54-c24b51a1726a)
 ### 3.7.1 Tạo báo cáo
-#### 3.7.1.1 Sơ đồ luồng dữ liệu:
+#### 3.7.1.1 Báo cáo lượt mượn theo thể loại
+##### 3.7.1.1.1 Sơ đồ luồng dữ liệu:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/88fd2b33-2110-466e-afe5-349dcef717d2)
-#### 3.7.1.2 Mô tả luồng dữ liệu:
-+ D1: Chọn loại báo cáo và thời gian
+##### 3.7.1.1.2 Mô tả luồng dữ liệu:
++ D1: Tháng + Năm
 + D2: Không có
-+ D3: Các dữ liệu thoả D1
-+ D4: Không có
-+ D5: Không có
-+ D6: D3
-#### 3.7.1.3 Thuật toán
-+ B1: Chọn loại báo cáo và thời gian thống kê báo cáo
-+ B2: Mở kết nối cơ sở dữ liệu
-+ B3: Lấy tất cả dữ liệu và xử lí dữ liệu thoả yêu cầu ở B1
-+ B4: Trả về tất cả dữ liệu ở B3
-+ B5: Xuất phiếu báo cáo nếu người dùng cần, nếu không chuyển đến B6
-+ B6: Đóng kết nối cơ sở dữ liệu
-+ B7: Kết thúc
++ D3: Danh sách các phiếu mượn có ngày mượn trong tháng (D1) 
++ D4: D1 + thông tin thống kê theo từng thể loại có lượt mượn trong tháng (tên thể loại, số lượt mượn, tỉ lệ mượn) + tổng số lượt mượn.
++ D5: D4
++ D6: D5
+##### 3.7.1.1.3 Thuật toán
++ B1: Nhận D1 từ người dùng
++ B2: Kết nối cơ sở dữ liệu
++ B3: Đọc D3 từ bộ nhớ phụ
++ B4: Đếm số lượt mượn theo từng thể loại từ danh sách các phiếu mượn trong tháng (từ D3).
++ B5: Tính tổng số lượt mượn của tất cả các thể loại (≠ số phiếu mượn).
++ B6: Tính tỉ lệ mượn theo từng thể loại dựa vào số lượt mượn của từng thể loại và tổng số lượt mượn của tất cả các thể loại.
++ B7: Lưu D4 xuống bộ nhớ phụ
++ B8: Xuất D5 ra máy in
++ B9: Trả D6 cho người dùng
++ B10: Đóng kết nối cơ sở dữ liệu
++ B11: Kết thúc
+#### 3.7.1.2 Báo cáo sách trả trễ
+##### 3.7.1.2.1 Sơ đồ luồng dữ liệu:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/88fd2b33-2110-466e-afe5-349dcef717d2)
+##### 3.7.1.2.2 Mô tả luồng dữ liệu:
++ D1: Ngày báo cáo
++ D2: Không có
++ D3: Danh sách các phiếu mượn có ngày trả là NULL và ngày phải trả lớn hơn ngày báo cáo (D1) 
++ D4: D1 + thông tin thống kê tổng số lượng sách trả trễ (Tên sách, Ngày mượn, Số ngày trả trễ).
++ D5: D4
++ D6: D5
+##### 3.7.1.2.3 Thuật toán
++ B1: Nhận D1 từ người dùng
++ B2: Kết nối cơ sở dữ liệu
++ B3: Đọc D3 từ bộ nhớ phụ
++ B4: Tìm các sách trả trễ (từ D3).
++ B5: Lưu D4 xuống bộ nhớ phụ
++ B6: Xuất D5 ra máy in
++ B7: Trả D6 cho người dùng
++ B8: Đóng kết nối cơ sở dữ liệu
++ B9: Kết thúc
+
 ### 3.7.2 Xóa báo cáo (Chỉ áp dụng với báo cáo mượn theo thể loại)
 #### 3.7.2.1 Sơ đồ luồng dữ liệu
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/24b1a97d-1ae9-480e-9b43-ba2c88b2760a)
