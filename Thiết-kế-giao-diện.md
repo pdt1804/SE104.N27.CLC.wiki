@@ -1,6 +1,8 @@
 # UI dành cho ứng dụng quản lý thư viện
 ## Sơ đồ liên kết các màn hình:
-![image](https://github.com/pdt1804/CNPM/assets/92604333/a162ae8d-ba9c-4c65-aa15-4754997bf15c)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/87c79d7c-6c5f-4590-b964-34692d387ec0)
+
+
 
 Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
 Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin) và độc giả 
