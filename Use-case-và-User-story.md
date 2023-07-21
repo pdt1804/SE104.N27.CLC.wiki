@@ -117,8 +117,11 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Điểm mở rộng | Không có |
 
 ### 3. USECASE Quản lý sách
+**Thủ thư và Quản lí**
+![image](https://github.com/pdt1804/CNPM/assets/128351905/f913f099-b268-4b2e-9ec6-2e8f461898f3)
 
-![image](https://github.com/pdt1804/CNPM/assets/92604333/74d3da7b-dacc-4ac8-990d-03f3ed52fdaf)
+**Độc giả**
+![image](https://github.com/pdt1804/CNPM/assets/128351905/9cccdaaf-0493-4155-85bc-f49a6cec6787)
 
 #### 3.1 Tựa sách
 
@@ -212,7 +215,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Cuốn Sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -308,7 +311,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Phiếu nhập sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -394,7 +397,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 ### 7. USECASE Quản lý quy định
 
-### 8. USECASE Quản lí tài khoản
+### 8. USECASE Quản lí thông tin tài khoản
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
 
 #### 8.1 Đổi mật khẩu
