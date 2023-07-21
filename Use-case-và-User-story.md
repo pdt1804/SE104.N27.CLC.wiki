@@ -373,30 +373,10 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Mô tả | Cho phép người dùng in phiếu thu | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng sau: • Phiếu thu <br> 3. Chọn  đối tượng cần in phiếu thu <br> 4. Xác nhận in phiếu thu. <br> 5. Hệ thống đưa ra phương án in đối tượng. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
-| Dòng sự kiện phụ | Không có |
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo in thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 4.2 Gia hạn sách
-| Mô tả | Cho phép người dùng gia hạn phiếu mượn sách | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng mượn sách. 3. Chọn đối tượng cần gia hạn <br> 4. Thay đổi thời gian đổi trả sách. <br> 5. Hệ thống kiểm tra tính đúng đắn. <br> 6. Thông báo gia hạn phiếu mượn thành công.| 
-| Dòng sự kiện phụ | Nếu xác nhận không xóa thì quay lại dòng sự kiện 3. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo gia hạn thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 4.3 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu mượn theo tên đọc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách. <br> 2. Người dùng chọn chức năng mượn sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
 ### 5. USECASE Quản lý báo cáo
