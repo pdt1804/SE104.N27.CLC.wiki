@@ -398,6 +398,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 
 ### 7. USECASE Quản lý quy định
+![image](https://github.com/pdt1804/CNPM/assets/128351905/0f75c9fb-92ba-4da3-85d8-ca92b2122a97)
 
 ### 8. USECASE Quản lí thông tin tài khoản
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
