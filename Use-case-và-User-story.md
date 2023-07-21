@@ -101,11 +101,13 @@
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 
-#### 3. Người dùng
+#### 3. Độc giả
 * Có thông tin phiếu mượn sách.
 * Tra cứu thông tin sách.
 
-_**Đối với yêu cầu chung của quản lý, thủ thư và người dùng:**_
+* **Ngoài ra:** dựa trên yêu cầu tiến hóa của phần mềm. Một người sử dụng phần mềm có thể đóng cả vai trò độc giả cũng như nhân viên trong thư viện.
+
+_**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:**_
 * Đăng nhập vào ứng dụng
 * Quên mật khẩu
 * Thay đổi mật khẩu
