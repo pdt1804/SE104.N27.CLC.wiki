@@ -392,8 +392,20 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Điểm mở rộng | Không có |
 
 
-### 6. USECASE Quản lý quy định
+### 7. USECASE Quản lý quy định
 
+### 8. USECASE Quản lí tài khoản
+![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
+
+#### 8.1 Đổi mật khẩu
+| Mô tả | Cho phép người dùng chỉnh sửa mật khẩu của tài khoản | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng tài khoản <br> 2. Người dùng chọn chức năng sau: • Đổi mật khẩu <br> 3. Nhập thông tin yêu cầu (mật khẩu hiện tại, mật khẩu mới và xác nhận lại mật khẩu mới) <br> 4. Bấm vào button Lưu thay đổi. <br> 5. Hệ thống kiểm tra thông tin nhập vào, mật khẩu hiện tại đúng hay không, mật khẩu mới và xác nhận lại mật khẩu mới có giống nhau không <br> 6. Thông báo thành công khi đổi thành công hoặc thất bại khi đổi thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác đổi mật khẩu và trả về màn hình giao diện thông tin tài khoản. Nếu thông tin không đúng thì thông báo lỗi và yêu cầu nhập lại.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
+| Điểm mở rộng | Không có |
 
 
 
