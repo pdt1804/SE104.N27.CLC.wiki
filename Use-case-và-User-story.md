@@ -27,7 +27,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 ## II. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/2ba36af7-8fbc-41cf-bd10-46adf4172829)
+![image](https://github.com/pdt1804/CNPM/assets/128351905/d8ebfca1-0853-44b9-bb8f-aa159123c684)
 
 ### 2. USECASE Quản lý độc giả
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/b5ef3ade-05b2-4edb-be55-811fa087b3ac)
