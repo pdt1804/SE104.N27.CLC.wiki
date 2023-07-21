@@ -1,4 +1,6 @@
 # UI dành cho ứng dụng quản lý thư viện
+## Sơ đồ liên kết các màn hình:
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a162ae8d-ba9c-4c65-aa15-4754997bf15c)
 
 Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
 Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin) và độc giả 
@@ -866,8 +868,6 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
    * Button Hủy: Hủy việc nhập mã xác nhận đồng thời tắt Form Lấy mã xác nhận và chuyển người dùng về UC Cài đặt
 - Sau khi hoàn tất nhập mã xác nhận, người dùng sẽ được chuyển đến UC Đổi mật khẩu
 
-#### Sơ đồ liên kết các màn hình:
-![image](https://github.com/pdt1804/CNPM/assets/128351905/5aede727-976b-413e-b23a-12dc14146804)
 
 
 
