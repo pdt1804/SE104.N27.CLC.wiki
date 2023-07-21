@@ -40,7 +40,7 @@
 * Là một người quản lý tôi muốn tạo một bản báo cáo sách mượn theo thể loại để đánh giá sự phổ biến của thể loại từ đó đưa ra quyết định về việc cải thiện bộ sưu tập sách.
 * Là một người quản lý tôi muốn xóa bản báo cáo sách mượn theo thể loại vì báo cáo bị lỗi hoặc không chính xác
 * Là một người quản lý tôi muốn in bản báo cáo sách mượn theo thể loại để lưu trữ tài liệu và quản lý
-* Thêm một người dùng mới
+* Thêm một người dùng mới.
 * Là một người quản lý tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
 * Là một người quản lý tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
 * Là một người quản lý tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
@@ -52,6 +52,7 @@
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 
 #### 2. Thủ thư 
+
 * Là một người thủ thư tôi muốn thêm loại độc giả để nâng cao hiệu quả thủ thư thư viện.
 * Là một người thủ thư tôi muốn thay đổi thông tin loại độc giả để thủ thư danh sách loại độc giả hiệu quả dựa trên các tiêu chí khác nhau.
 * Là một người thủ thư tôi muốn xóa loại độc giả để cải thiện chất lượng dịch vụ tiêu dùng cho những loại độc giả khác.
@@ -93,7 +94,7 @@
 * Là một người thủ thư tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
 * Là một người thủ thư tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
 * Là một người thủ thư tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
-* Thêm nhóm người dùng mới
+* Thêm nhóm người dùng mới.
 * Là một người thủ thư tôi muốn xóa nhóm người dùng để sáp nhập hoặc tái tổ chức nhóm người dùng.
 * Là một người thủ thư tôi muốn thay đổi thông tin nhóm người dùng để thay đổi quyền truy cập và phân quyền
 * Là một người thủ thư tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và thủ thư dữ liệu.
@@ -104,7 +105,7 @@
 * Có thông tin phiếu mượn sách.
 * Tra cứu thông tin sách.
 
-* * Đối với yêu cầu chung của quản lý, thủ thư và người dùng:
+_**Đối với yêu cầu chung của quản lý, thủ thư và người dùng:**_
 * Đăng nhập vào ứng dụng
 * Quên mật khẩu
 * Thay đổi mật khẩu
