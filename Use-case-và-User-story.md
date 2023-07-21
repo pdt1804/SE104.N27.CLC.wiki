@@ -118,10 +118,12 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 ### 3. USECASE Quản lý sách
 **Thủ thư và Quản lí**
+
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/f913f099-b268-4b2e-9ec6-2e8f461898f3)
 
 **Độc giả**
-![image](https://github.com/pdt1804/CNPM/assets/128351905/9cccdaaf-0493-4155-85bc-f49a6cec6787)
+
+![image](https://github.com/pdt1804/CNPM/assets/128351905/b3405ffd-7e80-4592-badb-a9355531f968)
 
 #### 3.1 Tựa sách
 
