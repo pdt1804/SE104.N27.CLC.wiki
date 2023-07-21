@@ -550,7 +550,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -560,12 +560,21 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Click vào button edit của đối tượng mong muốn phân quyền <br> 4. Thay đổi thông tin quyền hạn của đối tượng đó. <br> 5. Xác nhận lưu quyền hạn của đối tượng. <br> 6. Hiển thị thông báo thành công lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã được cấp quyền hạn trước đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
 ### 7. USECASE Quản lý quy định thư viện
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/0f75c9fb-92ba-4da3-85d8-ca92b2122a97)
+
+| Mô tả | Cho phép người dùng thay đổi quy định của thư viện | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Thay đổi quy định <br> 2. Thay đổi quy định theo yêu cầu của người dùng <br> 3. Click vào button Lưu <br> 4. Hiển thị thông báo thành công lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
 
 ### 8. USECASE Quản lí thông tin tài khoản
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
