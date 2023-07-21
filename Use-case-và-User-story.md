@@ -344,6 +344,41 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
+### 4.2 Phiếu trả
+
+##### 4.2.1 Sửa trạng thái phiếu
+
+| Mô tả | Cho phép người dùng chỉnh sửa một trạng thái phiếu trả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu trả <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+### 4.3 Phiếu thu
+##### 4.3.1 Thêm
+| Mô tả | Cho phép người dùng thêm phiếu thu | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng • Phiếu thu <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 4.3.2 In phiếu
+
+| Mô tả | Cho phép người dùng in phiếu thu | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng sau: • Phiếu thu <br> 3. Chọn  đối tượng cần in phiếu thu <br> 4. Xác nhận in phiếu thu. <br> 5. Hệ thống đưa ra phương án in đối tượng. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
+| Dòng sự kiện phụ | Không có |
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo in thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
 #### 4.2 Gia hạn sách
 | Mô tả | Cho phép người dùng gia hạn phiếu mượn sách | 
 | --------------- | --------------- | 
