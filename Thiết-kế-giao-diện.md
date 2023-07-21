@@ -2,7 +2,20 @@
 ## Sơ đồ liên kết các màn hình:
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/87c79d7c-6c5f-4590-b964-34692d387ec0)
 
-
+## Danh sách các màn hình
+|STT|Màn hình|Loại màn hình|Chức năng|
+|-|-|-|-|
+||Màn hình đăng nhập|Nl|Đăng nhập vào phần mềm|
+||Màn hình cấp mã xác nhận|nl|Cấp mã xác nhận khi quên mật khẩu|
+||Màn hình đổi mật khẩu|nl|Cho phép người dùng đổi mật khẩu|
+||Màn hình trang chủ quản lý|Màn hình chính|Cho phép người dùng thực hiện thao tác với các công việc|
+||Màn hình thông tin tài khoản|Tc|Hiển thị thông tin người làm trong thư viện đang đăng nhập|
+||Màn hình quản lý độc giả|tc|Hiển thị danh sách độc giả, cho phép tìm kiếm độc giả và truy cập các tính năng thêm, sửa độc giả|
+||Màn hình thông tin độc giả|tc|Hiển thị thông tin độc giả và các sách đã mượn|
+||Màn hình Thêm thẻ độc giả|nl|Thêm độc giả mới|
+||Màn hình Sửa thẻ độc giả|nl|Sửa độc giả mới đã có|
+||Màn hình Quản lý loại độc giả|tc|Hiển thị danh sách loại độc giả, cho phép thêm, sửa loại độc giả|
+||Màn hình 
 
 Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
 Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin) và độc giả 
