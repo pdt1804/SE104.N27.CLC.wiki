@@ -1,6 +1,10 @@
 # UI dành cho ứng dụng quản lý thư viện
 ## Sơ đồ liên kết các màn hình:
+### Sơ đồ liên kết không chú thích
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/a3525e94-fb43-4bfd-b793-25e2d3943e3d)
+
+### Sơ đồ liên kết có chú thích
+![image](https://github.com/pdt1804/CNPM/assets/121101254/75204837-0aa9-45ef-913b-b5f164d264f1)
 
 ## Danh sách các màn hình
 |STT|Màn hình|Loại màn hình|Chức năng|
