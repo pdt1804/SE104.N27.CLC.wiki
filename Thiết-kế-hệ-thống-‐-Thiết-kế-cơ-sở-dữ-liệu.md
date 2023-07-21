@@ -286,11 +286,21 @@
 |7|tienphat|Tiền phạt mà đọc giả phải đóng nếu không trả sách đúng hạn(vnd/ngay)|1000|
 |8|QDKTTienthu| Có áp dụng quy định kiểm tra tiền thu không quá số nợ hay không(0: không, 1: có)|1|
 ### 4.19 tbCT_TacGia
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|Kiểu dữ liệu|
+|---|---------------|-------|-|-|
+|1|**matacgia**|Mã tác giả|Khóa chính|int|
+|2|**matuasach**|Mã tựa sách|Khóa chính|int|
 ### 4.20 tbPhanQuyen
+|STT|Tên thuộc tính| Diễn giải|Ràng buộc|Kiểu dữ liệu|
+|---|---------------|-------|-|-|
+|1|**manhomnguoidung**|Mã nhóm người dùng|Khóa chính|int|
+|2|machucnang|Mã chức năng||int|
+|3|tenmanhinh|Tên màn hình||varchar|
 
+## File .SQL được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/1bAieXH0-j2Yae1rSxwUT1Ej3WJBFb5sz)
 
-## 3. Phân tích một số vấn đề của cơ sở dữ liệu có thể gây khó hiểu
-### 3.1 Các bảng "Tựa sách", "Cuốn sách", "Sách"
+## 5. Phân tích một số vấn đề của cơ sở dữ liệu có thể gây khó hiểu
+### 5.1 Các bảng "Tựa sách", "Cuốn sách", "Sách"
 - Bảng "Tựa sách" sẽ đại diện cho nhan đề của sách
   + Ví dụ: Muôn kiếp nhân sinh
 - Bảng "Sách" là các Tựa sách đã được thêm + thời gian xuất bản + tập mấy (nếu có). Bảng "Sách" sẽ giải quyết vấn đề với một Tựa sách có nhiều tập, thời gian tái bản khác nhau.
