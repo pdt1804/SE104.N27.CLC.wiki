@@ -70,6 +70,7 @@
 - Thay đổi số lượng sách mượn tối đa và số ngày mượn tối đa
 - Thay đổi quy định lập phiếu thu tiền phạt (Có thu quá số tiền nợ hay không?)
 - Thay đổi danh sách các nhóm người dùng cũng như phân quyền cho từng nhóm.
++ Một nhóm người dùng có thể mang vai trò vừa là người làm trong thư viện và độc giả
 ### 2.3.2 Yêu cầu tương thích
 - Lập phiếu thu tiền phạt
 - Lập phiếu nhập sách (nghiệp vụ thêm sách)
@@ -479,6 +480,7 @@ Hệ thống mặc định chia người làm trong thư viện thành hai nhóm
 + B5: Trả về tất cả dữ liệu ở B4
 + B6: Đóng kết nối cơ sở dữ liệu
 + B7: Kết thúc
+#### 3.2.3.2 Thêm cuốn sách: Đã được tích hợp vào trong thêm sách
 
 ### 3.2.4 Quản lý Tác giả sách
 ### Biểu mẫu và sơ đồ thuật toán
