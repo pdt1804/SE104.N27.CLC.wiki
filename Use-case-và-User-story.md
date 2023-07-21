@@ -318,7 +318,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Điểm mở rộng | Không có |
 
 ### 4. USECASE Quản lý mượn trả sách
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/094fc6a5-cc59-4acf-aba4-d1971f63bb8c)
+![quản lý phiếu mượn trả](https://github.com/pdt1804/CNPM/assets/93442902/f73d52d8-3868-4b2c-8697-d09bc640f696)
 
 #### 4.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu mượn | 
