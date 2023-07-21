@@ -120,40 +120,192 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/74d3da7b-dacc-4ac8-990d-03f3ed52fdaf)
 
-#### 3.1 Thêm
-| Mô tả | Cho phép người dùng thêm các đối tượng vào danh sách sách, thể loại, tác giả | 
+#### 3.1 Tựa sách
+
+##### 3.1.1 Thêm
+| Mô tả | Cho phép người dùng thêm các đối tượng tựa sách | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tựa Sách <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-#### 3.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng danh sách sách, thể loại, tác giả | 
+##### 3.1.2 Xóa
+| Mô tả | Cho phép người dùng xóa một đối tượng tựa sách | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn  đối tượng cần xóa <br> 4. Hệ thống hiển thị hộp thoại xác nhận xóa. <br> 5. Chọn nút "xóa". <br> 6. Thông báo thành công khi xác nhận xóa.| 
-| Dòng sự kiện phụ | Nếu xác nhận không xóa thì quay lại dòng sự kiện 3. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tựa Sách <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-#### 3.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng danh sách sách, thể loại, tác giả | 
+##### 3.1.3 Sửa
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng tựa sách | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi xác nhận sửa.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. Nếu không chọn đối tượng nào để sửa thì Hệ thống hiện cảnh báo cho người dùng.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tựa Sách <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-#### 3.4 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng danh sách sách, thể loại, tác giả | 
+##### 3.1.4 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng tựa sách | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn 1 trong các chức năng sau: <br> • Tựa Sách <br> • Sách <br> • Cuốn sách <br> • Phiếu nhập sách <br> • Thể loại <br> • Tác giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tựa Sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 3.2 Sách
+
+##### 3.2.1 Thêm
+| Mô tả | Cho phép người dùng thêm các đối tượng Sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Sách <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính.| 
+| Các yêu cầu đặc biệt | Nếu thêm thành công, sẽ dựa trên số lượng sách đã nhập để tự động thêm cuốn sách với số lượng tương ứng và cũng tự động thêm phiếu nhập sách với tổng tiền tương ứng |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.2.2 Xóa
+| Mô tả | Cho phép người dùng xóa một đối tượng sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Sách <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo xóa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.2.3 Sửa
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Sách <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.2.4 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 3.3 Cuốn sách
+
+##### 3.3.1 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng cuốn sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Cuốn Sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 3.4 Tác giả
+
+##### 3.4.1 Thêm
+| Mô tả | Cho phép người dùng thêm các đối tượng tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tác giả <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.4.2 Xóa
+| Mô tả | Cho phép người dùng xóa một đối tượng tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tác giả <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo xóa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.4.3 Sửa
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tác giả <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.4.4 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng tác giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Tác giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 3.5 Thể loại
+
+##### 3.5.1 Thêm
+| Mô tả | Cho phép người dùng thêm các đối tượng thể loại | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Thể loại <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.5.2 Xóa
+| Mô tả | Cho phép người dùng xóa một đối tượng thể loại | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Thể loại <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo xóa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.5.3 Sửa
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng thể loại | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Thể loại <br> 3. Chọn  đối tượng cần sửa<br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo sửa thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 3.5.4 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng thể loại | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Thể loại <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 3.6 Phiếu nhập sách
+
+##### 3.6.1 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng phiếu nhập sách | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Người dùng chọn chức năng sau: • Phiếu nhập sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
