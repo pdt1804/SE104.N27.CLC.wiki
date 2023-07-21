@@ -320,6 +320,8 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 ### 4. USECASE Quản lý mượn trả sách
 ![quản lý phiếu mượn trả](https://github.com/pdt1804/CNPM/assets/93442902/f73d52d8-3868-4b2c-8697-d09bc640f696)
 
+![quản lý phiếu mượn trả_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/b1af5547-35b8-41c5-bdcb-6eb28b7ed7b8)
+
 #### 4.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu mượn | 
 | --------------- | --------------- | 
