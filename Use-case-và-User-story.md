@@ -51,6 +51,54 @@
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 
+### 2. Thủ thư:
+* Là một người thủ thư tôi muốn thêm loại độc giả để nâng cao hiệu quả thủ thư thư viện.
+* Là một người thủ thư tôi muốn thay đổi thông tin loại độc giả để thủ thư danh sách loại độc giả hiệu quả dựa trên các tiêu chí khác nhau.
+* Là một người thủ thư tôi muốn xóa loại độc giả để cải thiện chất lượng dịch vụ tiêu dùng cho những loại độc giả khác.
+* Là một người thủ thư tôi muốn tìm kiếm loại độc giả để tối ưu hoạt động kinh doanh, đáp ứng nhu cầu của độc giả.
+* Là một người thủ thư tôi muốn thêm độc giả mới để cải thiện sản phẩm và dịch vụ và nắm bắt xu hướng ngày nay của độc giả.
+* Loại bỏ độc giả không hoạt động trong khoảng thời gian dài.
+* Là một người thủ thư tôi muốn thay đổi thông tin đọc giả để cập nhật thông tin cho đọc giả.
+* Là một người thủ thư tôi muốn tìm kiếm đọc giả để nâng cao hiểu biết về độc giả, đề ra chiến lược cải thiện nhu cầu độc giả.
+* Là một người thủ thư tôi muốn nhập tựa sách mới để đa dạng hóa loại sách.
+* Là một người thủ thư tôi muốn loại bỏ tựa sách không thành công để tập trung nguồn lực vào sách khác có hiệu quả hơn.
+* Là một người thủ thư tôi muốn thay đổi thông tin tựa sách để đáp ứng phản hồi từ độc giả
+* Là một người thủ thư tôi muốn tìm kiếm thông tin tựa sách để nghiên cứu thị trường độc giả.
+* Là một người thủ thư tôi muốn nhập sách mới để loại sách đa dạng hơn.
+* Là một người thủ thư tôi muốn nhập sách đã có để đáp ứng số lượng, phục vụ nhu cầu mượn sách của độc giả
+* Là một người thủ thư tôi muốn tìm kiếm sách để cải thiện kỹ năng thủ thư sách
+* Là một người thủ thư tôi muốn tìm kiếm cuốn sách để cải thiện kỹ năng thủ thư sách
+* Là một người thủ thư tôi muốn tuyển tác giả mới để tăng cường uy tín và danh tiếng.
+* Là một người thủ thư tôi muốn sa thải tác giả vì hiệu suất của tác giả không đạt yêu cầu đã đề ra.
+* Là một người thủ thư tôi muốn thay đổi tác giả để đáp ứng yêu cầu của độc giả hoặc thị trường.
+* Là một người thủ thư tôi muốn tìm kiếm thông tin tác giả mới để đa dạng hóa nội dung sách.
+* Là một người thủ thư tôi muốn thêm thể loại sách mới để mở rộng và đa dạng hóa sách đáp ứng nhu cầu độc giả.
+* Là một người thủ thư tôi muốn loại bỏ thể loại sách vì lý do thể loại sách không phù hợp với đối tượng độc giả.
+* Là một người thủ thư tôi muốn thay đổi thể loại sách để tối ưu hóa danh mục sách của thư viện.
+* Là một người thủ thư tôi muốn tìm kiếm thể loại sách để định hướng sản phẩm cho tương lai.
+* Là một người thủ thư tôi muốn có phiếu nhập sách để theo dõi chi tiêu và ngân sách.
+* Là một người thủ thư tôi muốn tìm kiếm phiếu nhập sách để theo dõi lịch sử nhập sách, kiểm tra thông tin chi tiết của phiếu nhập sách
+* Là một người thủ thư tôi muốn in phiếu nhập sách để ghi chép và lưu trữ thông tin phiếu nhập sách.
+* Có phiếu mượn sách khi độc giả mượn sách của thư viện.
+* Là một người thủ thư tôi muốn thay đổi tình trạng phiếu mượn sách để xác nhận độc giả đã hoàn tất việc mượn sách từ thư viện.
+* Là một người thủ thư tôi muốn thay đổi tình trạng phiếu trả sách để xác nhận độc giả đã hoàn tất việc trả sách cho thư viện.
+* Là một người thủ thư tôi muốn lập phiếu thu để xác nhận độc giả đã thanh toán tiền mượn sách.
+* Là một người thủ thư tôi muốn in phiếu thu để lưu trữ thông tin thanh toán của độc giả.
+* Là một người thủ thư tôi muốn có bản báo cáo về sách trả trễ để đánh giá hiệu suất thủ thư những cuốn sách đã cho mượn.
+* Là một người thủ thư tôi muốn in báo cáo về sách trả trễ để cung cấp thông tin rõ ràng và cụ thể về tình trạng sách trả trễ,
+* Là một người thủ thư tôi muốn tạo một bản báo cáo sách mượn theo thể loại để đánh giá sự phổ biến của thể loại từ đó đưa ra quyết định về việc cải thiện bộ sưu tập sách.
+* Là một người thủ thư tôi muốn xóa bản báo cáo sách mượn theo thể loại vì báo cáo bị lỗi hoặc không chính xác
+* Là một người thủ thư tôi muốn in bản báo cáo sách mượn theo thể loại để lưu trữ tài liệu và thủ thư
+* Thêm một người dùng mới
+* Là một người thủ thư tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
+* Là một người thủ thư tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
+* Là một người thủ thư tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
+* Thêm nhóm người dùng mới
+* Là một người thủ thư tôi muốn xóa nhóm người dùng để sáp nhập hoặc tái tổ chức nhóm người dùng.
+* Là một người thủ thư tôi muốn thay đổi thông tin nhóm người dùng để thay đổi quyền truy cập và phân quyền
+* Là một người thủ thư tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và thủ thư dữ liệu.
+* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
+* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 
 ## II. SƠ ĐỒ USECASE
 
