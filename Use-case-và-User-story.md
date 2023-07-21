@@ -406,6 +406,18 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
+##### 5.1.2 In
+
+| Mô tả | Cho phép người dùng in báo cáo sách trả trễ | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Sách trả trễ <br> 3. Chọn tạo báo cáo. <br> 4. Xác nhận in báo cáo. <br> 5. Hệ thống đưa ra phương án in báo cáo. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in báo cáo thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+
 #### 5.2 Báo cáo sách mượn theo thể loại
 ##### 5.2.1 Thêm
 
@@ -427,6 +439,16 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 5.2.3 Xóa
+| Mô tả | Cho phép người dùng xóa báo cáo sách mượn theo thể loại. | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
 ### 6. USECASE Quản lý phiếu thu
