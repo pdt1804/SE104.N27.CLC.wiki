@@ -1,23 +1,58 @@
 # UI dành cho ứng dụng quản lý thư viện
 ## Sơ đồ liên kết các màn hình:
-![image](https://github.com/pdt1804/CNPM/assets/92604333/87c79d7c-6c5f-4590-b964-34692d387ec0)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a3525e94-fb43-4bfd-b793-25e2d3943e3d)
 
 ## Danh sách các màn hình
 |STT|Màn hình|Loại màn hình|Chức năng|
 |-|-|-|-|
-||Màn hình đăng nhập|Nl|Đăng nhập vào phần mềm|
-||Màn hình cấp mã xác nhận|nl|Cấp mã xác nhận khi quên mật khẩu|
-||Màn hình đổi mật khẩu|nl|Cho phép người dùng đổi mật khẩu|
-||Màn hình trang chủ quản lý|Màn hình chính|Cho phép người dùng thực hiện thao tác với các công việc|
-||Màn hình thông tin tài khoản|Tc|Hiển thị thông tin người làm trong thư viện đang đăng nhập|
-||Màn hình quản lý độc giả|tc|Hiển thị danh sách độc giả, cho phép tìm kiếm độc giả và truy cập các tính năng thêm, sửa độc giả|
-||Màn hình thông tin độc giả|tc|Hiển thị thông tin độc giả và các sách đã mượn|
-||Màn hình Thêm thẻ độc giả|nl|Thêm độc giả mới|
-||Màn hình Sửa thẻ độc giả|nl|Sửa độc giả mới đã có|
-||Màn hình Quản lý loại độc giả|tc|Hiển thị danh sách loại độc giả, cho phép thêm, sửa loại độc giả|
-||Màn hình 
+|1|Màn hình đăng nhập|Nhập liệu|Đăng nhập vào phần mềm|
+|2|Màn hình cấp mã xác nhận|Nhập liệu|Cấp mã xác nhận khi quên mật khẩu|
+|3|Màn hình đổi mật khẩu|Nhập liệu|Cho phép người dùng đổi mật khẩu|
+|4|Màn hình trang chủ quản lý|Màn hình chính|Cho phép người dùng thực hiện thao tác với các công việc|
+|5|Màn hình thông tin tài khoản|Tra cứu|Hiển thị thông tin người làm trong thư viện đang đăng nhập|
+|6|Màn hình quản lý độc giả|Tra cứu|Hiển thị danh sách độc giả, cho phép tìm kiếm độc giả và truy cập các tính năng thêm, sửa độc giả|
+|7|Màn hình thông tin độc giả|Tra cứu|Hiển thị thông tin độc giả và các sách đã mượn|
+|8|Màn hình Thêm thẻ độc giả|Nhập liệu|Thêm độc giả mới|
+|9|Màn hình Sửa thẻ độc giả|Nhập liệu|Sửa độc giả mới đã có|
+|10|Màn hình Quản lý loại độc giả|Tra cứu|Hiển thị danh sách loại độc giả, cho phép thêm, sửa loại độc giả|
+|11|Màn hình Thêm loại độc giả|Nhập liệu|Thêm loại độc giả mới|
+|12|Màn hình Sửa loại độc giả|Nhập liệu|Sửa loại độc giả đã có|
+|13|Màn hình Quản lý tựa sách|Tra cứu|Hiển thị danh sách các tựa sách, cho phép tra cứu tựa sách và truy cập các tính năng thêm, xóa, sửa|
+|14|Màn hình Thông tin tựa sách|Tra cứu|Hiển thị thông tin tựa sách cụ thể và cho phép sửa tựa sách đang xem|
+|15|Màn hình chỉnh sửa thông tin tựa sách|Nhập liệu|Sửa thông tin tựa sách đã có|
+|16|Màn hình thêm tựa sách|Nhập liệu|Thêm tựa sách mới|
+|17|Màn hình quản lý sách|Tra cứu|Hiển thị danh sách các sách, cho phép tìm kiếm sách và truy cập vào các chức năng nhập sách|
+|18|Màn hình  thêm sách đã có|Nhập liệu|Thêm sách đã có trong thư viện|
+|19|Màn hình thêm sách mới|Nhập liệu|Thêm sách mới vào thư viện|
+|20|Màn hình quản lý cuôn sách|Tra cứu|Hiển thị danh sách cuốn sách, cho phép tìm kiếm cuốn sách|
+|21|Màn hình quản lý thể loại|Tra cứu|Hiển thị danh sách các thể loại sách cho phép thêm, xóa, sửa|
+|22|Màn hình thêm/sửa thể loại|Nhập liệu|Cho phép sửa thể loại đã có hoặc thêm thể loại mới|
+|23|Màn hình quản lý tác giả|Tra cứu|Hiển thị danh sách tác giả, cho phép thêm, xóa, sửa tác giả|
+|24|Màn hình thêm/sửa tác giả|Nhập liệu|Cho phép thêm tác  giả mới hoặc xóa tác giả đã có|
+|25|Màn hình quản lý phiếu nhập sách|Tra cứu|Hiển thị danh sách phiếu nhập sách|
+|26|Màn hình thông tin phiếu nhập sách|Tra cứu|Hiển thị thông tin chi tiết phiếu nhập và cho phép xuất phiếu|
+|27|Màn hình quản lý phiếu mượn trả sách|Tra cứu|Hiển thị danh sách phiếu mượn trả, cho phép chọn chức năng thêm phiếu mượn trả và cho phép xuất phiếu mượn trả|
+|28|Màn hình Thông tin phiếu mượn trả|Tra cứu|Hiển thị chi tiết thông tin phiếu mượn trả, cho phép đánh dấu đã trả và cho phép xuất phiếu mượn trả|
+|29|Màn hình Quản lý phiếu thu tiền phạt|Tra cứu|Hiển thị danh sách phiếu thu, cho phép tìm kiếm và truy cập chức năng thêm phiếu thu|
+|30|Màn hình Thêm phiếu thu tiền phạt|Nhập liệu|Tạo phiếu thu tiền phạt mới|
+|31|Màn hình Quản lý báo cáo|Tra cứu|Hiển thị thông tin các loại báo cáo có thể tra cứu|
+|32|Màn hình Báo cáo lượt mượn theo thể loại theo tháng|Báo biểu, Nhập liệu|Cho phép tạo báo cáo mới, xóa báo cáo và hiển thị chi tiết báo cáo và xuất phiếu báo cáo|
+|33|Màn hình Báo cáo sách trả trễ theo ngày|Báo biểu, Nhập liệu|Cho phép tạo báo cáo mới và hiển thị chi tiết báo cáo và xuất phiếu báo cáo|
+|34|Màn hình Quản lý người dùng|Tra cứu|Hiển thị danh sách người dùng, cho phép tìm kiếm người dùng và truy cập các chức năng thêm, xóa, sửa người dùng. |
+|35|Màn hình Thông tin người dùng|Tra cứu|Hiển thị thông tin người dùng|
+|36|Màn hình Thêm người dùng|Nhập liệu|Thêm người dùng mới|
+|37|Màn hình Sửa thông tin người dùng|Nhập liệu|Thay đổi thông tin người dùng|
+|38|Màn hình Quản lý nhóm người dùng|Tra cứu|Hiển thị danh sách nhóm người dùng, cho phép chọn chức năng thêm, sửa và xóa nhóm người dùng|
+|39|Màn hình Thông tin nhóm người dùng|Tra cứu|Hiển thị chi tiết thông tin nhóm người dùng|
+|40|Màn hình Thêm nhóm người dùng|Nhập liệu|Thêm nhóm người dùng mới|
+|41|Màn hình sửa nhóm người dùng|Nhập liệu|Thay đổi thông tin nhóm người dùng|
+|42|Màn hình Thay đổi quy định|Nhập liệu, Tra cứu|Hiển thị các quy định và cho phép thay đổi các quy định đó|
+|43|Màn hình Trang chủ độc giả|Màn hình chính|Hiển thị thông tin độc giả, phiếu mượn trả của độc giả, tra cứu sách và cho phép đăng nhập với vai trò người làm trong thư viện nếu được phân quyền|
+|44|Màn hình thông tin tài khoản độc giả|Tra cứu|Hiển thị thông tin độc giả, thông tin các sách đã mượn và cho phép thay đổi mật khẩu|
+|45|Màn hình tra cứu sách cho độc giả|Tra cứu|Hiển thị danh sách các sách, cho phép tìm kiếm sách.|
 
 Ứng dụng quản lý thư viện là ứng dụng dùng để quản lý việc mượn sách và trả sách.
+
 Ứng dụng được sử dụng dành cho nhân viên (thủ thư) và chủ thư viện (Admin) và độc giả 
 
 ## 1.User Control (Form) đăng nhập/đăng ký tài khoản thành viên
