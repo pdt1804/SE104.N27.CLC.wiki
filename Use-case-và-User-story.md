@@ -441,7 +441,7 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-#### 5.2.3 Xóa
+##### 5.2.3 Xóa
 | Mô tả | Cho phép người dùng xóa báo cáo sách mượn theo thể loại. | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
