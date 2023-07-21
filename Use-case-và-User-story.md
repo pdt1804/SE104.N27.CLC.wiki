@@ -116,7 +116,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 ## II. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
-![image](https://github.com/pdt1804/CNPM/assets/128351905/d8ebfca1-0853-44b9-bb8f-aa159123c684)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/131ac653-39fc-4e35-b98a-01ae529a73fb)
 
 ### 2. USECASE Quản lý độc giả
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/b5ef3ade-05b2-4edb-be55-811fa087b3ac)
