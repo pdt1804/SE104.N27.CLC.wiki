@@ -344,6 +344,16 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
+##### 4.1.3 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng phiếu mượn | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu mượn <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
 ### 4.2 Phiếu trả
 
 ##### 4.2.1 Sửa trạng thái phiếu
