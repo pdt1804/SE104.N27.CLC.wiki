@@ -102,7 +102,7 @@
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 
-### 3. Người dùng( độc giả):
+### 3. Người dùng (độc giả):
 
 * Nhận được phiếu mượn sách khi mượn.
 * Tra cứu thông tin sách.
