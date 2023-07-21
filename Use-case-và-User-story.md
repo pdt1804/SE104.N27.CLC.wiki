@@ -371,8 +371,8 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 ##### 4.3.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu thu | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng • Phiếu thu <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Chọn thêm mới 1 đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 2 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
@@ -382,12 +382,23 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 | Mô tả | Cho phép người dùng in phiếu thu | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng sau: • Phiếu thu <br> 3. Chọn  đối tượng cần in phiếu thu <br> 4. Xác nhận in phiếu thu. <br> 5. Hệ thống đưa ra phương án in đối tượng. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Chọn  đối tượng cần in phiếu thu <br> 3. Xác nhận in phiếu thu. <br> 4. Hệ thống đưa ra phương án in đối tượng. <br> 5. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 2. |
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo in thành công / thất bại.|
 | Điểm mở rộng | Không có |
+
+##### 4.3.3 Tìm kiếm phiếu thu
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu phạt theo tên đọc giả | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu. <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
 
 ### 5. USECASE Quản lý báo cáo
 
@@ -451,28 +462,35 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-### 6. USECASE Quản lý phiếu thu
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/a7f57464-5355-490c-b55d-f1f4f42083a7)
+### 6. USECASE Quản lý người dùng
 
-#### 6.1 Thêm
-| Mô tả | Cho phép người dùng thêm phiếu phạt| 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Người dùng chọn chức năng thêm phiếu thu<br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng chọn đọc giả và nhập đầy đủ thông tin bắt buộc và chọn các sách cần trả. <br> 5.	Hệ thông tính toán tiền phạt kỳ này và kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
-| Điểm mở rộng | Không có |
+![quản lý người dùng](https://github.com/pdt1804/CNPM/assets/93442902/5e72cbe7-1b39-4c65-a5ef-c982733eee9e)
 
-#### 6.2 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu phạt theo tên đọc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu. <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
-| Điểm mở rộng | Không có |
+#### 6.1 Người dùng
+
+##### 6.1.1 Thêm
+
+##### 6.1.2 Xóa
+
+##### 6.1.3 Sửa
+
+##### 6.1.4 Tìm kiếm
+
+
+
+#### 6.2 Nhóm người dùng
+
+##### 6.2.1 Thêm
+
+##### 6.2.2 Xóa
+
+##### 6.2.3 Sửa
+
+##### 6.2.4 Tìm kiếm
+
+##### 6.2.5 Phân quyền
+
+
 
 
 ### 7. USECASE Quản lý quy định
