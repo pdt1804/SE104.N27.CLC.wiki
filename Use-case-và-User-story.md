@@ -1,5 +1,5 @@
 ## I. USER STORY
-
+# 1. Admin:
 Là 1 thủ thư tôi muốn nhập thêm vào kho nhiều loại sách mới để đáp ứng tính đa dạng thể loại sách nhằm phục vụ nhu cầu đọc giả.
 
 Là 1 thủ thư tôi muốn thay đổi thông tin các thể loại sách đã nhập nhầm hoặc có sai xót trong quá trình nhập sách để đáp ứng nhu cầu tìm kiếm đúng loại sách đọc giả cần.
