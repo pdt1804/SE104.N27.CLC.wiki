@@ -40,8 +40,7 @@ Các trường dành cho người dùng nhập thông tin cần thiết bao gồ
 ![Screenshot_22](https://github.com/ErikPham18/CNPM/assets/121101254/8a1af117-e65a-46b0-85b0-fffb5f2e4b80)
 
 #### 1.1.2.Đối với UC đăng ký tài khoản
-
-![image](https://github.com/pdt1804/CNPM/assets/121101254/a5e8bcbb-be0b-408d-acfc-c4eab0e48c9a)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/a98c556c-8ada-479c-a96c-ff39b7682314)
 
 - UC đăng ký tài khoản của cả Admin và nhân viên có các trường giống nhau, bao gồm:
    * Họ và tên: trường này yêu cầu người dùng nhập tên đầy đủ của nhân viên, theo thứ tự Họ + tên đệm(nếu có) + tên, đây là trường bắt buộc nhập
@@ -843,14 +842,15 @@ Form này xuất hiện khi người dùng nhấn vào LinkLabel Quên mật kh�
 
 ## 11.UC Home khi tài khoản truy cập là độc giả
 
-![image](https://github.com/pdt1804/CNPM/assets/121101254/5e47db48-280c-40f1-8f70-71daa9d23ee1)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b81a1739-3419-4533-974c-7ecd5b801a54)
 
-- Đối với tài khoản đăng nhập ứng dụng dưới tư cách độc giả, giao diện của Home sẽ rất đơn giản, chỉ gồm 2 UC tính năng là Hiển thị thông tin tài khoản người dùng và tính năng tra cứu sách theo mã và tên 
+- Đối với tài khoản đăng nhập ứng dụng dưới tư cách độc giả, giao diện của Home sẽ rất đơn giản, chỉ gồm 2 UC tính năng là Hiển thị thông tin tài khoản người dùng và tính năng tra cứu sách theo mã và tên.
+- Ngoài ra còn một button Quản lý dành cho nhóm người dùng được phân quyền tạo người dùng vừa là độc giả vừa là nhân viên trong thư viện. 
 
 ### 11.1.UC thông tin độc giả
 - Giống hệt với Form Thông tin độc giả trong UC Quản lý độc giả, hiển thị các thông tin chi tiết về độc giả cũng như list các sách độc giả đã mượn cùng button đổi mật khẩu
 
-![image](https://github.com/pdt1804/CNPM/assets/121101254/efb6cbd1-6490-4c4a-b6a3-0a70ed775c91)
+![image](https://github.com/pdt1804/CNPM/assets/92604333/054e5dc4-d106-4eb7-a836-93218dbd8b70)
 
 ### 11.2.UC Tra cứu sách
 
