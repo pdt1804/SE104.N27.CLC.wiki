@@ -297,6 +297,8 @@
 |2|machucnang|Mã chức năng||int|
 |3|tenmanhinh|Tên màn hình||varchar|
 
+![image](https://github.com/pdt1804/CNPM/assets/92604333/b7535689-9d17-4617-b39d-1f5d339fc683)
+
 ## File .SQL được lưu: [Tại đây](https://drive.google.com/drive/u/0/folders/1bAieXH0-j2Yae1rSxwUT1Ej3WJBFb5sz)
 
 ## 5. Phân tích một số vấn đề của cơ sở dữ liệu có thể gây khó hiểu
