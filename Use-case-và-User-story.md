@@ -322,11 +322,22 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 
 ![quản lý phiếu mượn trả_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/b1af5547-35b8-41c5-bdcb-6eb28b7ed7b8)
 
-### 4.1 Phiếu Mượn
+### 4.1 Phiếu mượn
 ##### 4.1.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu mượn | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng mượn <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Điểm mở rộng | Không có |
+
+##### 4.1.2 Sửa trạng thái phiếu
+
+| Mô tả | Cho phép người dùng sửa trạng thái phiếu mượn | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng sửa trạng thái <br> 3. Chọn sửa 1 đối tượng <br> 4. Người dùng thay đổi thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
