@@ -212,6 +212,8 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 **Độc giả**
 
+![image](https://github.com/pdt1804/CNPM/assets/92604333/c5a94ce1-bc54-4120-9f89-39312aadecca)
+
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/b3405ffd-7e80-4592-badb-a9355531f968)
 
 #### 3.1 Tựa sách
