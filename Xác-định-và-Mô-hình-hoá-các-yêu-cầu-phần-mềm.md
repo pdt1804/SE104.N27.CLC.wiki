@@ -19,7 +19,7 @@
 - Đọc giả đều biết sử dụng máy tính.
 
 # 2. Danh sách các yêu cầu phần mềm
-## 2.1 Yêu cầu với từng đối tượng sử dụng
+## 2.1 Các yêu cầu ban đầu của từng nhóm đối tượng
 ### 2.1.1 Đối với độc giả
 #### Mỗi độc giả chỉ được mượn một số lượng sách nhất định (ràng buộc được thêm ở tính năng thêm phiếu mượn/trả) và trong khoảng thời gian nhất định
 + Việc truy cập dữ liệu phải được thực hiện một cách nhanh chóng, chính xác. Các thao tác phải thuận lợi, đơn giản. Độc giả có thể tra cứu sách trong thư viện cũng như xem được các phiếu mượn của bản thân.
@@ -29,7 +29,7 @@
 +  Việc mượn trả tài liệu trở nên dễ dàng hơn, bỏ bớt được các khâu viết phiếu, tra cứu thủ công chậm chạp như trước kia. 
 +  Giúp tiết kiệm được nhiều thời gian hơn cho cả độc giả và người quản lý trong các hoạt động mang tính thủ tục. 
 +  Việc quản lý quá trình mượn trả sách trở nên dễ dàng hơn, người quản lý chỉ cần sử dụng một máy tính có kết nối vào cơ sở dữ liệu là có thể lấy ra các thông tin cần thiết. 
-### Từ các tiện lợi và các yêu cầu trên. Phần mềm quản lý thư viện được xây dựng bao gồm các nghiệp vụ bên dưới.
+### Từ các yêu cầu trên. Thông qua các phân tích và tìm hiểu rút ra một số yêu cầu như sau
 ## 2.2 Yêu cầu nghiệp vụ
 ### 2.2.1 Đối với người làm trong thư viện
 - Quản lý độc giả
