@@ -390,26 +390,43 @@ Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đ
 | Điểm mở rộng | Không có |
 
 ### 5. USECASE Quản lý báo cáo
-![image](https://github.com/ErikPham18/CNPM/assets/92604333/a1545f26-2174-422d-87f9-cb5af933746f)
 
-#### 5.1 Thêm
-| Mô tả | Cho phép người dùng thêm phiếu trả| 
+![quản lý báo cáo](https://github.com/pdt1804/CNPM/assets/93442902/411207b7-9543-460b-a906-50bc345d71b2)
+
+#### 5.1 Báo cáo sách trả trễ
+
+##### 5.1.1 Thêm
+
+| Mô tả | Cho phép người dùng thêm báo cáo sách trả trễ | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng trả<br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng chọn đọc giả và phiếu mượn cần trả, nhập đầy đủ thông tin bắt buộc và chọn các sách cần trả. <br> 5. Cập nhật lại tình trạng sách nếu có hư hỏng, mất <br> 6.	Hệ thông tính toán tiền phạt kỳ này và kiểm tra tính hợp lý chính xác. <br> 7. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Sách trả trễ <br> 3. Chọn tạo báo cáo. | 
+| Dòng sự kiện phụ | Không có |
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-#### 5.2 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu trả theo tên đọc giả | 
+#### 5.2 Báo cáo sách mượn theo thể loại
+##### 5.2.1 Thêm
+
+| Mô tả | Cho phép người dùng thêm báo cáo sách mượn theo thể loại dựa theo ngày mượn | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách. <br> 2. Người dùng chọn chức năng trả sách <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
+| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn tạo báo cáo. | 
+| Dòng sự kiện phụ | Không có |
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+##### 5.2.2 In
+
+| Mô tả | Cho phép người dùng in báo cáo sách mượn theo thể loại dựa theo ngày mượn | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn tạo báo cáo. <br> 4. Xác nhận in báo cáo. <br> 5. Hệ thống đưa ra phương án in báo cáo. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in báo cáo thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
 ### 6. USECASE Quản lý phiếu thu
