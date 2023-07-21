@@ -1,5 +1,6 @@
 ## I. USER STORY
 ### 1. Admin:
+
 * Có toàn quyền quản lý ứng dụng, nhân viên cũng như độc giả.
 * Thay đổi quy định thư viện.
 
@@ -52,6 +53,7 @@
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 
 ### 2. Thủ thư:
+
 * Là một người thủ thư tôi muốn thêm loại độc giả để nâng cao hiệu quả thủ thư thư viện.
 * Là một người thủ thư tôi muốn thay đổi thông tin loại độc giả để thủ thư danh sách loại độc giả hiệu quả dựa trên các tiêu chí khác nhau.
 * Là một người thủ thư tôi muốn xóa loại độc giả để cải thiện chất lượng dịch vụ tiêu dùng cho những loại độc giả khác.
@@ -99,6 +101,17 @@
 * Là một người thủ thư tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và thủ thư dữ liệu.
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 * Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
+
+### 3. Người dùng( độc giả):
+
+* Nhận được phiếu mượn sách khi mượn.
+* Tra cứu thông tin sách.
+
+_**Đối với yêu cầu chung của quản lý, thủ thư và người dùng:**_
+
+1. Đăng nhập vào ứng dụng
+2. Quên mật khẩu
+3. Thay đổi mật khẩu
 
 ## II. SƠ ĐỒ USECASE
 
