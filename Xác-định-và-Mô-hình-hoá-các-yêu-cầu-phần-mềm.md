@@ -20,7 +20,7 @@
 # 2. Danh sách các yêu cầu phần mềm
 ## 2.1 Các yêu cầu ban đầu của từng nhóm đối tượng
 ### 2.1.1 Đối với độc giả
-#### Mỗi độc giả chỉ được mượn một số lượng sách nhất định (ràng buộc được thêm ở tính năng thêm phiếu mượn/trả) và trong khoảng thời gian nhất định
+- Mỗi độc giả chỉ được mượn một số lượng sách nhất định (ràng buộc được thêm ở tính năng thêm phiếu mượn/trả) và trong khoảng thời gian nhất định
 + Việc truy cập dữ liệu phải được thực hiện một cách nhanh chóng, chính xác. Các thao tác phải thuận lợi, đơn giản. Độc giả có thể tra cứu sách trong thư viện cũng như xem được các phiếu mượn của bản thân.
 + Giao diện giữa người dùng và máy phải được thiết kế thân thiện, gọn và có tính thống nhất.
 ### 2.2.2 Đối với người làm trong thư viện
