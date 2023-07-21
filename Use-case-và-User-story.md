@@ -1,28 +1,114 @@
 ## I. USER STORY
+#### 1. Quản lý 
+* Có toàn quyền quản lý ứng dụng, nhân viên cũng như độc giả.
+* Thay đổi quy định thư viện.
 
-Là 1 thủ thư tôi muốn nhập thêm vào kho nhiều loại sách mới để đáp ứng tính đa dạng thể loại sách nhằm phục vụ nhu cầu đọc giả.
+* Là một người quản lý tôi muốn thêm loại độc giả để nâng cao hiệu quả quản lý thư viện.
+* Là một người quản lý tôi muốn thay đổi thông tin loại độc giả để quản lý danh sách loại độc giả hiệu quả dựa trên các tiêu chí khác nhau.
+* Là một người quản lý tôi muốn xóa loại độc giả để cải thiện chất lượng dịch vụ tiêu dùng cho những loại độc giả khác.
+* Là một người quản lý tôi muốn tìm kiếm loại độc giả để tối ưu hoạt động kinh doanh, đáp ứng nhu cầu của độc giả.
+* Là một người quản lý tôi muốn thêm độc giả mới để cải thiện sản phẩm và dịch vụ và nắm bắt xu hướng ngày nay của độc giả.
+* Loại bỏ độc giả không hoạt động trong khoảng thời gian dài.
+* Là một người quản lý tôi muốn thay đổi thông tin đọc giả để cập nhật thông tin cho đọc giả.
+* Là một người quản lý tôi muốn tìm kiếm đọc giả để nâng cao hiểu biết về độc giả, đề ra chiến lược cải thiện nhu cầu độc giả.
+* Là một người quản lý tôi muốn nhập tựa sách mới để đa dạng hóa loại sách.
+* Là một người quản lý tôi muốn loại bỏ tựa sách không thành công để tập trung nguồn lực vào sách khác có hiệu quả hơn.
+* Là một người quản lý tôi muốn thay đổi thông tin tựa sách để đáp ứng phản hồi từ độc giả
+* Là một người quản lý tôi muốn tìm kiếm thông tin tựa sách để nghiên cứu thị trường độc giả.
+* Là một người quản lý tôi muốn nhập sách mới để loại sách đa dạng hơn.
+* Là một người quản lý tôi muốn nhập sách đã có để đáp ứng số lượng, phục vụ nhu cầu mượn sách của độc giả
+* Là một người quản lý tôi muốn tìm kiếm sách để cải thiện kỹ năng quản lý sách
+* Là một người quản lý tôi muốn tìm kiếm cuốn sách để cải thiện kỹ năng quản lý sách
+* Là một người quản lý tôi muốn tuyển tác giả mới để tăng cường uy tín và danh tiếng.
+* Là một người quản lý tôi muốn sa thải tác giả vì hiệu suất của tác giả không đạt yêu cầu đã đề ra.
+* Là một người quản lý tôi muốn thay đổi tác giả để đáp ứng yêu cầu của độc giả hoặc thị trường.
+* Là một người quản lý tôi muốn tìm kiếm thông tin tác giả mới để đa dạng hóa nội dung sách.
+* Là một người quản lý tôi muốn thêm thể loại sách mới để mở rộng và đa dạng hóa sách đáp ứng nhu cầu độc giả.
+* Là một người quản lý tôi muốn loại bỏ thể loại sách vì lý do thể loại sách không phù hợp với đối tượng độc giả.
+* Là một người quản lý tôi muốn thay đổi thể loại sách để tối ưu hóa danh mục sách của thư viện.
+* Là một người quản lý tôi muốn tìm kiếm thể loại sách để định hướng sản phẩm cho tương lai.
+* Là một người quản lý tôi muốn có phiếu nhập sách để theo dõi chi tiêu và ngân sách.
+* Là một người quản lý tôi muốn tìm kiếm phiếu nhập sách để theo dõi lịch sử nhập sách, kiểm tra thông tin chi tiết của phiếu nhập sách
+* Là một người quản lý tôi muốn in phiếu nhập sách để ghi chép và lưu trữ thông tin phiếu nhập sách.
+* Có phiếu mượn sách khi độc giả mượn sách của thư viện.
+* Là một người quản lý tôi muốn thay đổi tình trạng phiếu mượn sách để xác nhận độc giả đã hoàn tất việc mượn sách từ thư viện.
+* Là một người quản lý tôi muốn thay đổi tình trạng phiếu trả sách để xác nhận độc giả đã hoàn tất việc trả sách cho thư viện.
+* Là một người quản lý tôi muốn lập phiếu thu để xác nhận độc giả đã thanh toán tiền mượn sách.
+* Là một người quản lý tôi muốn in phiếu thu để lưu trữ thông tin thanh toán của độc giả.
+* Là một người quản lý tôi muốn có bản báo cáo về sách trả trễ để đánh giá hiệu suất quản lý những cuốn sách đã cho mượn.
+* Là một người quản lý tôi muốn in báo cáo về sách trả trễ để cung cấp thông tin rõ ràng và cụ thể về tình trạng sách trả trễ,
+* Là một người quản lý tôi muốn tạo một bản báo cáo sách mượn theo thể loại để đánh giá sự phổ biến của thể loại từ đó đưa ra quyết định về việc cải thiện bộ sưu tập sách.
+* Là một người quản lý tôi muốn xóa bản báo cáo sách mượn theo thể loại vì báo cáo bị lỗi hoặc không chính xác
+* Là một người quản lý tôi muốn in bản báo cáo sách mượn theo thể loại để lưu trữ tài liệu và quản lý
+* Thêm một người dùng mới
+* Là một người quản lý tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
+* Là một người quản lý tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
+* Là một người quản lý tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
+* Thêm nhóm người dùng mới
+* Là một người quản lý tôi muốn xóa nhóm người dùng để sáp nhập hoặc tái tổ chức nhóm người dùng.
+* Là một người quản lý tôi muốn thay đổi thông tin nhóm người dùng để thay đổi quyền truy cập và phân quyền
+* Là một người quản lý tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và quản lý dữ liệu.
+* Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
+* Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 
-Là 1 thủ thư tôi muốn thay đổi thông tin các thể loại sách đã nhập nhầm hoặc có sai xót trong quá trình nhập sách để đáp ứng nhu cầu tìm kiếm đúng loại sách đọc giả cần.
+#### 2. Thủ thư 
+* Là một người thủ thư tôi muốn thêm loại độc giả để nâng cao hiệu quả thủ thư thư viện.
+* Là một người thủ thư tôi muốn thay đổi thông tin loại độc giả để thủ thư danh sách loại độc giả hiệu quả dựa trên các tiêu chí khác nhau.
+* Là một người thủ thư tôi muốn xóa loại độc giả để cải thiện chất lượng dịch vụ tiêu dùng cho những loại độc giả khác.
+* Là một người thủ thư tôi muốn tìm kiếm loại độc giả để tối ưu hoạt động kinh doanh, đáp ứng nhu cầu của độc giả.
+* Là một người thủ thư tôi muốn thêm độc giả mới để cải thiện sản phẩm và dịch vụ và nắm bắt xu hướng ngày nay của độc giả.
+* Loại bỏ độc giả không hoạt động trong khoảng thời gian dài.
+* Là một người thủ thư tôi muốn thay đổi thông tin đọc giả để cập nhật thông tin cho đọc giả.
+* Là một người thủ thư tôi muốn tìm kiếm đọc giả để nâng cao hiểu biết về độc giả, đề ra chiến lược cải thiện nhu cầu độc giả.
+* Là một người thủ thư tôi muốn nhập tựa sách mới để đa dạng hóa loại sách.
+* Là một người thủ thư tôi muốn loại bỏ tựa sách không thành công để tập trung nguồn lực vào sách khác có hiệu quả hơn.
+* Là một người thủ thư tôi muốn thay đổi thông tin tựa sách để đáp ứng phản hồi từ độc giả
+* Là một người thủ thư tôi muốn tìm kiếm thông tin tựa sách để nghiên cứu thị trường độc giả.
+* Là một người thủ thư tôi muốn nhập sách mới để loại sách đa dạng hơn.
+* Là một người thủ thư tôi muốn nhập sách đã có để đáp ứng số lượng, phục vụ nhu cầu mượn sách của độc giả
+* Là một người thủ thư tôi muốn tìm kiếm sách để cải thiện kỹ năng thủ thư sách
+* Là một người thủ thư tôi muốn tìm kiếm cuốn sách để cải thiện kỹ năng thủ thư sách
+* Là một người thủ thư tôi muốn tuyển tác giả mới để tăng cường uy tín và danh tiếng.
+* Là một người thủ thư tôi muốn sa thải tác giả vì hiệu suất của tác giả không đạt yêu cầu đã đề ra.
+* Là một người thủ thư tôi muốn thay đổi tác giả để đáp ứng yêu cầu của độc giả hoặc thị trường.
+* Là một người thủ thư tôi muốn tìm kiếm thông tin tác giả mới để đa dạng hóa nội dung sách.
+* Là một người thủ thư tôi muốn thêm thể loại sách mới để mở rộng và đa dạng hóa sách đáp ứng nhu cầu độc giả.
+* Là một người thủ thư tôi muốn loại bỏ thể loại sách vì lý do thể loại sách không phù hợp với đối tượng độc giả.
+* Là một người thủ thư tôi muốn thay đổi thể loại sách để tối ưu hóa danh mục sách của thư viện.
+* Là một người thủ thư tôi muốn tìm kiếm thể loại sách để định hướng sản phẩm cho tương lai.
+* Là một người thủ thư tôi muốn có phiếu nhập sách để theo dõi chi tiêu và ngân sách.
+* Là một người thủ thư tôi muốn tìm kiếm phiếu nhập sách để theo dõi lịch sử nhập sách, kiểm tra thông tin chi tiết của phiếu nhập sách
+* Là một người thủ thư tôi muốn in phiếu nhập sách để ghi chép và lưu trữ thông tin phiếu nhập sách.
+* Có phiếu mượn sách khi độc giả mượn sách của thư viện.
+* Là một người thủ thư tôi muốn thay đổi tình trạng phiếu mượn sách để xác nhận độc giả đã hoàn tất việc mượn sách từ thư viện.
+* Là một người thủ thư tôi muốn thay đổi tình trạng phiếu trả sách để xác nhận độc giả đã hoàn tất việc trả sách cho thư viện.
+* Là một người thủ thư tôi muốn lập phiếu thu để xác nhận độc giả đã thanh toán tiền mượn sách.
+* Là một người thủ thư tôi muốn in phiếu thu để lưu trữ thông tin thanh toán của độc giả.
+* Là một người thủ thư tôi muốn có bản báo cáo về sách trả trễ để đánh giá hiệu suất thủ thư những cuốn sách đã cho mượn.
+* Là một người thủ thư tôi muốn in báo cáo về sách trả trễ để cung cấp thông tin rõ ràng và cụ thể về tình trạng sách trả trễ,
+* Là một người thủ thư tôi muốn tạo một bản báo cáo sách mượn theo thể loại để đánh giá sự phổ biến của thể loại từ đó đưa ra quyết định về việc cải thiện bộ sưu tập sách.
+* Là một người thủ thư tôi muốn xóa bản báo cáo sách mượn theo thể loại vì báo cáo bị lỗi hoặc không chính xác
+* Là một người thủ thư tôi muốn in bản báo cáo sách mượn theo thể loại để lưu trữ tài liệu và thủ thư
+* Thêm một người dùng mới
+* Là một người thủ thư tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
+* Là một người thủ thư tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
+* Là một người thủ thư tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
+* Thêm nhóm người dùng mới
+* Là một người thủ thư tôi muốn xóa nhóm người dùng để sáp nhập hoặc tái tổ chức nhóm người dùng.
+* Là một người thủ thư tôi muốn thay đổi thông tin nhóm người dùng để thay đổi quyền truy cập và phân quyền
+* Là một người thủ thư tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và thủ thư dữ liệu.
+* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
+* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 
-Là 1 thủ thư tôi muốn bỏ các thể loại sách không phù hợp với đọc giả nhằm tạo ra môi trường thân thiện giúp thu hút nhiều đọc giả hơn.
+#### 3. Người dùng
+* Có thông tin phiếu mượn sách.
+* Tra cứu thông tin sách.
 
-Là 1 thủ thư tôi muốn nhập 1 lô sách vào kho nhằm đáp ứng tính đa dạng của sách để phục vụ nhu cầu đọc giả, nếu sách đã có trong kho thì tăng số lượng lên.
+* * Đối với yêu cầu chung của quản lý, thủ thư và người dùng:
+* Đăng nhập vào ứng dụng
+* Quên mật khẩu
+* Thay đổi mật khẩu
 
-Là 1 thủ thư tôi muốn loại bỏ các sách làm ảnh hưởng đến đọc giả ví dụ một số nội dung liên quan đến vấn đề phân biệt chủng tộc nhằm tạo nên một môi trường hòa bình không xung đột cho đọc giả.
-
-Là 1 thủ thư tôi muốn thay đổi thông tin một số cuốn sách vì lý do nhập sai tên sách hoặc thể loại sách nhằm đáp ứng nhu cầu tìm kiếm sách của đọc giả.
-
-Là 1 thủ thư tôi muốn làm một tài khoản mượn sách cho đọc giả để quản lý thông tin cũng như sách mà đọc giả đã mượn.
-
-Là 1 thủ thư tôi muốn thay đổi thông tin của đọc giả nhằm cập nhật thông tin mới nhất của đọc giả đó để có thể liên hệ với đọc giả khi tới hạn mượn sách.
-
-Là 1 thủ thư tôi muốn xóa tài khoản của một đọc giả vì đọc giả đã quá lâu không mượn sách để tránh làm lãng phí dung lượng quản lý tài khoản đọc giả.
-
-Là 1 thủ thư tôi muốn tìm kiếm thông tin của sách mà đọc giả yêu cầu một cách nhanh chóng nhất tránh việc phải để đọc giả chờ đợi lâu.
-
-Là 1 thủ thư tôi muốn xử lý nhanh gọn lẹ yêu cầu mượn sách từ đọc giả tránh để đọc giả phải chờ đợi lâu.
-
-Là 1 thủ thư tôi cần thống kê chi tiết các thông tin về sách đã cho đọc giả mượn, sách còn trong kho cũng như doanh số theo ngày, tuần, tháng; sách được đọc giả mượn nhiều nhất phân theo thể loại sách cũng như doanh thu của thư viện hàng tháng.
 
 ## II. SƠ ĐỒ USECASE
 
