@@ -57,7 +57,7 @@
 ### 2.2.2 Đối với độc giả (Chỉ ở mức độ xem không có bất kỳ quyền thêm/xóa/sửa)
 - Quản lý phiếu mượn cá nhân (yêu cầu hiển thị các phiếu mượn)
 - Tra cứu sách trong thư viện
-### 2.2.3 Các yêu cầu chung
+### 2.2.3 Các yêu cầu chung: Độc giả và người làm trong thư viện quản lý tài khoản cá nhân để thực hiện một số nghiệp vụ sau
 - Đăng nhập vào ứng dụng.
 - Thực hiện đổi mật khẩu sau khi đăng nhập thành công
 - Quên mật khẩu
