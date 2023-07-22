@@ -400,7 +400,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ### 4. USECASE Quản lý mượn trả sách
 
-![quản lý mượn trả sách](https://github.com/pdt1804/CNPM/assets/93442902/1dbeacdc-5e42-4223-affb-2caf13457864)
+![quản lý phiếu](https://github.com/pdt1804/CNPM/assets/93442902/09260c5d-a838-4429-a1bd-a6ebc3e7a270)
 
 ![quản lý mượn trả sách_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/24c5eff2-526d-46b9-bb5f-9691286981bf)
 
