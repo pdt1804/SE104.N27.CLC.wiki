@@ -214,8 +214,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ![image](https://github.com/pdt1804/CNPM/assets/92604333/c5a94ce1-bc54-4120-9f89-39312aadecca)
 
-![image](https://github.com/pdt1804/CNPM/assets/128351905/b3405ffd-7e80-4592-badb-a9355531f968)
-
+![quản lý sách_docgia](https://github.com/pdt1804/CNPM/assets/93442902/147094ba-3da2-42b7-8b2f-631f8926e95b)
 #### 3.1 Tựa sách
 
 ##### 3.1.1 Thêm
