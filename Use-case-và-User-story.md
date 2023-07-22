@@ -642,7 +642,8 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Điểm mở rộng | Không có |
 
 ### 7. USECASE Quản lý quy định thư viện
-![image](https://github.com/pdt1804/CNPM/assets/128351905/0f75c9fb-92ba-4da3-85d8-ca92b2122a97)
+
+![quy định](https://github.com/pdt1804/CNPM/assets/93442902/661d3f44-6624-4499-b5a2-59ca5621fa03)
 
 | Mô tả | Cho phép người dùng thay đổi quy định của thư viện | 
 | --------------- | --------------- | 
