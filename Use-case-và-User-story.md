@@ -655,7 +655,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Điểm mở rộng | Không có |
 
 ### 8. USECASE Quản lí thông tin tài khoản
-![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
+![thông tin tài khoản](https://github.com/pdt1804/CNPM/assets/93442902/cfc2f485-8452-4a82-a2cd-a9b6f4bc1389)
 
 #### 8.1 Đăng nhập
 | Mô tả | Cho phép người dùng chỉnh đăng nhập vào tài khoản | 
