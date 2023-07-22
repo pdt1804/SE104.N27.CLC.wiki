@@ -404,53 +404,49 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ![quản lý mượn trả sách_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/24c5eff2-526d-46b9-bb5f-9691286981bf)
 
-### 4.1 Phiếu mượn
-##### 4.1.1 Thêm
-| Mô tả | Cho phép người dùng thêm phiếu mượn | 
+#### 4.1 Thêm phiếu mượn/trả
+| Mô tả | Cho phép người dùng thêm phiếu mượn trả| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách<br> 2. Người dùng chọn chức năng • Phiếu mượn <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách <br> 2. Chọn thêm mới 1 đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 4.1.2 Sửa trạng thái phiếu
-
-| Mô tả | Cho phép người dùng chỉnh sửa một trạng thái phiếu mượn | 
+#### 4.2 Sửa trạng thái phiếu
+| Mô tả | Cho phép người dùng chỉnh sửa một trạng thái phiếu mượn trả| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu mượn <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Chọn  đối tượng cần sửa <br> 3. Thay đổi thông tin đối tượng. <br> 4. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 5. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
 | Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 4.1.3 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng phiếu mượn | 
+#### 4.3 Tìm kiếm
+| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng phiếu mượn trả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu mượn <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là độc giả đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 4.2 Phiếu trả
+#### 4.4 Xuất phiếu mượn trả
 
-##### 4.2.1 Sửa trạng thái phiếu
-
-| Mô tả | Cho phép người dùng chỉnh sửa một trạng thái phiếu trả | 
+| Mô tả | Cho phép người dùng in phiếu mượn trả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Người dùng chọn chức năng sau: • Phiếu trả <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu mượn trả <br> 2. Chọn  đối tượng cần in phiếu <br> 3. Xác nhận in phiếu. <br> 4. Hệ thống đưa ra phương án in đối tượng. <br> 5. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 2. |
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo sửa thành công / thất bại.|
+| Post-condition | Thông báo in thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-### 4.3 Phiếu thu
-##### 4.3.1 Thêm
+#### 4.5 Phiếu thu
+##### 4.5.1 Thêm
 | Mô tả | Cho phép người dùng thêm phiếu thu | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Chọn thêm mới 1 đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
@@ -460,7 +456,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 4.3.2 In phiếu
+##### 4.5.2 In phiếu
 
 | Mô tả | Cho phép người dùng in phiếu thu | 
 | --------------- | --------------- | 
@@ -471,7 +467,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Post-condition | Thông báo in thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 4.3.3 Tìm kiếm phiếu thu
+##### 4.5.3 Tìm kiếm phiếu thu
 | Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu phạt theo tên đọc giả | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu. <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
@@ -660,7 +656,17 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 ### 8. USECASE Quản lí thông tin tài khoản
 ![image](https://github.com/pdt1804/CNPM/assets/128351905/1fe5bdd0-2bc5-4a25-8e6c-ac82586bf925)
 
-#### 8.1 Đổi mật khẩu
+#### 8.1 Đăng nhập
+| Mô tả | Cho phép người dùng chỉnh đăng nhập vào tài khoản | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Khởi động ứng dụng <br> 2. Nhập thông tin yêu cầu <br> 3. Bấm vào button Đăng nhập. <br> 4. Hệ thống kiểm tra thông tin nhập vào có đúng hay không <br> 5. Thông báo thành công khi đăng nhập thành công hoặc thất bại khi đăng nhập thất bại.| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư | 
+| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+#### 8.2 Đổi mật khẩu
 | Mô tả | Cho phép người dùng chỉnh sửa mật khẩu của tài khoản | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng tài khoản <br> 2. Người dùng chọn chức năng sau: • Đổi mật khẩu <br> 3. Nhập thông tin yêu cầu (mật khẩu hiện tại, mật khẩu mới và xác nhận lại mật khẩu mới) <br> 4. Bấm vào button Lưu thay đổi. <br> 5. Hệ thống kiểm tra thông tin nhập vào, mật khẩu hiện tại đúng hay không, mật khẩu mới và xác nhận lại mật khẩu mới có giống nhau không <br> 6. Thông báo thành công khi đổi thành công hoặc thất bại khi đổi thất bại.| 
@@ -669,6 +675,18 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
 | Điểm mở rộng | Không có |
+
+#### 8.3 Quên mật khẩu
+| Mô tả | Cho phép người dùng chỉnh cập nhật lại mật khẩu của tài khoản khi quên mật khẩu| 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Khởi động ứng dụng <br> 2. Chọn chức năng "Quên mật khẩu" <br> 3. Nhập thông tin yêu cầu <br> 4. Bấm vào button Lưu thay đổi <br> 5. Hệ thống kiểm tra thông tin nhập vào cặp thông tin username và email có trùng khớp không <br> 6. Thông báo gửi mã thành công khi thực hiện thao tác chính xác và chuyển đến hộp thoại đổi mật khẩu. Thất bại chuyển đến kết thúc <br> 7. Nhập thông tin yêu cầu (mã xác nhận, mật khẩu mới và xác nhận lại mật khẩu mới) <br> 8. Bấm vào button Lưu thay đổi. <br> 9. Hệ thống kiểm tra thông tin nhập vào đúng hay không <br> 10. Thông báo thành công khi đổi thành công hoặc thất bại khi đổi thất bại.|
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác đổi mật khẩu và trả về màn hình giao diện thông tin tài khoản. Nếu thông tin không đúng thì thông báo lỗi và yêu cầu nhập lại.| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư quên mật khẩu đăng nhập | 
+| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
+| Điểm mở rộng | Không có |
+
+
 
 
 
