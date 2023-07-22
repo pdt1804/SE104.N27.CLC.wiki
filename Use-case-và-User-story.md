@@ -566,7 +566,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -576,7 +576,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -586,7 +586,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
 | Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -597,7 +597,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -610,7 +610,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -620,7 +620,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -630,7 +630,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
 | Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -641,7 +641,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -651,7 +651,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Click vào button edit của đối tượng mong muốn phân quyền <br> 4. Thay đổi thông tin quyền hạn của đối tượng đó. <br> 5. Xác nhận lưu quyền hạn của đối tượng. <br> 6. Hiển thị thông báo thành công lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã được cấp quyền hạn trước đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
