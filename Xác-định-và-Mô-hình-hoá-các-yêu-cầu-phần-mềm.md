@@ -23,7 +23,7 @@
 - Mỗi độc giả chỉ được mượn một số lượng sách nhất định (ràng buộc được thêm ở tính năng thêm phiếu mượn/trả) và trong khoảng thời gian nhất định
 + Việc truy cập dữ liệu phải được thực hiện một cách nhanh chóng, chính xác. Các thao tác phải thuận lợi, đơn giản. Độc giả có thể tra cứu sách trong thư viện cũng như xem được các phiếu mượn của bản thân.
 + Giao diện giữa người dùng và máy phải được thiết kế thân thiện, gọn và có tính thống nhất.
-### 2.2.2 Đối với người làm trong thư viện
+### 2.1.2 Đối với người làm trong thư viện
 +  Đảm bảo việc quản lý thông tin là chính xác và đầy đủ. 
 +  Việc mượn trả tài liệu trở nên dễ dàng hơn, bỏ bớt được các khâu viết phiếu, tra cứu thủ công chậm chạp như trước kia. 
 +  Giúp tiết kiệm được nhiều thời gian hơn cho cả độc giả và người quản lý trong các hoạt động mang tính thủ tục. 
