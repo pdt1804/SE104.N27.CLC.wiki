@@ -42,7 +42,7 @@
   + Quản lý cuốn sách: Tìm kiếm/ **Nghiệp vụ thêm cuốn sách sẽ được tích hợp vào trong nghiệp vụ thêm sách**
   + Quản lý tác giả: Thêm/Xóa/Sửa/Tìm kiếm
   + Quản lý thể loại sách: Thêm/Xóa/Sửa/Tìm kiếm
-  + Quản lý phiếu nhập sách: Thêm/Tìm kiếm/In phiếu nhập sách
+  + Quản lý phiếu nhập sách: Tìm kiếm/ **Nghiệp vụ thêm phiếu nhập sách sẽ được tích hợp vào trong nghiệp vụ thêm sách để hiển thị tổng tiền của phiếu và sau khi thêm thành công sẽ hỏi người dùng muốn in phiếu nhập sách hay không**
 - Quản lý phiếu mượn trả
   + Cho mượn sách: Thêm phiếu mượn/Thay đổi trạng thái phiếu
   + Nhận trả sách: Thay đổi trạng thái phiếu mượn
