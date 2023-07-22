@@ -50,6 +50,7 @@
 * Là một người quản lý tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và quản lý dữ liệu.
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
 * Là một người quản lý tôi muốn phân quyền cho nhóm người dùng để quản lý nguồn lực hiệu quả.
+* Là một người quản lý tôi muốn tùy chỉnh quy định trong thư viện phù hợp nhu cầu sử dụng.
 
 #### 2. Thủ thư 
 
@@ -90,16 +91,6 @@
 * Là một người thủ thư tôi muốn tạo một bản báo cáo sách mượn theo thể loại để đánh giá sự phổ biến của thể loại từ đó đưa ra quyết định về việc cải thiện bộ sưu tập sách.
 * Là một người thủ thư tôi muốn xóa bản báo cáo sách mượn theo thể loại vì báo cáo bị lỗi hoặc không chính xác
 * Là một người thủ thư tôi muốn in bản báo cáo sách mượn theo thể loại để lưu trữ tài liệu và thủ thư
-* Thêm một người dùng mới
-* Là một người thủ thư tôi muốn xóa người dùng vì người đó không còn nhu cầu sử dụng.
-* Là một người thủ thư tôi muốn sửa thông tin người dùng do quá trình nhập liệu thông tin cá nhân trục trặc, không chính xác.
-* Là một người thủ thư tôi muốn tìm kiếm thông tin người dùng để xác nhận thông tin cá nhân có chính xác hay không.
-* Thêm nhóm người dùng mới.
-* Là một người thủ thư tôi muốn xóa nhóm người dùng để sáp nhập hoặc tái tổ chức nhóm người dùng.
-* Là một người thủ thư tôi muốn thay đổi thông tin nhóm người dùng để thay đổi quyền truy cập và phân quyền
-* Là một người thủ thư tôi muốn tìm kiếm thông tin nhóm người dùng để xác nhận thông tin và thủ thư dữ liệu.
-* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
-* Là một người thủ thư tôi muốn phân quyền cho nhóm người dùng để thủ thư nguồn lực hiệu quả.
 
 #### 3. Độc giả
 * Có thông tin phiếu mượn sách.
