@@ -208,7 +208,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 ### 3. USECASE Quản lý sách
 **Thủ thư và Quản lí**
 
-![image](https://github.com/pdt1804/CNPM/assets/128351905/f913f099-b268-4b2e-9ec6-2e8f461898f3)
+![quản lý sách](https://github.com/pdt1804/CNPM/assets/93442902/c962f153-a769-496d-8f65-a613b24a9467)
 
 **Độc giả**
 
