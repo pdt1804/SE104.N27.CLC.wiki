@@ -412,7 +412,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ![quản lý mượn trả sách](https://github.com/pdt1804/CNPM/assets/93442902/1dbeacdc-5e42-4223-affb-2caf13457864)
 
-![quản lý phiếu mượn trả_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/b1af5547-35b8-41c5-bdcb-6eb28b7ed7b8)
+![quản lý mượn trả sách_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/24c5eff2-526d-46b9-bb5f-9691286981bf)
 
 ### 4.1 Phiếu mượn
 ##### 4.1.1 Thêm
