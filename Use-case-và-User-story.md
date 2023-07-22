@@ -409,7 +409,8 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 | Điểm mở rộng | Không có |
 
 ### 4. USECASE Quản lý mượn trả sách
-![quản lý phiếu mượn trả](https://github.com/pdt1804/CNPM/assets/93442902/f73d52d8-3868-4b2c-8697-d09bc640f696)
+
+![quản lý mượn trả sách](https://github.com/pdt1804/CNPM/assets/93442902/1dbeacdc-5e42-4223-affb-2caf13457864)
 
 ![quản lý phiếu mượn trả_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/b1af5547-35b8-41c5-bdcb-6eb28b7ed7b8)
 
