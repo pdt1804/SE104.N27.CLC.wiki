@@ -555,7 +555,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ### 6. USECASE Quản lý người dùng
 
-![quản lý người dùng](https://github.com/pdt1804/CNPM/assets/93442902/5e72cbe7-1b39-4c65-a5ef-c982733eee9e)
+![quản lý người dùng](https://github.com/pdt1804/CNPM/assets/93442902/989b6b90-c38a-4a99-8083-bce894152960)
 
 #### 6.1 Người dùng
 
