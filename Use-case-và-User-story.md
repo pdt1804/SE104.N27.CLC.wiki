@@ -484,7 +484,7 @@ _**Đối với yêu cầu chung của quản lý, thủ thư và độc giả:*
 
 ### 5. USECASE Quản lý báo cáo
 
-![quản lý báo cáo](https://github.com/pdt1804/CNPM/assets/93442902/0315bb4f-4d49-4706-b143-3852b50de610)
+![quản lý báo cáo](https://github.com/pdt1804/CNPM/assets/93442902/2c0eae07-6cc4-4b3e-9abf-2aa993422045)
 
 #### 5.1 Báo cáo sách trả trễ
 
